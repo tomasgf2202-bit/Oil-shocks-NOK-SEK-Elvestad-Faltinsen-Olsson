@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code or its results, please cite the thesis as below."
-title: "The Oil Price Paradox: Why the Cause Matters for the Norwegian Krone. Oil-shock types and the Norwegian and Swedish kroner: code and data"
+title: "The Oil Price Paradox: Why the Cause Matters for the Norwegian Krone. Oil-shock types and the Norwegian and Swedish currencies: code and data"
 type: software
 authors:
   - family-names: Elvestad
@@ -16,7 +16,7 @@ date-released: 2026-12-09
 license: MIT
 preferred-citation:
   type: thesis
-  title: "The Oil Price Paradox: Why the Cause Matters for the Norwegian Krone. Oil-shock types and the Norwegian and Swedish kroner"
+  title: "The Oil Price Paradox: Why the Cause Matters for the Norwegian Krone. Oil-shock types and the Norwegian and Swedish currencies"
   authors:
     - family-names: Elvestad
       given-names: Morgan Kristiansen
