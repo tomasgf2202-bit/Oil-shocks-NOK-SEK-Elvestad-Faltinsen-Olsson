@@ -79,7 +79,7 @@ python compare_results.py          compares output/ with the stored results in r
 
 The R check is not part of `run_all.py`. To run it: `python scripts/18_export_for_r.py`, then `Rscript r/bsvarsigns_check.R` (about 25 minutes), then `python scripts/12_no_block_exogeneity.py --add-r`.
 
-## Where each table and figure of the thesis comes from
+## Where each table and figure from the thesis comes from
 
 Numbers as in the final version of the thesis (V40, December 2026). Each file is in `results/tables/` (figures in `results/figures/`), with the step that writes it in brackets.
 
