@@ -1,0 +1,7 @@
+,mean,min
+A,0.89,0.75
+geo_impact,0.89,0.33
+irf_geopolitical,0.92,0.67
+irf_supply,0.92,0.55
+irf_aggregate_demand,0.88,0.65
+irf_oil_specific_demand,0.98,0.83

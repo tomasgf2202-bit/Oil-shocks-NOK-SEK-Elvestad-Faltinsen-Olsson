@@ -1,0 +1,10 @@
+system,n_vars,rank_selected,r0,trace_stat,crit_5pct
+full baseline system,10,3,0,310.141,239.247
+full baseline system,10,3,1,224.377,197.377
+full baseline system,10,3,2,162.126,159.529
+full baseline system,10,3,3,117.046,125.618
+I(1) subset,6,1,0,105.634,95.754
+I(1) subset,6,1,1,68.279,69.819
+I(1) subset without NEERs,4,1,0,62.888,47.854
+I(1) subset without NEERs,4,1,1,27.719,29.796
+"real Brent, NEER NO, NEER SE",3,0,0,27.518,29.796

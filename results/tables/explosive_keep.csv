@@ -1,0 +1,5 @@
+spec,explosive_kept,accepted,geopolitical_h12,geopolitical_h24,supply_h12,supply_h24
+baseline,False,5000,-0.51 (0.034),-0.32 (0.191),+0.75 (0.003),+0.77 (0.006)
+baseline,True,5000,-0.51 (0.038),-0.31 (0.206),+0.75 (0.008),+0.77 (0.011)
+baseline_march2026_dummy,False,5000,-0.64 (0.006),-0.48 (0.036),+0.59 (0.003),+0.64 (0.008)
+baseline_march2026_dummy,True,5000,-0.64 (0.003),-0.51 (0.027),+0.60 (0.005),+0.68 (0.007)

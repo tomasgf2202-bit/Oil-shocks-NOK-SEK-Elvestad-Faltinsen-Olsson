@@ -1,0 +1,11 @@
+variable,label,unit,n,mean,sd,min,max,rho1,min_month,max_month,level_adf_stat,level_adf_p,level_kpss_stat,level_kpss_p,diff_adf_stat,diff_adf_p,diff_kpss_stat,diff_kpss_p,verdict_level,verdict_diff
+gpr_ai,Geopolitical risk (AI-GPR),index,303,112.7112,38.3348,42.3643,318.9268,0.7515,2020-04,2022-03,-2.3971,0.1426,0.8163,0.01,-12.4646,0.0,0.0666,0.1,unit root,stationary
+lvix,VIX,index points,303,19.6304,8.0143,10.1255,62.6689,0.8369,2017-10,2008-11,-4.7556,0.0001,0.1595,0.1,-6.5337,0.0,0.0445,0.1,stationary,stationary
+oil_prod,World crude oil production,mb/d,303,76.8443,4.9712,64.239,86.7828,0.9735,2002-04,2026-02,-2.4477,0.1287,2.1413,0.01,-8.1738,0.0,0.119,0.1,unit root,stationary
+worldip_g,World industrial production growth,% per month,303,0.1928,0.8931,-8.9242,4.4837,0.2127,2020-04,2020-06,-7.2416,0.0,0.0346,0.1,-9.8371,0.0,0.0199,0.1,stationary,stationary
+rbrent,Real Brent price,2026-06 USD/bbl,303,96.4113,37.5977,23.8744,202.3581,0.9734,2020-04,2008-06,-2.7767,0.0617,0.3593,0.0947,-8.0088,0.0,0.0785,0.1,unclear,stationary
+neer_no,NEER Norway,2020 = 100,303,118.1255,14.0193,93.12,139.06,0.9909,2023-05,2013-01,-0.7049,0.8455,2.2613,0.01,-10.0522,0.0,0.1425,0.1,unit root,stationary
+neer_se,NEER Sweden,2020 = 100,303,104.4572,6.4439,90.88,119.29,0.9778,2023-09,2013-03,-2.3354,0.1608,0.9559,0.01,-8.9652,0.0,0.0874,0.1,unit root,stationary
+swap2y_diff,2-year swap differential NO - SE,pp,303,1.1365,0.6346,-0.4954,2.8985,0.9754,2004-09,2001-04,-2.9498,0.0399,0.2193,0.1,-11.8458,0.0,0.2573,0.1,stationary,stationary
+cpi_diff,CPI differential NO - SE,log points,303,-27.686,5.4988,-35.6745,-18.6367,0.9958,2002-09,2026-04,-1.1577,0.6915,2.5881,0.01,-3.4904,0.0082,0.1043,0.1,unit root,stationary
+act_diff_ip,Manufacturing IP differential NO - SE,log points,303,-0.6039,10.0906,-19.2593,24.4177,0.9521,2004-01,2015-03,-1.406,0.5794,0.8695,0.01,-17.8542,0.0,0.1162,0.1,unit root,stationary

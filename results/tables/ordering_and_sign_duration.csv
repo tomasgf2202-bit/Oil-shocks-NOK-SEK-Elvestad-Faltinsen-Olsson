@@ -1,0 +1,3 @@
+spec,desc,T,explosive_share,draws_tried,sign_h_rejected_reduced_form,geopolitical_h12,geopolitical_h12_P>0,geopolitical_h24,geopolitical_h24_P>0,supply_h3,supply_h3_P>0,supply_h12,supply_h12_P>0,aggregate_demand_h12,aggregate_demand_h12_P>0,oil_specific_demand_h12,oil_specific_demand_h12_P>0,global_risk_h12,global_risk_h12_P>0,accepted
+vix_first,"VIX first, then broad AI-GPR",303,0.1216,5692,0,-0.4851,0.0202,-0.2804,0.1202,0.4311,0.9986,0.7452,0.9984,-0.1342,0.3062,-0.0944,0.353,-0.2372,0.1842,5000
+signs_12m,"sign table held 0-11 months (Peersman-Van Robays), activity weak",303,0.1256,5724,5,-0.5101,0.0198,-0.3088,0.1046,0.4558,0.9996,0.7714,0.999,-0.0329,0.4374,-0.1715,0.2142,-0.1791,0.2388,5000

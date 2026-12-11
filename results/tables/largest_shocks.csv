@@ -1,0 +1,11 @@
+shock,period,month,median_shock_sd
+geopolitical,before 2026,2023-10,4.7171
+geopolitical,2026,2026-03,3.5368
+global_risk,before 2026,2008-10,4.6229
+global_risk,2026,2026-03,1.7162
+supply,before 2026,2003-01,-2.3713
+supply,2026,2026-03,9.6168
+aggregate_demand,before 2026,2020-01,-6.3037
+aggregate_demand,2026,2026-05,-1.5084
+oil_specific_demand,before 2026,2020-01,5.5637
+oil_specific_demand,2026,2026-03,-4.362

@@ -1,0 +1,16 @@
+form,table,h,brent_median,nok_minus_sek_median,nok_minus_sek_per10_brent_impact
+levels (baseline),baseline,0,5.0891,0.2069,0.4066
+levels (baseline),baseline,3,4.3315,0.4285,0.842
+levels (baseline),baseline,6,3.7186,0.5603,1.101
+levels (baseline),baseline,12,3.0038,0.7547,1.483
+levels (baseline),baseline,24,2.2118,0.7682,1.5095
+first differences,first_differences,0,5.1668,0.2197,0.4252
+first differences,first_differences,3,5.1423,0.2871,0.5557
+first differences,first_differences,6,4.9917,0.2661,0.515
+first differences,first_differences,12,5.0665,0.2654,0.5137
+first differences,first_differences,24,5.0807,0.2558,0.4951
+global block in growth rates,global_growth_rates,0,5.191,0.2041,0.3932
+global block in growth rates,global_growth_rates,3,5.1889,0.2039,0.3928
+global block in growth rates,global_growth_rates,6,5.0766,0.1507,0.2903
+global block in growth rates,global_growth_rates,12,5.1169,0.1034,0.1992
+global block in growth rates,global_growth_rates,24,5.1192,0.0493,0.095

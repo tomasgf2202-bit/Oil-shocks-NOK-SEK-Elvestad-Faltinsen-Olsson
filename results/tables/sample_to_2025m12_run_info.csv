@@ -1,0 +1,19 @@
+,value
+spec,sample_to_2025m12
+desc,sample 2001-04 to 2025-12 (before the 2026 events)
+group,extra
+T,297
+p,6
+soc_mu,
+dio_phi,1
+log_ml,-7275.564102344712
+lambda_g,0.1
+lambda_d,0.1
+draws_tried,7620
+explosive_share,0.3438320209973753
+accepted,5000
+km_rejected_reduced_form,0
+sign_h_rejected_reduced_form,0
+LB12_p_NO,0.041016942956108256
+LB12_p_SE,0.04369079192689073
+kanzig_corr_median,0.46527395041341324

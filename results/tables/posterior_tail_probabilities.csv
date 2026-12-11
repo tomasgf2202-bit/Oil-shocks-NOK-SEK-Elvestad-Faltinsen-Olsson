@@ -1,0 +1,1370 @@
+source,model,shock,h,estimate,p_two_sided
+bvar,baseline,geopolitical,0,0.029,0.6714
+bvar,baseline,geopolitical,3,-0.2889,0.0876
+bvar,baseline,geopolitical,6,-0.4607,0.0354
+bvar,baseline,geopolitical,12,-0.5095,0.0394
+bvar,baseline,geopolitical,24,-0.3144,0.202
+bvar,baseline,global_risk,0,-0.096,0.1524
+bvar,baseline,global_risk,3,-0.034,0.8274
+bvar,baseline,global_risk,6,-0.0476,0.7994
+bvar,baseline,global_risk,12,-0.1844,0.461
+bvar,baseline,global_risk,24,-0.2193,0.4046
+bvar,baseline,supply,0,0.2069,0.0034
+bvar,baseline,supply,3,0.4285,0.0038
+bvar,baseline,supply,6,0.5603,0.0044
+bvar,baseline,supply,12,0.7547,0.0032
+bvar,baseline,supply,24,0.7682,0.0062
+bvar,baseline,aggregate_demand,0,0.0079,0.9296
+bvar,baseline,aggregate_demand,3,-0.138,0.4164
+bvar,baseline,aggregate_demand,6,-0.1784,0.3754
+bvar,baseline,aggregate_demand,12,-0.1336,0.6026
+bvar,baseline,aggregate_demand,24,-0.1103,0.6782
+bvar,baseline,oil_specific_demand,0,0.0759,0.3546
+bvar,baseline,oil_specific_demand,3,0.0398,0.8096
+bvar,baseline,oil_specific_demand,6,-0.0117,0.9518
+bvar,baseline,oil_specific_demand,12,-0.0978,0.7028
+bvar,baseline,oil_specific_demand,24,-0.1698,0.4916
+bvar,ladder_kilian,supply,0,0.2194,0.0012
+bvar,ladder_kilian,supply,3,0.4281,0.004
+bvar,ladder_kilian,supply,6,0.5177,0.006
+bvar,ladder_kilian,supply,12,0.6291,0.0116
+bvar,ladder_kilian,supply,24,0.5947,0.022
+bvar,ladder_kilian,aggregate_demand,0,0.0196,0.8468
+bvar,ladder_kilian,aggregate_demand,3,-0.087,0.644
+bvar,ladder_kilian,aggregate_demand,6,-0.1014,0.6408
+bvar,ladder_kilian,aggregate_demand,12,-0.0102,0.9696
+bvar,ladder_kilian,aggregate_demand,24,0.0024,0.9944
+bvar,ladder_kilian,oil_specific_demand,0,0.089,0.2828
+bvar,ladder_kilian,oil_specific_demand,3,0.0485,0.7628
+bvar,ladder_kilian,oil_specific_demand,6,0.0041,0.982
+bvar,ladder_kilian,oil_specific_demand,12,-0.0627,0.7684
+bvar,ladder_kilian,oil_specific_demand,24,-0.1301,0.4964
+bvar,ladder_gpr,geopolitical,0,0.0352,0.6032
+bvar,ladder_gpr,geopolitical,3,-0.2499,0.1056
+bvar,ladder_gpr,geopolitical,6,-0.4052,0.0476
+bvar,ladder_gpr,geopolitical,12,-0.5135,0.0344
+bvar,ladder_gpr,geopolitical,24,-0.3827,0.1232
+bvar,ladder_gpr,supply,0,0.2085,0.0028
+bvar,ladder_gpr,supply,3,0.3968,0.0052
+bvar,ladder_gpr,supply,6,0.4877,0.0084
+bvar,ladder_gpr,supply,12,0.6488,0.0052
+bvar,ladder_gpr,supply,24,0.6603,0.0072
+bvar,ladder_gpr,aggregate_demand,0,0.0152,0.8844
+bvar,ladder_gpr,aggregate_demand,3,-0.1502,0.4004
+bvar,ladder_gpr,aggregate_demand,6,-0.2158,0.3072
+bvar,ladder_gpr,aggregate_demand,12,-0.1597,0.5264
+bvar,ladder_gpr,aggregate_demand,24,-0.1029,0.686
+bvar,ladder_gpr,oil_specific_demand,0,0.0804,0.3228
+bvar,ladder_gpr,oil_specific_demand,3,0.0418,0.7924
+bvar,ladder_gpr,oil_specific_demand,6,-0.0069,0.9656
+bvar,ladder_gpr,oil_specific_demand,12,-0.0714,0.7528
+bvar,ladder_gpr,oil_specific_demand,24,-0.127,0.5624
+bvar,gpr_oil,geopolitical,0,0.0421,0.5732
+bvar,gpr_oil,geopolitical,3,-0.1278,0.456
+bvar,gpr_oil,geopolitical,6,-0.2653,0.2456
+bvar,gpr_oil,geopolitical,12,-0.3023,0.2444
+bvar,gpr_oil,geopolitical,24,-0.105,0.6684
+bvar,gpr_oil,global_risk,0,-0.0871,0.2008
+bvar,gpr_oil,global_risk,3,-0.0169,0.916
+bvar,gpr_oil,global_risk,6,-0.0183,0.9224
+bvar,gpr_oil,global_risk,12,-0.1242,0.6088
+bvar,gpr_oil,global_risk,24,-0.1348,0.5652
+bvar,gpr_oil,supply,0,0.2079,0.0036
+bvar,gpr_oil,supply,3,0.4404,0.0016
+bvar,gpr_oil,supply,6,0.5522,0.0052
+bvar,gpr_oil,supply,12,0.6739,0.0092
+bvar,gpr_oil,supply,24,0.6597,0.0212
+bvar,gpr_oil,aggregate_demand,0,0.0154,0.872
+bvar,gpr_oil,aggregate_demand,3,-0.0906,0.612
+bvar,gpr_oil,aggregate_demand,6,-0.0923,0.6468
+bvar,gpr_oil,aggregate_demand,12,-0.0214,0.928
+bvar,gpr_oil,aggregate_demand,24,-0.03,0.9036
+bvar,gpr_oil,oil_specific_demand,0,0.0803,0.334
+bvar,gpr_oil,oil_specific_demand,3,0.0431,0.8088
+bvar,gpr_oil,oil_specific_demand,6,0.0089,0.9648
+bvar,gpr_oil,oil_specific_demand,12,-0.0532,0.8112
+bvar,gpr_oil,oil_specific_demand,24,-0.143,0.4992
+bvar,gpr_keyword,geopolitical,0,0.0714,0.3072
+bvar,gpr_keyword,geopolitical,3,-0.1097,0.4812
+bvar,gpr_keyword,geopolitical,6,-0.2596,0.2128
+bvar,gpr_keyword,geopolitical,12,-0.2623,0.2476
+bvar,gpr_keyword,geopolitical,24,-0.0918,0.6696
+bvar,gpr_keyword,global_risk,0,-0.0915,0.1772
+bvar,gpr_keyword,global_risk,3,-0.0315,0.836
+bvar,gpr_keyword,global_risk,6,-0.0307,0.8812
+bvar,gpr_keyword,global_risk,12,-0.1362,0.5752
+bvar,gpr_keyword,global_risk,24,-0.1617,0.508
+bvar,gpr_keyword,supply,0,0.2059,0.0032
+bvar,gpr_keyword,supply,3,0.4244,0.0052
+bvar,gpr_keyword,supply,6,0.5505,0.0076
+bvar,gpr_keyword,supply,12,0.7093,0.006
+bvar,gpr_keyword,supply,24,0.7078,0.0128
+bvar,gpr_keyword,aggregate_demand,0,0.0157,0.8728
+bvar,gpr_keyword,aggregate_demand,3,-0.1313,0.4584
+bvar,gpr_keyword,aggregate_demand,6,-0.1791,0.394
+bvar,gpr_keyword,aggregate_demand,12,-0.1163,0.6192
+bvar,gpr_keyword,aggregate_demand,24,-0.0711,0.77
+bvar,gpr_keyword,oil_specific_demand,0,0.0789,0.338
+bvar,gpr_keyword,oil_specific_demand,3,0.0243,0.8852
+bvar,gpr_keyword,oil_specific_demand,6,-0.0335,0.8728
+bvar,gpr_keyword,oil_specific_demand,12,-0.1156,0.632
+bvar,gpr_keyword,oil_specific_demand,24,-0.1741,0.4504
+bvar,gpr_keyword_threats,geopolitical,0,0.0765,0.2832
+bvar,gpr_keyword_threats,geopolitical,3,-0.1333,0.434
+bvar,gpr_keyword_threats,geopolitical,6,-0.3633,0.0968
+bvar,gpr_keyword_threats,geopolitical,12,-0.4294,0.0596
+bvar,gpr_keyword_threats,geopolitical,24,-0.2801,0.208
+bvar,gpr_keyword_threats,global_risk,0,-0.0867,0.2028
+bvar,gpr_keyword_threats,global_risk,3,-0.0188,0.9012
+bvar,gpr_keyword_threats,global_risk,6,-0.0258,0.8952
+bvar,gpr_keyword_threats,global_risk,12,-0.1484,0.5524
+bvar,gpr_keyword_threats,global_risk,24,-0.1807,0.4764
+bvar,gpr_keyword_threats,supply,0,0.2074,0.0024
+bvar,gpr_keyword_threats,supply,3,0.4239,0.008
+bvar,gpr_keyword_threats,supply,6,0.5444,0.006
+bvar,gpr_keyword_threats,supply,12,0.7153,0.0052
+bvar,gpr_keyword_threats,supply,24,0.7196,0.0116
+bvar,gpr_keyword_threats,aggregate_demand,0,0.0191,0.8336
+bvar,gpr_keyword_threats,aggregate_demand,3,-0.104,0.5476
+bvar,gpr_keyword_threats,aggregate_demand,6,-0.1458,0.456
+bvar,gpr_keyword_threats,aggregate_demand,12,-0.105,0.6704
+bvar,gpr_keyword_threats,aggregate_demand,24,-0.0875,0.726
+bvar,gpr_keyword_threats,oil_specific_demand,0,0.0786,0.3356
+bvar,gpr_keyword_threats,oil_specific_demand,3,0.03,0.8396
+bvar,gpr_keyword_threats,oil_specific_demand,6,-0.0193,0.9228
+bvar,gpr_keyword_threats,oil_specific_demand,12,-0.0954,0.6748
+bvar,gpr_keyword_threats,oil_specific_demand,24,-0.1665,0.4564
+bvar,gpr_nonoil,geopolitical,0,0.0045,0.9576
+bvar,gpr_nonoil,geopolitical,3,-0.363,0.028
+bvar,gpr_nonoil,geopolitical,6,-0.5441,0.0128
+bvar,gpr_nonoil,geopolitical,12,-0.5924,0.0144
+bvar,gpr_nonoil,geopolitical,24,-0.3898,0.0972
+bvar,gpr_nonoil,global_risk,0,-0.0933,0.1708
+bvar,gpr_nonoil,global_risk,3,-0.0258,0.8548
+bvar,gpr_nonoil,global_risk,6,-0.0416,0.846
+bvar,gpr_nonoil,global_risk,12,-0.1692,0.4932
+bvar,gpr_nonoil,global_risk,24,-0.2053,0.434
+bvar,gpr_nonoil,supply,0,0.2065,0.004
+bvar,gpr_nonoil,supply,3,0.4057,0.006
+bvar,gpr_nonoil,supply,6,0.5298,0.008
+bvar,gpr_nonoil,supply,12,0.717,0.0052
+bvar,gpr_nonoil,supply,24,0.7407,0.0068
+bvar,gpr_nonoil,aggregate_demand,0,0.0084,0.9244
+bvar,gpr_nonoil,aggregate_demand,3,-0.1351,0.4176
+bvar,gpr_nonoil,aggregate_demand,6,-0.1821,0.3656
+bvar,gpr_nonoil,aggregate_demand,12,-0.1343,0.574
+bvar,gpr_nonoil,aggregate_demand,24,-0.1063,0.684
+bvar,gpr_nonoil,oil_specific_demand,0,0.0783,0.3224
+bvar,gpr_nonoil,oil_specific_demand,3,0.0476,0.7764
+bvar,gpr_nonoil,oil_specific_demand,6,-0.0033,0.9872
+bvar,gpr_nonoil,oil_specific_demand,12,-0.0838,0.7084
+bvar,gpr_nonoil,oil_specific_demand,24,-0.1582,0.5044
+bvar,gpr_oil_threats,geopolitical,0,0.0298,0.6728
+bvar,gpr_oil_threats,geopolitical,3,-0.1042,0.5416
+bvar,gpr_oil_threats,geopolitical,6,-0.2452,0.316
+bvar,gpr_oil_threats,geopolitical,12,-0.2873,0.3036
+bvar,gpr_oil_threats,geopolitical,24,-0.1057,0.6872
+bvar,gpr_oil_threats,global_risk,0,-0.0873,0.2088
+bvar,gpr_oil_threats,global_risk,3,-0.0226,0.8916
+bvar,gpr_oil_threats,global_risk,6,-0.0233,0.9128
+bvar,gpr_oil_threats,global_risk,12,-0.136,0.5852
+bvar,gpr_oil_threats,global_risk,24,-0.1468,0.5328
+bvar,gpr_oil_threats,supply,0,0.2108,0.0032
+bvar,gpr_oil_threats,supply,3,0.4405,0.0024
+bvar,gpr_oil_threats,supply,6,0.5442,0.0064
+bvar,gpr_oil_threats,supply,12,0.6699,0.0092
+bvar,gpr_oil_threats,supply,24,0.6515,0.0184
+bvar,gpr_oil_threats,aggregate_demand,0,0.0127,0.8884
+bvar,gpr_oil_threats,aggregate_demand,3,-0.0884,0.6268
+bvar,gpr_oil_threats,aggregate_demand,6,-0.0878,0.6804
+bvar,gpr_oil_threats,aggregate_demand,12,-0.0128,0.9564
+bvar,gpr_oil_threats,aggregate_demand,24,-0.0204,0.936
+bvar,gpr_oil_threats,oil_specific_demand,0,0.0851,0.304
+bvar,gpr_oil_threats,oil_specific_demand,3,0.0501,0.7576
+bvar,gpr_oil_threats,oil_specific_demand,6,0.0219,0.9132
+bvar,gpr_oil_threats,oil_specific_demand,12,-0.0372,0.8664
+bvar,gpr_oil_threats,oil_specific_demand,24,-0.1248,0.5564
+bvar,gpr_oil_acts,geopolitical,0,0.0422,0.5856
+bvar,gpr_oil_acts,geopolitical,3,-0.153,0.3764
+bvar,gpr_oil_acts,geopolitical,6,-0.2622,0.2464
+bvar,gpr_oil_acts,geopolitical,12,-0.2416,0.304
+bvar,gpr_oil_acts,geopolitical,24,-0.0493,0.8104
+bvar,gpr_oil_acts,global_risk,0,-0.0879,0.2212
+bvar,gpr_oil_acts,global_risk,3,-0.008,0.9516
+bvar,gpr_oil_acts,global_risk,6,-0.0049,0.9792
+bvar,gpr_oil_acts,global_risk,12,-0.1043,0.672
+bvar,gpr_oil_acts,global_risk,24,-0.1184,0.616
+bvar,gpr_oil_acts,supply,0,0.2134,0.0048
+bvar,gpr_oil_acts,supply,3,0.458,0.002
+bvar,gpr_oil_acts,supply,6,0.5675,0.0032
+bvar,gpr_oil_acts,supply,12,0.6832,0.006
+bvar,gpr_oil_acts,supply,24,0.6522,0.0156
+bvar,gpr_oil_acts,aggregate_demand,0,0.0141,0.8732
+bvar,gpr_oil_acts,aggregate_demand,3,-0.096,0.5724
+bvar,gpr_oil_acts,aggregate_demand,6,-0.1008,0.6224
+bvar,gpr_oil_acts,aggregate_demand,12,-0.0173,0.9368
+bvar,gpr_oil_acts,aggregate_demand,24,-0.0289,0.9072
+bvar,gpr_oil_acts,oil_specific_demand,0,0.0789,0.3416
+bvar,gpr_oil_acts,oil_specific_demand,3,0.0437,0.7956
+bvar,gpr_oil_acts,oil_specific_demand,6,0.006,0.9824
+bvar,gpr_oil_acts,oil_specific_demand,12,-0.0673,0.7568
+bvar,gpr_oil_acts,oil_specific_demand,24,-0.1537,0.4784
+bvar,gpr_both,geopolitical,0,0.0322,0.6544
+bvar,gpr_both,geopolitical,3,-0.2823,0.088
+bvar,gpr_both,geopolitical,6,-0.4661,0.022
+bvar,gpr_both,geopolitical,12,-0.5285,0.0252
+bvar,gpr_both,geopolitical,24,-0.3249,0.1992
+bvar,gpr_both,geo_oil,0,0.0551,0.424
+bvar,gpr_both,geo_oil,3,0.0882,0.6152
+bvar,gpr_both,geo_oil,6,0.0759,0.7372
+bvar,gpr_both,geo_oil,12,0.094,0.6968
+bvar,gpr_both,geo_oil,24,0.1537,0.4924
+bvar,gpr_both,global_risk,0,-0.0941,0.1776
+bvar,gpr_both,global_risk,3,-0.0272,0.8536
+bvar,gpr_both,global_risk,6,-0.0418,0.8408
+bvar,gpr_both,global_risk,12,-0.1773,0.48
+bvar,gpr_both,global_risk,24,-0.2166,0.4148
+bvar,gpr_both,supply,0,0.1984,0.0056
+bvar,gpr_both,supply,3,0.41,0.0044
+bvar,gpr_both,supply,6,0.5311,0.0028
+bvar,gpr_both,supply,12,0.7071,0.0064
+bvar,gpr_both,supply,24,0.7333,0.0096
+bvar,gpr_both,aggregate_demand,0,0.0114,0.8968
+bvar,gpr_both,aggregate_demand,3,-0.1339,0.44
+bvar,gpr_both,aggregate_demand,6,-0.1784,0.404
+bvar,gpr_both,aggregate_demand,12,-0.1344,0.5936
+bvar,gpr_both,aggregate_demand,24,-0.1156,0.6624
+bvar,gpr_both,oil_specific_demand,0,0.0743,0.3368
+bvar,gpr_both,oil_specific_demand,3,0.0432,0.7884
+bvar,gpr_both,oil_specific_demand,6,-0.0003,0.9984
+bvar,gpr_both,oil_specific_demand,12,-0.0817,0.7168
+bvar,gpr_both,oil_specific_demand,24,-0.1693,0.4748
+bvar,gpr_both_reversed,geo_oil,0,0.0615,0.414
+bvar,gpr_both_reversed,geo_oil,3,-0.0769,0.6604
+bvar,gpr_both_reversed,geo_oil,6,-0.1783,0.4216
+bvar,gpr_both_reversed,geo_oil,12,-0.1971,0.4748
+bvar,gpr_both_reversed,geo_oil,24,-0.0314,0.9
+bvar,gpr_both_reversed,geopolitical,0,-0.003,0.9556
+bvar,gpr_both_reversed,geopolitical,3,-0.2881,0.0904
+bvar,gpr_both_reversed,geopolitical,6,-0.4367,0.0436
+bvar,gpr_both_reversed,geopolitical,12,-0.4958,0.03
+bvar,gpr_both_reversed,geopolitical,24,-0.3493,0.1048
+bvar,gpr_both_reversed,global_risk,0,-0.0947,0.1748
+bvar,gpr_both_reversed,global_risk,3,-0.0283,0.8588
+bvar,gpr_both_reversed,global_risk,6,-0.0435,0.8324
+bvar,gpr_both_reversed,global_risk,12,-0.1838,0.4544
+bvar,gpr_both_reversed,global_risk,24,-0.2224,0.4056
+bvar,gpr_both_reversed,supply,0,0.1976,0.0044
+bvar,gpr_both_reversed,supply,3,0.4112,0.0056
+bvar,gpr_both_reversed,supply,6,0.532,0.0056
+bvar,gpr_both_reversed,supply,12,0.7066,0.0056
+bvar,gpr_both_reversed,supply,24,0.7333,0.008
+bvar,gpr_both_reversed,aggregate_demand,0,0.0102,0.9216
+bvar,gpr_both_reversed,aggregate_demand,3,-0.13,0.4428
+bvar,gpr_both_reversed,aggregate_demand,6,-0.1702,0.3928
+bvar,gpr_both_reversed,aggregate_demand,12,-0.1247,0.5928
+bvar,gpr_both_reversed,aggregate_demand,24,-0.1117,0.6596
+bvar,gpr_both_reversed,oil_specific_demand,0,0.0785,0.328
+bvar,gpr_both_reversed,oil_specific_demand,3,0.0428,0.7884
+bvar,gpr_both_reversed,oil_specific_demand,6,-0.0018,0.9928
+bvar,gpr_both_reversed,oil_specific_demand,12,-0.0847,0.7208
+bvar,gpr_both_reversed,oil_specific_demand,24,-0.1654,0.4764
+bvar,vix_last,geopolitical,0,0.0276,0.6776
+bvar,vix_last,geopolitical,3,-0.2904,0.08
+bvar,vix_last,geopolitical,6,-0.4607,0.0324
+bvar,vix_last,geopolitical,12,-0.5012,0.04
+bvar,vix_last,geopolitical,24,-0.3073,0.2148
+bvar,vix_last,supply,0,0.1797,0.0488
+bvar,vix_last,supply,3,0.3654,0.0344
+bvar,vix_last,supply,6,0.467,0.0352
+bvar,vix_last,supply,12,0.6113,0.044
+bvar,vix_last,supply,24,0.6183,0.0672
+bvar,vix_last,aggregate_demand,0,0.0042,0.966
+bvar,vix_last,aggregate_demand,3,-0.1487,0.4288
+bvar,vix_last,aggregate_demand,6,-0.1972,0.3904
+bvar,vix_last,aggregate_demand,12,-0.1703,0.5592
+bvar,vix_last,aggregate_demand,24,-0.145,0.64
+bvar,vix_last,oil_specific_demand,0,0.0801,0.3412
+bvar,vix_last,oil_specific_demand,3,0.0461,0.788
+bvar,vix_last,oil_specific_demand,6,0.0086,0.968
+bvar,vix_last,oil_specific_demand,12,-0.0463,0.8524
+bvar,vix_last,oil_specific_demand,24,-0.1011,0.6996
+bvar,risk_aversion,geopolitical,0,0.0336,0.6228
+bvar,risk_aversion,geopolitical,3,-0.2611,0.0948
+bvar,risk_aversion,geopolitical,6,-0.4131,0.038
+bvar,risk_aversion,geopolitical,12,-0.5116,0.0316
+bvar,risk_aversion,geopolitical,24,-0.3876,0.13
+bvar,risk_aversion,global_risk,0,-0.0028,0.9716
+bvar,risk_aversion,global_risk,3,0.0588,0.692
+bvar,risk_aversion,global_risk,6,0.0847,0.6772
+bvar,risk_aversion,global_risk,12,-0.0665,0.7616
+bvar,risk_aversion,global_risk,24,-0.1446,0.5496
+bvar,risk_aversion,supply,0,0.2059,0.0012
+bvar,risk_aversion,supply,3,0.3904,0.0052
+bvar,risk_aversion,supply,6,0.4865,0.006
+bvar,risk_aversion,supply,12,0.6559,0.0048
+bvar,risk_aversion,supply,24,0.6803,0.0068
+bvar,risk_aversion,aggregate_demand,0,0.0151,0.878
+bvar,risk_aversion,aggregate_demand,3,-0.1243,0.4656
+bvar,risk_aversion,aggregate_demand,6,-0.2027,0.3188
+bvar,risk_aversion,aggregate_demand,12,-0.1713,0.512
+bvar,risk_aversion,aggregate_demand,24,-0.1098,0.6864
+bvar,risk_aversion,oil_specific_demand,0,0.0753,0.3568
+bvar,risk_aversion,oil_specific_demand,3,0.0395,0.7948
+bvar,risk_aversion,oil_specific_demand,6,0.0011,0.9956
+bvar,risk_aversion,oil_specific_demand,12,-0.0841,0.7132
+bvar,risk_aversion,oil_specific_demand,24,-0.1688,0.47
+bvar,no_dio_prior,geopolitical,0,0.0272,0.6916
+bvar,no_dio_prior,geopolitical,3,-0.3051,0.0732
+bvar,no_dio_prior,geopolitical,6,-0.4787,0.0244
+bvar,no_dio_prior,geopolitical,12,-0.5217,0.0252
+bvar,no_dio_prior,geopolitical,24,-0.3089,0.2196
+bvar,no_dio_prior,global_risk,0,-0.0987,0.1476
+bvar,no_dio_prior,global_risk,3,-0.0404,0.7908
+bvar,no_dio_prior,global_risk,6,-0.0568,0.7696
+bvar,no_dio_prior,global_risk,12,-0.1951,0.4532
+bvar,no_dio_prior,global_risk,24,-0.223,0.4
+bvar,no_dio_prior,supply,0,0.209,0.0032
+bvar,no_dio_prior,supply,3,0.4385,0.0024
+bvar,no_dio_prior,supply,6,0.5708,0.0028
+bvar,no_dio_prior,supply,12,0.7662,0.002
+bvar,no_dio_prior,supply,24,0.7744,0.0044
+bvar,no_dio_prior,aggregate_demand,0,0.0043,0.9668
+bvar,no_dio_prior,aggregate_demand,3,-0.1496,0.386
+bvar,no_dio_prior,aggregate_demand,6,-0.1988,0.332
+bvar,no_dio_prior,aggregate_demand,12,-0.1536,0.5656
+bvar,no_dio_prior,aggregate_demand,24,-0.1192,0.6612
+bvar,no_dio_prior,oil_specific_demand,0,0.0758,0.3564
+bvar,no_dio_prior,oil_specific_demand,3,0.0387,0.83
+bvar,no_dio_prior,oil_specific_demand,6,-0.0153,0.9356
+bvar,no_dio_prior,oil_specific_demand,12,-0.104,0.6876
+bvar,no_dio_prior,oil_specific_demand,24,-0.1747,0.4776
+bvar,random_walk_prior,geopolitical,0,0.0298,0.6472
+bvar,random_walk_prior,geopolitical,3,-0.2989,0.086
+bvar,random_walk_prior,geopolitical,6,-0.489,0.034
+bvar,random_walk_prior,geopolitical,12,-0.5474,0.0344
+bvar,random_walk_prior,geopolitical,24,-0.3478,0.18
+bvar,random_walk_prior,global_risk,0,-0.0978,0.156
+bvar,random_walk_prior,global_risk,3,-0.0355,0.8196
+bvar,random_walk_prior,global_risk,6,-0.0486,0.8088
+bvar,random_walk_prior,global_risk,12,-0.1935,0.4752
+bvar,random_walk_prior,global_risk,24,-0.2414,0.4036
+bvar,random_walk_prior,supply,0,0.2077,0.002
+bvar,random_walk_prior,supply,3,0.4267,0.0048
+bvar,random_walk_prior,supply,6,0.5574,0.0056
+bvar,random_walk_prior,supply,12,0.7443,0.0044
+bvar,random_walk_prior,supply,24,0.7677,0.0064
+bvar,random_walk_prior,aggregate_demand,0,0.0067,0.9344
+bvar,random_walk_prior,aggregate_demand,3,-0.1398,0.4028
+bvar,random_walk_prior,aggregate_demand,6,-0.1844,0.3556
+bvar,random_walk_prior,aggregate_demand,12,-0.1427,0.5676
+bvar,random_walk_prior,aggregate_demand,24,-0.1214,0.6472
+bvar,random_walk_prior,oil_specific_demand,0,0.0758,0.356
+bvar,random_walk_prior,oil_specific_demand,3,0.0404,0.8136
+bvar,random_walk_prior,oil_specific_demand,6,-0.0092,0.9588
+bvar,random_walk_prior,oil_specific_demand,12,-0.0961,0.7
+bvar,random_walk_prior,oil_specific_demand,24,-0.172,0.4756
+bvar,hierarchical_lambda,geopolitical,0,0.0283,0.6796
+bvar,hierarchical_lambda,geopolitical,3,-0.2823,0.078
+bvar,hierarchical_lambda,geopolitical,6,-0.4449,0.0244
+bvar,hierarchical_lambda,geopolitical,12,-0.5078,0.028
+bvar,hierarchical_lambda,geopolitical,24,-0.3252,0.1792
+bvar,hierarchical_lambda,global_risk,0,-0.0935,0.1748
+bvar,hierarchical_lambda,global_risk,3,-0.0249,0.862
+bvar,hierarchical_lambda,global_risk,6,-0.0464,0.8236
+bvar,hierarchical_lambda,global_risk,12,-0.1869,0.4344
+bvar,hierarchical_lambda,global_risk,24,-0.2289,0.3732
+bvar,hierarchical_lambda,supply,0,0.2088,0.0052
+bvar,hierarchical_lambda,supply,3,0.4221,0.006
+bvar,hierarchical_lambda,supply,6,0.5395,0.006
+bvar,hierarchical_lambda,supply,12,0.7337,0.0044
+bvar,hierarchical_lambda,supply,24,0.7564,0.0072
+bvar,hierarchical_lambda,aggregate_demand,0,0.0081,0.9284
+bvar,hierarchical_lambda,aggregate_demand,3,-0.1454,0.4032
+bvar,hierarchical_lambda,aggregate_demand,6,-0.2004,0.3408
+bvar,hierarchical_lambda,aggregate_demand,12,-0.1542,0.5412
+bvar,hierarchical_lambda,aggregate_demand,24,-0.1242,0.6364
+bvar,hierarchical_lambda,oil_specific_demand,0,0.0764,0.3304
+bvar,hierarchical_lambda,oil_specific_demand,3,0.0407,0.8092
+bvar,hierarchical_lambda,oil_specific_demand,6,-0.008,0.9676
+bvar,hierarchical_lambda,oil_specific_demand,12,-0.0955,0.7112
+bvar,hierarchical_lambda,oil_specific_demand,24,-0.1749,0.5024
+bvar,student_t,geopolitical,0,-0.0332,0.6252
+bvar,student_t,geopolitical,3,-0.3374,0.0544
+bvar,student_t,geopolitical,6,-0.519,0.022
+bvar,student_t,geopolitical,12,-0.6035,0.0228
+bvar,student_t,geopolitical,24,-0.4372,0.1012
+bvar,student_t,global_risk,0,-0.0569,0.4148
+bvar,student_t,global_risk,3,-0.0778,0.6224
+bvar,student_t,global_risk,6,-0.1644,0.4288
+bvar,student_t,global_risk,12,-0.3168,0.234
+bvar,student_t,global_risk,24,-0.3804,0.1368
+bvar,student_t,supply,0,0.1632,0.0028
+bvar,student_t,supply,3,0.3442,0.008
+bvar,student_t,supply,6,0.45,0.008
+bvar,student_t,supply,12,0.6392,0.01
+bvar,student_t,supply,24,0.8147,0.012
+bvar,student_t,aggregate_demand,0,0.0226,0.792
+bvar,student_t,aggregate_demand,3,-0.0483,0.7508
+bvar,student_t,aggregate_demand,6,-0.0553,0.7632
+bvar,student_t,aggregate_demand,12,-0.0464,0.8408
+bvar,student_t,aggregate_demand,24,-0.0448,0.8768
+bvar,student_t,oil_specific_demand,0,0.0599,0.4048
+bvar,student_t,oil_specific_demand,3,0.0206,0.9
+bvar,student_t,oil_specific_demand,6,-0.0323,0.8716
+bvar,student_t,oil_specific_demand,12,-0.1113,0.634
+bvar,student_t,oil_specific_demand,24,-0.1898,0.5168
+bvar,student_t_no_covid,geopolitical,0,-0.0254,0.7544
+bvar,student_t_no_covid,geopolitical,3,-0.3184,0.0772
+bvar,student_t_no_covid,geopolitical,6,-0.4905,0.0416
+bvar,student_t_no_covid,geopolitical,12,-0.622,0.0356
+bvar,student_t_no_covid,geopolitical,24,-0.5141,0.1056
+bvar,student_t_no_covid,global_risk,0,-0.088,0.2704
+bvar,student_t_no_covid,global_risk,3,-0.1412,0.432
+bvar,student_t_no_covid,global_risk,6,-0.2466,0.2788
+bvar,student_t_no_covid,global_risk,12,-0.4113,0.164
+bvar,student_t_no_covid,global_risk,24,-0.4801,0.1104
+bvar,student_t_no_covid,supply,0,0.1892,0.0064
+bvar,student_t_no_covid,supply,3,0.3835,0.01
+bvar,student_t_no_covid,supply,6,0.501,0.0116
+bvar,student_t_no_covid,supply,12,0.7201,0.0092
+bvar,student_t_no_covid,supply,24,0.922,0.0104
+bvar,student_t_no_covid,aggregate_demand,0,0.038,0.6868
+bvar,student_t_no_covid,aggregate_demand,3,-0.0128,0.9228
+bvar,student_t_no_covid,aggregate_demand,6,-0.0299,0.8792
+bvar,student_t_no_covid,aggregate_demand,12,-0.0429,0.864
+bvar,student_t_no_covid,aggregate_demand,24,-0.062,0.8384
+bvar,student_t_no_covid,oil_specific_demand,0,0.0767,0.328
+bvar,student_t_no_covid,oil_specific_demand,3,0.0065,0.964
+bvar,student_t_no_covid,oil_specific_demand,6,-0.0688,0.732
+bvar,student_t_no_covid,oil_specific_demand,12,-0.1889,0.484
+bvar,student_t_no_covid,oil_specific_demand,24,-0.2885,0.3988
+bvar,no_covid_dummies,geopolitical,0,0.084,0.2348
+bvar,no_covid_dummies,geopolitical,3,-0.1792,0.2588
+bvar,no_covid_dummies,geopolitical,6,-0.3301,0.1012
+bvar,no_covid_dummies,geopolitical,12,-0.4509,0.0608
+bvar,no_covid_dummies,geopolitical,24,-0.3845,0.1436
+bvar,no_covid_dummies,global_risk,0,-0.2027,0.0044
+bvar,no_covid_dummies,global_risk,3,-0.1957,0.2468
+bvar,no_covid_dummies,global_risk,6,-0.1586,0.454
+bvar,no_covid_dummies,global_risk,12,-0.2078,0.4452
+bvar,no_covid_dummies,global_risk,24,-0.1879,0.5104
+bvar,no_covid_dummies,supply,0,0.2336,0.0024
+bvar,no_covid_dummies,supply,3,0.4374,0.0036
+bvar,no_covid_dummies,supply,6,0.5682,0.002
+bvar,no_covid_dummies,supply,12,0.7351,0.0032
+bvar,no_covid_dummies,supply,24,0.6862,0.0116
+bvar,no_covid_dummies,aggregate_demand,0,0.0292,0.7676
+bvar,no_covid_dummies,aggregate_demand,3,0.0061,0.9672
+bvar,no_covid_dummies,aggregate_demand,6,-0.0708,0.7036
+bvar,no_covid_dummies,aggregate_demand,12,-0.1432,0.5452
+bvar,no_covid_dummies,aggregate_demand,24,-0.2457,0.3472
+bvar,no_covid_dummies,oil_specific_demand,0,0.1164,0.1688
+bvar,no_covid_dummies,oil_specific_demand,3,0.0236,0.8852
+bvar,no_covid_dummies,oil_specific_demand,6,-0.0575,0.7756
+bvar,no_covid_dummies,oil_specific_demand,12,-0.1565,0.5388
+bvar,no_covid_dummies,oil_specific_demand,24,-0.2197,0.396
+bvar,lags3,geopolitical,0,0.0931,0.2176
+bvar,lags3,geopolitical,3,-0.2822,0.1092
+bvar,lags3,geopolitical,6,-0.4996,0.0288
+bvar,lags3,geopolitical,12,-0.5345,0.0292
+bvar,lags3,geopolitical,24,-0.3191,0.1936
+bvar,lags3,global_risk,0,-0.0839,0.2356
+bvar,lags3,global_risk,3,-0.0418,0.7676
+bvar,lags3,global_risk,6,-0.0753,0.7084
+bvar,lags3,global_risk,12,-0.1684,0.4888
+bvar,lags3,global_risk,24,-0.1904,0.434
+bvar,lags3,supply,0,0.214,0.002
+bvar,lags3,supply,3,0.4423,0.0016
+bvar,lags3,supply,6,0.5893,0.002
+bvar,lags3,supply,12,0.7711,0.002
+bvar,lags3,supply,24,0.7789,0.004
+bvar,lags3,aggregate_demand,0,-0.0075,0.9348
+bvar,lags3,aggregate_demand,3,-0.1498,0.3952
+bvar,lags3,aggregate_demand,6,-0.1544,0.452
+bvar,lags3,aggregate_demand,12,-0.0867,0.7372
+bvar,lags3,aggregate_demand,24,-0.0058,0.9804
+bvar,lags3,oil_specific_demand,0,0.0865,0.2888
+bvar,lags3,oil_specific_demand,3,0.0742,0.658
+bvar,lags3,oil_specific_demand,6,0.0289,0.8872
+bvar,lags3,oil_specific_demand,12,-0.0534,0.8364
+bvar,lags3,oil_specific_demand,24,-0.1127,0.6392
+bvar,lags12,geopolitical,0,0.026,0.7168
+bvar,lags12,geopolitical,3,-0.3038,0.0812
+bvar,lags12,geopolitical,6,-0.4792,0.0244
+bvar,lags12,geopolitical,12,-0.527,0.0392
+bvar,lags12,geopolitical,24,-0.3502,0.1912
+bvar,lags12,global_risk,0,-0.0991,0.1568
+bvar,lags12,global_risk,3,-0.035,0.8284
+bvar,lags12,global_risk,6,-0.0436,0.8388
+bvar,lags12,global_risk,12,-0.1852,0.4912
+bvar,lags12,global_risk,24,-0.202,0.4836
+bvar,lags12,supply,0,0.2109,0.0032
+bvar,lags12,supply,3,0.4397,0.0036
+bvar,lags12,supply,6,0.5722,0.0084
+bvar,lags12,supply,12,0.7482,0.0044
+bvar,lags12,supply,24,0.6989,0.0148
+bvar,lags12,aggregate_demand,0,0.0095,0.9208
+bvar,lags12,aggregate_demand,3,-0.1346,0.448
+bvar,lags12,aggregate_demand,6,-0.1776,0.4204
+bvar,lags12,aggregate_demand,12,-0.1405,0.5912
+bvar,lags12,aggregate_demand,24,-0.0874,0.73
+bvar,lags12,oil_specific_demand,0,0.0704,0.3804
+bvar,lags12,oil_specific_demand,3,0.0353,0.844
+bvar,lags12,oil_specific_demand,6,-0.014,0.9484
+bvar,lags12,oil_specific_demand,12,-0.0917,0.7164
+bvar,lags12,oil_specific_demand,24,-0.1495,0.5096
+bvar,first_differences,geopolitical,0,0.0593,0.3824
+bvar,first_differences,geopolitical,3,-0.1157,0.4608
+bvar,first_differences,geopolitical,6,-0.2128,0.3396
+bvar,first_differences,geopolitical,12,-0.3335,0.302
+bvar,first_differences,geopolitical,24,-0.4567,0.2844
+bvar,first_differences,global_risk,0,-0.0912,0.1656
+bvar,first_differences,global_risk,3,-0.0016,0.9932
+bvar,first_differences,global_risk,6,0.0035,0.9888
+bvar,first_differences,global_risk,12,-0.0431,0.9004
+bvar,first_differences,global_risk,24,-0.0404,0.9332
+bvar,first_differences,supply,0,0.2197,0.0052
+bvar,first_differences,supply,3,0.2871,0.0308
+bvar,first_differences,supply,6,0.2661,0.0684
+bvar,first_differences,supply,12,0.2654,0.0816
+bvar,first_differences,supply,24,0.2558,0.12
+bvar,first_differences,aggregate_demand,0,0.0556,0.5892
+bvar,first_differences,aggregate_demand,3,-0.0899,0.5816
+bvar,first_differences,aggregate_demand,6,-0.1652,0.3956
+bvar,first_differences,aggregate_demand,12,-0.2088,0.3332
+bvar,first_differences,aggregate_demand,24,-0.2474,0.2912
+bvar,first_differences,oil_specific_demand,0,0.1135,0.1704
+bvar,first_differences,oil_specific_demand,3,0.0894,0.5472
+bvar,first_differences,oil_specific_demand,6,0.0891,0.5756
+bvar,first_differences,oil_specific_demand,12,0.0846,0.62
+bvar,first_differences,oil_specific_demand,24,0.0866,0.6408
+bvar,global_growth_rates,geopolitical,0,0.0339,0.6332
+bvar,global_growth_rates,geopolitical,3,-0.2677,0.0812
+bvar,global_growth_rates,geopolitical,6,-0.4462,0.022
+bvar,global_growth_rates,geopolitical,12,-0.5668,0.0172
+bvar,global_growth_rates,geopolitical,24,-0.4291,0.0624
+bvar,global_growth_rates,global_risk,0,-0.0825,0.2256
+bvar,global_growth_rates,global_risk,3,0.0714,0.6332
+bvar,global_growth_rates,global_risk,6,0.1208,0.5232
+bvar,global_growth_rates,global_risk,12,0.0602,0.8056
+bvar,global_growth_rates,global_risk,24,-0.0334,0.8824
+bvar,global_growth_rates,supply,0,0.2041,0.0112
+bvar,global_growth_rates,supply,3,0.2039,0.0804
+bvar,global_growth_rates,supply,6,0.1507,0.2028
+bvar,global_growth_rates,supply,12,0.1034,0.3356
+bvar,global_growth_rates,supply,24,0.0493,0.5452
+bvar,global_growth_rates,aggregate_demand,0,0.0608,0.5244
+bvar,global_growth_rates,aggregate_demand,3,-0.0919,0.5156
+bvar,global_growth_rates,aggregate_demand,6,-0.17,0.2588
+bvar,global_growth_rates,aggregate_demand,12,-0.153,0.334
+bvar,global_growth_rates,aggregate_demand,24,-0.0641,0.6668
+bvar,global_growth_rates,oil_specific_demand,0,0.1067,0.1824
+bvar,global_growth_rates,oil_specific_demand,3,0.0621,0.5932
+bvar,global_growth_rates,oil_specific_demand,6,0.0428,0.7128
+bvar,global_growth_rates,oil_specific_demand,12,0.0088,0.9284
+bvar,global_growth_rates,oil_specific_demand,24,-0.0221,0.802
+bvar,eur_crosses,geopolitical,0,0.0259,0.6916
+bvar,eur_crosses,geopolitical,3,-0.2591,0.09
+bvar,eur_crosses,geopolitical,6,-0.4181,0.0336
+bvar,eur_crosses,geopolitical,12,-0.4597,0.0312
+bvar,eur_crosses,geopolitical,24,-0.2701,0.1764
+bvar,eur_crosses,global_risk,0,-0.0977,0.1264
+bvar,eur_crosses,global_risk,3,-0.0332,0.8188
+bvar,eur_crosses,global_risk,6,-0.0586,0.756
+bvar,eur_crosses,global_risk,12,-0.1875,0.3976
+bvar,eur_crosses,global_risk,24,-0.2188,0.3668
+bvar,eur_crosses,supply,0,0.1956,0.0036
+bvar,eur_crosses,supply,3,0.3919,0.004
+bvar,eur_crosses,supply,6,0.5041,0.0024
+bvar,eur_crosses,supply,12,0.6624,0.004
+bvar,eur_crosses,supply,24,0.6671,0.0092
+bvar,eur_crosses,aggregate_demand,0,0.0123,0.8896
+bvar,eur_crosses,aggregate_demand,3,-0.1176,0.46
+bvar,eur_crosses,aggregate_demand,6,-0.148,0.4348
+bvar,eur_crosses,aggregate_demand,12,-0.1193,0.5952
+bvar,eur_crosses,aggregate_demand,24,-0.1095,0.6336
+bvar,eur_crosses,oil_specific_demand,0,0.0733,0.326
+bvar,eur_crosses,oil_specific_demand,3,0.0466,0.7604
+bvar,eur_crosses,oil_specific_demand,6,-0.0011,0.9932
+bvar,eur_crosses,oil_specific_demand,12,-0.0834,0.7044
+bvar,eur_crosses,oil_specific_demand,24,-0.1574,0.4728
+bvar,real_rates,geopolitical,0,0.0296,0.666
+bvar,real_rates,geopolitical,3,-0.3616,0.0356
+bvar,real_rates,geopolitical,6,-0.5806,0.006
+bvar,real_rates,geopolitical,12,-0.6466,0.0056
+bvar,real_rates,geopolitical,24,-0.3931,0.0568
+bvar,real_rates,global_risk,0,-0.0632,0.384
+bvar,real_rates,global_risk,3,0.0414,0.7736
+bvar,real_rates,global_risk,6,0.0398,0.8416
+bvar,real_rates,global_risk,12,-0.1096,0.6496
+bvar,real_rates,global_risk,24,-0.1547,0.4828
+bvar,real_rates,supply,0,0.2205,0.0024
+bvar,real_rates,supply,3,0.4178,0.0044
+bvar,real_rates,supply,6,0.4932,0.0116
+bvar,real_rates,supply,12,0.6023,0.0156
+bvar,real_rates,supply,24,0.5295,0.0292
+bvar,real_rates,aggregate_demand,0,-0.0293,0.77
+bvar,real_rates,aggregate_demand,3,-0.1977,0.2636
+bvar,real_rates,aggregate_demand,6,-0.242,0.2324
+bvar,real_rates,aggregate_demand,12,-0.1814,0.438
+bvar,real_rates,aggregate_demand,24,-0.0918,0.6756
+bvar,real_rates,oil_specific_demand,0,0.0821,0.344
+bvar,real_rates,oil_specific_demand,3,0.0797,0.6636
+bvar,real_rates,oil_specific_demand,6,0.0376,0.8596
+bvar,real_rates,oil_specific_demand,12,-0.0288,0.8992
+bvar,real_rates,oil_specific_demand,24,-0.0534,0.7624
+bvar,interbank_3m,geopolitical,0,0.0206,0.7536
+bvar,interbank_3m,geopolitical,3,-0.3133,0.0476
+bvar,interbank_3m,geopolitical,6,-0.4778,0.0184
+bvar,interbank_3m,geopolitical,12,-0.5113,0.0264
+bvar,interbank_3m,geopolitical,24,-0.3197,0.2024
+bvar,interbank_3m,global_risk,0,-0.1055,0.1328
+bvar,interbank_3m,global_risk,3,-0.0838,0.602
+bvar,interbank_3m,global_risk,6,-0.1067,0.6032
+bvar,interbank_3m,global_risk,12,-0.2598,0.3104
+bvar,interbank_3m,global_risk,24,-0.2951,0.2816
+bvar,interbank_3m,supply,0,0.2115,0.0012
+bvar,interbank_3m,supply,3,0.4338,0.002
+bvar,interbank_3m,supply,6,0.5674,0.002
+bvar,interbank_3m,supply,12,0.7845,0.0028
+bvar,interbank_3m,supply,24,0.8198,0.0052
+bvar,interbank_3m,aggregate_demand,0,0.0183,0.8404
+bvar,interbank_3m,aggregate_demand,3,-0.1067,0.5376
+bvar,interbank_3m,aggregate_demand,6,-0.148,0.4716
+bvar,interbank_3m,aggregate_demand,12,-0.1125,0.6752
+bvar,interbank_3m,aggregate_demand,24,-0.085,0.768
+bvar,interbank_3m,oil_specific_demand,0,0.0687,0.402
+bvar,interbank_3m,oil_specific_demand,3,0.0159,0.9204
+bvar,interbank_3m,oil_specific_demand,6,-0.0436,0.8212
+bvar,interbank_3m,oil_specific_demand,12,-0.1293,0.6024
+bvar,interbank_3m,oil_specific_demand,24,-0.1997,0.4508
+bvar,gdp_activity,geopolitical,0,0.0267,0.69
+bvar,gdp_activity,geopolitical,3,-0.2962,0.0796
+bvar,gdp_activity,geopolitical,6,-0.4691,0.0336
+bvar,gdp_activity,geopolitical,12,-0.5089,0.0424
+bvar,gdp_activity,geopolitical,24,-0.3112,0.2172
+bvar,gdp_activity,global_risk,0,-0.0943,0.1736
+bvar,gdp_activity,global_risk,3,-0.0203,0.8968
+bvar,gdp_activity,global_risk,6,-0.0428,0.8372
+bvar,gdp_activity,global_risk,12,-0.1769,0.4888
+bvar,gdp_activity,global_risk,24,-0.2102,0.4444
+bvar,gdp_activity,supply,0,0.214,0.0028
+bvar,gdp_activity,supply,3,0.4381,0.0016
+bvar,gdp_activity,supply,6,0.559,0.0044
+bvar,gdp_activity,supply,12,0.7456,0.0052
+bvar,gdp_activity,supply,24,0.7755,0.0056
+bvar,gdp_activity,aggregate_demand,0,0.0061,0.9464
+bvar,gdp_activity,aggregate_demand,3,-0.1424,0.4436
+bvar,gdp_activity,aggregate_demand,6,-0.1885,0.3908
+bvar,gdp_activity,aggregate_demand,12,-0.1466,0.5728
+bvar,gdp_activity,aggregate_demand,24,-0.1029,0.7068
+bvar,gdp_activity,oil_specific_demand,0,0.0827,0.32
+bvar,gdp_activity,oil_specific_demand,3,0.0566,0.7448
+bvar,gdp_activity,oil_specific_demand,6,0.0013,0.994
+bvar,gdp_activity,oil_specific_demand,12,-0.0787,0.7584
+bvar,gdp_activity,oil_specific_demand,24,-0.1338,0.5764
+bvar,fx_only,geopolitical,0,0.0382,0.5988
+bvar,fx_only,geopolitical,3,-0.2335,0.1284
+bvar,fx_only,geopolitical,6,-0.3468,0.0624
+bvar,fx_only,geopolitical,12,-0.3813,0.0788
+bvar,fx_only,geopolitical,24,-0.2661,0.2312
+bvar,fx_only,global_risk,0,-0.0806,0.2316
+bvar,fx_only,global_risk,3,0.0048,0.9728
+bvar,fx_only,global_risk,6,-0.0018,0.9924
+bvar,fx_only,global_risk,12,-0.0941,0.6868
+bvar,fx_only,global_risk,24,-0.1145,0.6292
+bvar,fx_only,supply,0,0.2222,0.0004
+bvar,fx_only,supply,3,0.4486,0.0012
+bvar,fx_only,supply,6,0.5428,0.0028
+bvar,fx_only,supply,12,0.7034,0.0064
+bvar,fx_only,supply,24,0.7354,0.0076
+bvar,fx_only,aggregate_demand,0,-0.0017,0.9884
+bvar,fx_only,aggregate_demand,3,-0.1752,0.3364
+bvar,fx_only,aggregate_demand,6,-0.2225,0.2708
+bvar,fx_only,aggregate_demand,12,-0.2074,0.3988
+bvar,fx_only,aggregate_demand,24,-0.176,0.5048
+bvar,fx_only,oil_specific_demand,0,0.0819,0.3196
+bvar,fx_only,oil_specific_demand,3,0.0589,0.7248
+bvar,fx_only,oil_specific_demand,6,0.0043,0.9852
+bvar,fx_only,oil_specific_demand,12,-0.0808,0.7444
+bvar,fx_only,oil_specific_demand,24,-0.1614,0.514
+bvar,canada,geopolitical,0,-0.024,0.7328
+bvar,canada,geopolitical,3,-0.4869,0.0016
+bvar,canada,geopolitical,6,-0.7428,0.0
+bvar,canada,geopolitical,12,-0.962,0.0
+bvar,canada,geopolitical,24,-0.8632,0.0
+bvar,canada,global_risk,0,-0.164,0.0148
+bvar,canada,global_risk,3,-0.1711,0.2392
+bvar,canada,global_risk,6,-0.1442,0.4652
+bvar,canada,global_risk,12,-0.1055,0.6916
+bvar,canada,global_risk,24,-0.1364,0.6452
+bvar,canada,supply,0,0.1768,0.0172
+bvar,canada,supply,3,0.2139,0.176
+bvar,canada,supply,6,0.285,0.1648
+bvar,canada,supply,12,0.4229,0.1236
+bvar,canada,supply,24,0.4915,0.142
+bvar,canada,aggregate_demand,0,0.0275,0.7688
+bvar,canada,aggregate_demand,3,0.1708,0.2936
+bvar,canada,aggregate_demand,6,0.233,0.2484
+bvar,canada,aggregate_demand,12,0.3016,0.238
+bvar,canada,aggregate_demand,24,0.3613,0.214
+bvar,canada,oil_specific_demand,0,0.0916,0.2084
+bvar,canada,oil_specific_demand,3,0.1889,0.1224
+bvar,canada,oil_specific_demand,6,0.2482,0.082
+bvar,canada,oil_specific_demand,12,0.2933,0.0824
+bvar,canada,oil_specific_demand,24,0.2872,0.1568
+bvar,australia,geopolitical,0,0.0358,0.6448
+bvar,australia,geopolitical,3,-0.0871,0.618
+bvar,australia,geopolitical,6,-0.1835,0.3956
+bvar,australia,geopolitical,12,-0.2812,0.2528
+bvar,australia,geopolitical,24,-0.2947,0.1852
+bvar,australia,global_risk,0,-0.3525,0.0
+bvar,australia,global_risk,3,-0.2723,0.1
+bvar,australia,global_risk,6,-0.0275,0.8956
+bvar,australia,global_risk,12,0.1603,0.4724
+bvar,australia,global_risk,24,0.0659,0.7364
+bvar,australia,supply,0,0.1205,0.1232
+bvar,australia,supply,3,0.1731,0.3264
+bvar,australia,supply,6,0.119,0.5524
+bvar,australia,supply,12,0.092,0.6916
+bvar,australia,supply,24,0.0918,0.6832
+bvar,australia,aggregate_demand,0,0.1035,0.2256
+bvar,australia,aggregate_demand,3,0.3475,0.0424
+bvar,australia,aggregate_demand,6,0.3896,0.0372
+bvar,australia,aggregate_demand,12,0.3849,0.0316
+bvar,australia,aggregate_demand,24,0.2963,0.0432
+bvar,australia,oil_specific_demand,0,0.0381,0.614
+bvar,australia,oil_specific_demand,3,0.1113,0.464
+bvar,australia,oil_specific_demand,6,0.1854,0.2408
+bvar,australia,oil_specific_demand,12,0.2396,0.1044
+bvar,australia,oil_specific_demand,24,0.1989,0.1152
+bvar,kilian_murphy_bound,geopolitical,0,0.0274,0.708
+bvar,kilian_murphy_bound,geopolitical,3,-0.2887,0.078
+bvar,kilian_murphy_bound,geopolitical,6,-0.4649,0.031
+bvar,kilian_murphy_bound,geopolitical,12,-0.5203,0.03
+bvar,kilian_murphy_bound,geopolitical,24,-0.3189,0.198
+bvar,kilian_murphy_bound,global_risk,0,-0.0943,0.168
+bvar,kilian_murphy_bound,global_risk,3,-0.0425,0.797
+bvar,kilian_murphy_bound,global_risk,6,-0.0528,0.806
+bvar,kilian_murphy_bound,global_risk,12,-0.1873,0.459
+bvar,kilian_murphy_bound,global_risk,24,-0.2292,0.411
+bvar,kilian_murphy_bound,supply,0,0.1577,0.007
+bvar,kilian_murphy_bound,supply,3,0.4324,0.001
+bvar,kilian_murphy_bound,supply,6,0.5918,0.002
+bvar,kilian_murphy_bound,supply,12,0.7887,0.003
+bvar,kilian_murphy_bound,supply,24,0.8177,0.004
+bvar,kilian_murphy_bound,aggregate_demand,0,0.0512,0.531
+bvar,kilian_murphy_bound,aggregate_demand,3,-0.0373,0.781
+bvar,kilian_murphy_bound,aggregate_demand,6,-0.0406,0.788
+bvar,kilian_murphy_bound,aggregate_demand,12,0.0605,0.732
+bvar,kilian_murphy_bound,aggregate_demand,24,0.0984,0.6
+bvar,kilian_murphy_bound,oil_specific_demand,0,0.1585,0.015
+bvar,kilian_murphy_bound,oil_specific_demand,3,0.2128,0.059
+bvar,kilian_murphy_bound,oil_specific_demand,6,0.2081,0.075
+bvar,kilian_murphy_bound,oil_specific_demand,12,0.2041,0.099
+bvar,kilian_murphy_bound,oil_specific_demand,24,0.1387,0.309
+bvar,pre2015,geopolitical,0,-0.0231,0.754
+bvar,pre2015,geopolitical,3,-0.2958,0.124
+bvar,pre2015,geopolitical,6,-0.4927,0.044
+bvar,pre2015,geopolitical,12,-0.5036,0.0352
+bvar,pre2015,geopolitical,24,-0.2203,0.2808
+bvar,pre2015,global_risk,0,-0.0045,0.9568
+bvar,pre2015,global_risk,3,-0.025,0.8896
+bvar,pre2015,global_risk,6,0.0201,0.926
+bvar,pre2015,global_risk,12,0.0449,0.8644
+bvar,pre2015,global_risk,24,-0.0276,0.8816
+bvar,pre2015,supply,0,0.1105,0.2028
+bvar,pre2015,supply,3,0.5158,0.0084
+bvar,pre2015,supply,6,0.6495,0.0108
+bvar,pre2015,supply,12,0.5904,0.0552
+bvar,pre2015,supply,24,0.2604,0.4388
+bvar,pre2015,aggregate_demand,0,0.095,0.3248
+bvar,pre2015,aggregate_demand,3,-0.0096,0.9672
+bvar,pre2015,aggregate_demand,6,-0.0415,0.8788
+bvar,pre2015,aggregate_demand,12,-0.0763,0.7992
+bvar,pre2015,aggregate_demand,24,-0.0516,0.8404
+bvar,pre2015,oil_specific_demand,0,0.0316,0.704
+bvar,pre2015,oil_specific_demand,3,0.0388,0.8624
+bvar,pre2015,oil_specific_demand,6,-0.0333,0.8916
+bvar,pre2015,oil_specific_demand,12,-0.0615,0.78
+bvar,pre2015,oil_specific_demand,24,-0.0541,0.7168
+bvar,post2015,geopolitical,0,-0.0028,0.976
+bvar,post2015,geopolitical,3,-0.5226,0.0564
+bvar,post2015,geopolitical,6,-0.7557,0.014
+bvar,post2015,geopolitical,12,-0.5255,0.0716
+bvar,post2015,geopolitical,24,-0.1825,0.3284
+bvar,post2015,global_risk,0,-0.2644,0.0036
+bvar,post2015,global_risk,3,-0.1811,0.4024
+bvar,post2015,global_risk,6,-0.2313,0.342
+bvar,post2015,global_risk,12,-0.2212,0.3284
+bvar,post2015,global_risk,24,-0.0655,0.6636
+bvar,post2015,supply,0,0.1774,0.0636
+bvar,post2015,supply,3,0.2603,0.2476
+bvar,post2015,supply,6,0.1884,0.5508
+bvar,post2015,supply,12,0.0416,0.8908
+bvar,post2015,supply,24,-0.0644,0.7496
+bvar,post2015,aggregate_demand,0,0.0329,0.7404
+bvar,post2015,aggregate_demand,3,0.2059,0.2756
+bvar,post2015,aggregate_demand,6,0.2481,0.1972
+bvar,post2015,aggregate_demand,12,0.09,0.5876
+bvar,post2015,aggregate_demand,24,-0.1434,0.3084
+bvar,post2015,oil_specific_demand,0,0.1205,0.1552
+bvar,post2015,oil_specific_demand,3,0.2016,0.218
+bvar,post2015,oil_specific_demand,6,0.2788,0.1128
+bvar,post2015,oil_specific_demand,12,0.1182,0.402
+bvar,post2015,oil_specific_demand,24,-0.0931,0.4248
+bvar,lambda_005,geopolitical,0,-0.0045,0.913
+bvar,lambda_005,geopolitical,3,-0.2538,0.098
+bvar,lambda_005,geopolitical,6,-0.4063,0.061
+bvar,lambda_005,geopolitical,12,-0.4554,0.064
+bvar,lambda_005,geopolitical,24,-0.2729,0.238
+bvar,lambda_005,global_risk,0,-0.0425,0.408
+bvar,lambda_005,global_risk,3,-0.0187,0.891
+bvar,lambda_005,global_risk,6,-0.0415,0.821
+bvar,lambda_005,global_risk,12,-0.126,0.595
+bvar,lambda_005,global_risk,24,-0.1561,0.546
+bvar,lambda_005,supply,0,0.1133,0.011
+bvar,lambda_005,supply,3,0.3166,0.01
+bvar,lambda_005,supply,6,0.4598,0.017
+bvar,lambda_005,supply,12,0.6592,0.01
+bvar,lambda_005,supply,24,0.745,0.013
+bvar,lambda_005,aggregate_demand,0,-0.0084,0.891
+bvar,lambda_005,aggregate_demand,3,-0.0769,0.554
+bvar,lambda_005,aggregate_demand,6,-0.0821,0.603
+bvar,lambda_005,aggregate_demand,12,-0.0708,0.741
+bvar,lambda_005,aggregate_demand,24,-0.0781,0.76
+bvar,lambda_005,oil_specific_demand,0,0.0314,0.506
+bvar,lambda_005,oil_specific_demand,3,0.0066,0.951
+bvar,lambda_005,oil_specific_demand,6,-0.025,0.862
+bvar,lambda_005,oil_specific_demand,12,-0.0826,0.692
+bvar,lambda_005,oil_specific_demand,24,-0.1501,0.517
+bvar,lambda_02,geopolitical,0,0.0717,0.375
+bvar,lambda_02,geopolitical,3,-0.2742,0.098
+bvar,lambda_02,geopolitical,6,-0.4215,0.035
+bvar,lambda_02,geopolitical,12,-0.492,0.034
+bvar,lambda_02,geopolitical,24,-0.3495,0.193
+bvar,lambda_02,global_risk,0,-0.1383,0.083
+bvar,lambda_02,global_risk,3,-0.0265,0.889
+bvar,lambda_02,global_risk,6,-0.0311,0.891
+bvar,lambda_02,global_risk,12,-0.1728,0.481
+bvar,lambda_02,global_risk,24,-0.2341,0.384
+bvar,lambda_02,supply,0,0.2714,0.002
+bvar,lambda_02,supply,3,0.4743,0.006
+bvar,lambda_02,supply,6,0.5561,0.005
+bvar,lambda_02,supply,12,0.7239,0.001
+bvar,lambda_02,supply,24,0.7199,0.008
+bvar,lambda_02,aggregate_demand,0,0.0512,0.68
+bvar,lambda_02,aggregate_demand,3,-0.179,0.374
+bvar,lambda_02,aggregate_demand,6,-0.2878,0.205
+bvar,lambda_02,aggregate_demand,12,-0.2378,0.367
+bvar,lambda_02,aggregate_demand,24,-0.1904,0.495
+bvar,lambda_02,oil_specific_demand,0,0.1382,0.195
+bvar,lambda_02,oil_specific_demand,3,0.0663,0.75
+bvar,lambda_02,oil_specific_demand,6,0.0085,0.965
+bvar,lambda_02,oil_specific_demand,12,-0.09,0.738
+bvar,lambda_02,oil_specific_demand,24,-0.1768,0.472
+bvar,lambda_05,geopolitical,0,0.1072,0.202
+bvar,lambda_05,geopolitical,3,-0.2592,0.125
+bvar,lambda_05,geopolitical,6,-0.3813,0.055
+bvar,lambda_05,geopolitical,12,-0.4338,0.084
+bvar,lambda_05,geopolitical,24,-0.3274,0.245
+bvar,lambda_05,global_risk,0,-0.1578,0.054
+bvar,lambda_05,global_risk,3,0.004,0.987
+bvar,lambda_05,global_risk,6,0.0164,0.938
+bvar,lambda_05,global_risk,12,-0.1246,0.664
+bvar,lambda_05,global_risk,24,-0.2082,0.486
+bvar,lambda_05,supply,0,0.3071,0.001
+bvar,lambda_05,supply,3,0.5244,0.003
+bvar,lambda_05,supply,6,0.5666,0.012
+bvar,lambda_05,supply,12,0.6764,0.006
+bvar,lambda_05,supply,24,0.6328,0.034
+bvar,lambda_05,aggregate_demand,0,0.1022,0.433
+bvar,lambda_05,aggregate_demand,3,-0.1463,0.479
+bvar,lambda_05,aggregate_demand,6,-0.3065,0.191
+bvar,lambda_05,aggregate_demand,12,-0.321,0.259
+bvar,lambda_05,aggregate_demand,24,-0.2895,0.33
+bvar,lambda_05,oil_specific_demand,0,0.1719,0.144
+bvar,lambda_05,oil_specific_demand,3,0.0723,0.738
+bvar,lambda_05,oil_specific_demand,6,0.0792,0.772
+bvar,lambda_05,oil_specific_demand,12,-0.0319,0.916
+bvar,lambda_05,oil_specific_demand,24,-0.1492,0.558
+bvar,lambda_10,geopolitical,0,0.1234,0.15
+bvar,lambda_10,geopolitical,3,-0.2634,0.146
+bvar,lambda_10,geopolitical,6,-0.3947,0.055
+bvar,lambda_10,geopolitical,12,-0.426,0.095
+bvar,lambda_10,geopolitical,24,-0.3206,0.29
+bvar,lambda_10,global_risk,0,-0.1619,0.046
+bvar,lambda_10,global_risk,3,0.0124,0.944
+bvar,lambda_10,global_risk,6,0.0213,0.927
+bvar,lambda_10,global_risk,12,-0.0866,0.739
+bvar,lambda_10,global_risk,24,-0.1815,0.538
+bvar,lambda_10,supply,0,0.3142,0.002
+bvar,lambda_10,supply,3,0.543,0.004
+bvar,lambda_10,supply,6,0.5752,0.015
+bvar,lambda_10,supply,12,0.6931,0.006
+bvar,lambda_10,supply,24,0.6317,0.048
+bvar,lambda_10,aggregate_demand,0,0.123,0.363
+bvar,lambda_10,aggregate_demand,3,-0.1526,0.527
+bvar,lambda_10,aggregate_demand,6,-0.3357,0.21
+bvar,lambda_10,aggregate_demand,12,-0.3969,0.188
+bvar,lambda_10,aggregate_demand,24,-0.3932,0.196
+bvar,lambda_10,oil_specific_demand,0,0.173,0.135
+bvar,lambda_10,oil_specific_demand,3,0.0492,0.841
+bvar,lambda_10,oil_specific_demand,6,0.1239,0.643
+bvar,lambda_10,oil_specific_demand,12,0.0216,0.943
+bvar,lambda_10,oil_specific_demand,24,-0.1293,0.652
+channel_counterfactual,baseline,geopolitical,0,0.029,0.6714
+channel_counterfactual,baseline,geopolitical,3,-0.2889,0.0876
+channel_counterfactual,baseline,geopolitical,6,-0.4607,0.0354
+channel_counterfactual,baseline,geopolitical,12,-0.5095,0.0394
+channel_counterfactual,baseline,geopolitical,24,-0.3144,0.202
+channel_counterfactual,Brent held at 0 (oil-specific-demand offset),geopolitical,0,0.0203,0.783
+channel_counterfactual,Brent held at 0 (oil-specific-demand offset),geopolitical,3,-0.2352,0.3442
+channel_counterfactual,Brent held at 0 (oil-specific-demand offset),geopolitical,6,-0.4187,0.298
+channel_counterfactual,Brent held at 0 (oil-specific-demand offset),geopolitical,12,-0.5626,0.2896
+channel_counterfactual,Brent held at 0 (oil-specific-demand offset),geopolitical,24,-0.5507,0.3404
+channel_counterfactual,Brent held at 0 (supply offset),geopolitical,0,0.0172,0.8086
+channel_counterfactual,Brent held at 0 (supply offset),geopolitical,3,-0.1543,0.4058
+channel_counterfactual,Brent held at 0 (supply offset),geopolitical,6,-0.1832,0.5356
+channel_counterfactual,Brent held at 0 (supply offset),geopolitical,12,0.0157,0.9668
+channel_counterfactual,Brent held at 0 (supply offset),geopolitical,24,0.3468,0.3124
+channel_counterfactual,Brent held at 0 (aggregate-demand offset),geopolitical,0,0.0297,0.6772
+channel_counterfactual,Brent held at 0 (aggregate-demand offset),geopolitical,3,-0.3236,0.0704
+channel_counterfactual,Brent held at 0 (aggregate-demand offset),geopolitical,6,-0.5577,0.022
+channel_counterfactual,Brent held at 0 (aggregate-demand offset),geopolitical,12,-0.6463,0.0302
+channel_counterfactual,Brent held at 0 (aggregate-demand offset),geopolitical,24,-0.4423,0.1926
+channel_counterfactual,VIX held at 0,geopolitical,0,0.0377,0.5732
+channel_counterfactual,VIX held at 0,geopolitical,3,-0.29,0.0878
+channel_counterfactual,VIX held at 0,geopolitical,6,-0.4565,0.0342
+channel_counterfactual,VIX held at 0,geopolitical,12,-0.5013,0.0382
+channel_counterfactual,VIX held at 0,geopolitical,24,-0.3095,0.2014
+channel_counterfactual,Brent and VIX held at 0 (aggregate-demand offset),geopolitical,0,0.0397,0.5724
+channel_counterfactual,Brent and VIX held at 0 (aggregate-demand offset),geopolitical,3,-0.3207,0.0704
+channel_counterfactual,Brent and VIX held at 0 (aggregate-demand offset),geopolitical,6,-0.5507,0.0226
+channel_counterfactual,Brent and VIX held at 0 (aggregate-demand offset),geopolitical,12,-0.635,0.0292
+channel_counterfactual,Brent and VIX held at 0 (aggregate-demand offset),geopolitical,24,-0.4331,0.1924
+proxy_svar,geo_threats_sd2,proxy,0,0.1967,0.0012
+proxy_svar,geo_threats_sd2,proxy,3,0.4268,0.0032
+proxy_svar,geo_threats_sd2,proxy,6,0.5693,0.0016
+proxy_svar,geo_threats_sd2,proxy,12,0.7513,0.0016
+proxy_svar,geo_threats_sd2,proxy,24,0.6767,0.012
+proxy_svar,geo_threats_sd2_onset,proxy,0,0.1773,0.0048
+proxy_svar,geo_threats_sd2_onset,proxy,3,0.0954,0.512
+proxy_svar,geo_threats_sd2_onset,proxy,6,0.0702,0.668
+proxy_svar,geo_threats_sd2_onset,proxy,12,0.1757,0.3896
+proxy_svar,geo_threats_sd2_onset,proxy,24,0.1915,0.4048
+proxy_svar,geo_all_sd2,proxy,0,0.1768,0.0056
+proxy_svar,geo_all_sd2,proxy,3,0.3163,0.0196
+proxy_svar,geo_all_sd2,proxy,6,0.4138,0.0164
+proxy_svar,geo_all_sd2,proxy,12,0.5699,0.0096
+proxy_svar,geo_all_sd2,proxy,24,0.5086,0.0464
+proxy_svar,geo_broad_sd2,proxy,0,0.1094,0.0888
+proxy_svar,geo_broad_sd2,proxy,3,0.256,0.07
+proxy_svar,geo_broad_sd2,proxy,6,0.3413,0.048
+proxy_svar,geo_broad_sd2,proxy,12,0.4296,0.042
+proxy_svar,geo_broad_sd2,proxy,24,0.3209,0.1996
+proxy_svar,kanzig,proxy,0,0.0703,0.3408
+proxy_svar,kanzig,proxy,3,-0.1358,0.3968
+proxy_svar,kanzig,proxy,6,-0.2124,0.2956
+proxy_svar,kanzig,proxy,12,-0.1495,0.5488
+proxy_svar,kanzig,proxy,24,-0.0725,0.7928
+h2_gap_per10_brent,proxy geo_threats_sd2 vs sign-identified supply,geo minus ref,3,-0.2178,0.51
+h2_gap_per10_brent,proxy geo_threats_sd2 vs sign-identified supply,geo minus ref,12,-0.3702,0.5012
+h2_gap_per10_brent,proxy geo_threats_sd2 vs sign-identified supply,geo minus ref,24,-0.5043,0.3648
+h2_gap_per10_brent,proxy geo_threats_sd2 vs Kanzig proxy,geo minus ref,3,0.8808,0.0028
+h2_gap_per10_brent,proxy geo_threats_sd2 vs Kanzig proxy,geo minus ref,12,1.38,0.0016
+h2_gap_per10_brent,proxy geo_threats_sd2 vs Kanzig proxy,geo minus ref,24,1.1374,0.0092
+h2_gap_per10_brent,proxy geo_threats_sd2_onset vs sign-identified supply,geo minus ref,3,-0.7266,0.0064
+h2_gap_per10_brent,proxy geo_threats_sd2_onset vs sign-identified supply,geo minus ref,12,-1.2456,0.002
+h2_gap_per10_brent,proxy geo_threats_sd2_onset vs sign-identified supply,geo minus ref,24,-1.2653,0.0044
+h2_gap_per10_brent,proxy geo_threats_sd2_onset vs Kanzig proxy,geo minus ref,3,0.3594,0.0656
+h2_gap_per10_brent,proxy geo_threats_sd2_onset vs Kanzig proxy,geo minus ref,12,0.4971,0.0956
+h2_gap_per10_brent,proxy geo_threats_sd2_onset vs Kanzig proxy,geo minus ref,24,0.3843,0.196
+h2_gap_per10_brent,proxy geo_all_sd2 vs sign-identified supply,geo minus ref,3,-0.4068,0.1316
+h2_gap_per10_brent,proxy geo_all_sd2 vs sign-identified supply,geo minus ref,12,-0.6905,0.1256
+h2_gap_per10_brent,proxy geo_all_sd2 vs sign-identified supply,geo minus ref,24,-0.7978,0.0708
+h2_gap_per10_brent,proxy geo_all_sd2 vs Kanzig proxy,geo minus ref,3,0.6772,0.004
+h2_gap_per10_brent,proxy geo_all_sd2 vs Kanzig proxy,geo minus ref,12,1.0402,0.0036
+h2_gap_per10_brent,proxy geo_all_sd2 vs Kanzig proxy,geo minus ref,24,0.8316,0.028
+h2_gap_per10_brent,proxy geo_broad_sd2 vs sign-identified supply,geo minus ref,3,-0.4342,0.2156
+h2_gap_per10_brent,proxy geo_broad_sd2 vs sign-identified supply,geo minus ref,12,-0.788,0.1564
+h2_gap_per10_brent,proxy geo_broad_sd2 vs sign-identified supply,geo minus ref,24,-0.9877,0.0664
+h2_gap_per10_brent,proxy geo_broad_sd2 vs Kanzig proxy,geo minus ref,3,0.673,0.018
+h2_gap_per10_brent,proxy geo_broad_sd2 vs Kanzig proxy,geo minus ref,12,0.9817,0.0292
+h2_gap_per10_brent,proxy geo_broad_sd2 vs Kanzig proxy,geo minus ref,24,0.6653,0.1476
+pre_minus_post,pre_minus_post,geopolitical,0,-0.0214,0.872
+pre_minus_post,pre_minus_post,geopolitical,3,0.2193,0.5124
+pre_minus_post,pre_minus_post,geopolitical,6,0.2637,0.5252
+pre_minus_post,pre_minus_post,geopolitical,12,0.0153,0.9676
+pre_minus_post,pre_minus_post,geopolitical,24,-0.0281,0.9296
+pre_minus_post,pre_minus_post,global_risk,0,0.2576,0.0412
+pre_minus_post,pre_minus_post,global_risk,3,0.1576,0.574
+pre_minus_post,pre_minus_post,global_risk,6,0.2506,0.476
+pre_minus_post,pre_minus_post,global_risk,12,0.2764,0.46
+pre_minus_post,pre_minus_post,global_risk,24,0.04,0.8808
+pre_minus_post,pre_minus_post,supply,0,-0.0718,0.5832
+pre_minus_post,pre_minus_post,supply,3,0.2446,0.4028
+pre_minus_post,pre_minus_post,supply,6,0.4628,0.2468
+pre_minus_post,pre_minus_post,supply,12,0.5606,0.2292
+pre_minus_post,pre_minus_post,supply,24,0.3373,0.4436
+pre_minus_post,pre_minus_post,aggregate_demand,0,0.0589,0.6756
+pre_minus_post,pre_minus_post,aggregate_demand,3,-0.2238,0.4736
+pre_minus_post,pre_minus_post,aggregate_demand,6,-0.3062,0.4012
+pre_minus_post,pre_minus_post,aggregate_demand,12,-0.1821,0.6232
+pre_minus_post,pre_minus_post,aggregate_demand,24,0.1087,0.7324
+pre_minus_post,pre_minus_post,oil_specific_demand,0,-0.0883,0.4592
+pre_minus_post,pre_minus_post,oil_specific_demand,3,-0.1707,0.5272
+pre_minus_post,pre_minus_post,oil_specific_demand,6,-0.3176,0.3044
+pre_minus_post,pre_minus_post,oil_specific_demand,12,-0.1991,0.4936
+pre_minus_post,pre_minus_post,oil_specific_demand,24,0.0418,0.8508
+lp_la_la_linear,lp_la,geopolitical,0,0.1063,0.3312
+lp_la_la_linear,lp_la,geopolitical,1,0.0908,0.6526
+lp_la_la_linear,lp_la,geopolitical,2,-0.1704,0.4951
+lp_la_la_linear,lp_la,geopolitical,3,-0.3607,0.1379
+lp_la_la_linear,lp_la,geopolitical,4,-0.5129,0.0409
+lp_la_la_linear,lp_la,geopolitical,5,-0.5217,0.0484
+lp_la_la_linear,lp_la,geopolitical,6,-0.7064,0.0117
+lp_la_la_linear,lp_la,geopolitical,7,-0.6825,0.0259
+lp_la_la_linear,lp_la,geopolitical,8,-0.6627,0.0363
+lp_la_la_linear,lp_la,geopolitical,9,-0.7616,0.0172
+lp_la_la_linear,lp_la,geopolitical,10,-0.7444,0.0164
+lp_la_la_linear,lp_la,geopolitical,11,-0.6561,0.0313
+lp_la_la_linear,lp_la,geopolitical,12,-0.7088,0.0243
+lp_la_la_linear,lp_la,geopolitical,13,-0.7833,0.0165
+lp_la_la_linear,lp_la,geopolitical,14,-0.8093,0.0114
+lp_la_la_linear,lp_la,geopolitical,15,-0.7377,0.0218
+lp_la_la_linear,lp_la,geopolitical,16,-0.7089,0.0267
+lp_la_la_linear,lp_la,geopolitical,17,-0.6512,0.0411
+lp_la_la_linear,lp_la,geopolitical,18,-0.6864,0.0389
+lp_la_la_linear,lp_la,geopolitical,19,-0.6564,0.0396
+lp_la_la_linear,lp_la,geopolitical,20,-0.7298,0.0142
+lp_la_la_linear,lp_la,geopolitical,21,-0.8013,0.0071
+lp_la_la_linear,lp_la,geopolitical,22,-0.8382,0.0069
+lp_la_la_linear,lp_la,geopolitical,23,-0.9066,0.0041
+lp_la_la_linear,lp_la,geopolitical,24,-0.9729,0.0024
+lp_la_la_linear,lp_la,supply,0,0.3679,0.0004
+lp_la_la_linear,lp_la,supply,1,0.4924,0.0003
+lp_la_la_linear,lp_la,supply,2,0.6015,0.0001
+lp_la_la_linear,lp_la,supply,3,0.5617,0.0015
+lp_la_la_linear,lp_la,supply,4,0.5652,0.0815
+lp_la_la_linear,lp_la,supply,5,0.7392,0.0457
+lp_la_la_linear,lp_la,supply,6,0.815,0.0437
+lp_la_la_linear,lp_la,supply,7,0.9382,0.0235
+lp_la_la_linear,lp_la,supply,8,1.1715,0.0057
+lp_la_la_linear,lp_la,supply,9,1.2828,0.0072
+lp_la_la_linear,lp_la,supply,10,1.1275,0.0216
+lp_la_la_linear,lp_la,supply,11,0.8757,0.0814
+lp_la_la_linear,lp_la,supply,12,0.758,0.1546
+lp_la_la_linear,lp_la,supply,13,0.619,0.262
+lp_la_la_linear,lp_la,supply,14,0.5494,0.2904
+lp_la_la_linear,lp_la,supply,15,0.6343,0.2134
+lp_la_la_linear,lp_la,supply,16,0.6562,0.1786
+lp_la_la_linear,lp_la,supply,17,0.6182,0.1777
+lp_la_la_linear,lp_la,supply,18,0.696,0.1062
+lp_la_la_linear,lp_la,supply,19,0.8065,0.0589
+lp_la_la_linear,lp_la,supply,20,0.9592,0.031
+lp_la_la_linear,lp_la,supply,21,0.8802,0.0536
+lp_la_la_linear,lp_la,supply,22,0.77,0.0919
+lp_la_la_linear,lp_la,supply,23,0.8457,0.0668
+lp_la_la_linear,lp_la,supply,24,0.8208,0.0672
+lp_iv_ar,geo_threats_sd2 / NOK - SEK,iv,0,0.7218,0.1761
+lp_iv_ar,geo_threats_sd2 / NOK - SEK,iv,1,1.7767,0.0957
+lp_iv_ar,geo_threats_sd2 / NOK - SEK,iv,2,3.0758,0.0157
+lp_iv_ar,geo_threats_sd2 / NOK - SEK,iv,3,4.6956,0.0031
+lp_iv_ar,geo_threats_sd2 / NOK - SEK,iv,4,4.1882,0.0086
+lp_iv_ar,geo_threats_sd2 / NOK - SEK,iv,5,2.1351,0.1093
+lp_iv_ar,geo_threats_sd2 / NOK - SEK,iv,6,2.2456,0.1253
+lp_iv_ar,geo_threats_sd2 / NOK - SEK,iv,7,2.8049,0.109
+lp_iv_ar,geo_threats_sd2 / NOK - SEK,iv,8,1.9354,0.3376
+lp_iv_ar,geo_threats_sd2 / NOK - SEK,iv,9,1.7346,0.4761
+lp_iv_ar,geo_threats_sd2 / NOK - SEK,iv,10,1.2856,0.6407
+lp_iv_ar,geo_threats_sd2 / NOK - SEK,iv,11,1.075,0.7035
+lp_iv_ar,geo_threats_sd2 / NOK - SEK,iv,12,0.9278,0.675
+lp_iv_ar,geo_threats_sd2 / NOK - SEK,iv,13,0.1712,0.933
+lp_iv_ar,geo_threats_sd2 / NOK - SEK,iv,14,0.6347,0.7516
+lp_iv_ar,geo_threats_sd2 / NOK - SEK,iv,15,0.713,0.7362
+lp_iv_ar,geo_threats_sd2 / NOK - SEK,iv,16,0.695,0.7416
+lp_iv_ar,geo_threats_sd2 / NOK - SEK,iv,17,0.1868,0.9189
+lp_iv_ar,geo_threats_sd2 / NOK - SEK,iv,18,0.9909,0.591
+lp_iv_ar,geo_threats_sd2 / NOK - SEK,iv,19,1.0815,0.5461
+lp_iv_ar,geo_threats_sd2 / NOK - SEK,iv,20,1.1607,0.5138
+lp_iv_ar,geo_threats_sd2 / NOK - SEK,iv,21,1.2324,0.4557
+lp_iv_ar,geo_threats_sd2 / NOK - SEK,iv,22,0.4152,0.7957
+lp_iv_ar,geo_threats_sd2 / NOK - SEK,iv,23,1.0049,0.5208
+lp_iv_ar,geo_threats_sd2 / NOK - SEK,iv,24,0.5956,0.7072
+lp_iv_ar,geo_threats_sd2 / NOK,iv,0,1.4163,0.0044
+lp_iv_ar,geo_threats_sd2 / NOK,iv,1,2.1308,0.017
+lp_iv_ar,geo_threats_sd2 / NOK,iv,2,2.6492,0.0219
+lp_iv_ar,geo_threats_sd2 / NOK,iv,3,3.665,0.032
+lp_iv_ar,geo_threats_sd2 / NOK,iv,4,2.9184,0.1183
+lp_iv_ar,geo_threats_sd2 / NOK,iv,5,1.6094,0.3957
+lp_iv_ar,geo_threats_sd2 / NOK,iv,6,1.9522,0.2157
+lp_iv_ar,geo_threats_sd2 / NOK,iv,7,1.5171,0.3835
+lp_iv_ar,geo_threats_sd2 / NOK,iv,8,0.2786,0.8949
+lp_iv_ar,geo_threats_sd2 / NOK,iv,9,-0.149,0.949
+lp_iv_ar,geo_threats_sd2 / NOK,iv,10,0.1543,0.9517
+lp_iv_ar,geo_threats_sd2 / NOK,iv,11,0.1266,0.9636
+lp_iv_ar,geo_threats_sd2 / NOK,iv,12,-0.2438,0.9251
+lp_iv_ar,geo_threats_sd2 / NOK,iv,13,-0.9292,0.7093
+lp_iv_ar,geo_threats_sd2 / NOK,iv,14,-0.1952,0.9318
+lp_iv_ar,geo_threats_sd2 / NOK,iv,15,0.2104,0.9388
+lp_iv_ar,geo_threats_sd2 / NOK,iv,16,-0.032,0.991
+lp_iv_ar,geo_threats_sd2 / NOK,iv,17,0.1444,0.9508
+lp_iv_ar,geo_threats_sd2 / NOK,iv,18,0.4542,0.8349
+lp_iv_ar,geo_threats_sd2 / NOK,iv,19,-0.09,0.9674
+lp_iv_ar,geo_threats_sd2 / NOK,iv,20,-0.4815,0.8284
+lp_iv_ar,geo_threats_sd2 / NOK,iv,21,-1.172,0.5411
+lp_iv_ar,geo_threats_sd2 / NOK,iv,22,-0.9506,0.6004
+lp_iv_ar,geo_threats_sd2 / NOK,iv,23,-0.0922,0.9591
+lp_iv_ar,geo_threats_sd2 / NOK,iv,24,-0.7507,0.6482
+lp_iv_ar,geo_threats_sd2 / SEK,iv,0,0.6702,0.0844
+lp_iv_ar,geo_threats_sd2 / SEK,iv,1,0.2296,0.742
+lp_iv_ar,geo_threats_sd2 / SEK,iv,2,-0.594,0.4305
+lp_iv_ar,geo_threats_sd2 / SEK,iv,3,-1.2379,0.146
+lp_iv_ar,geo_threats_sd2 / SEK,iv,4,-1.3005,0.2063
+lp_iv_ar,geo_threats_sd2 / SEK,iv,5,-0.2118,0.828
+lp_iv_ar,geo_threats_sd2 / SEK,iv,6,0.0059,0.9951
+lp_iv_ar,geo_threats_sd2 / SEK,iv,7,-0.8801,0.4145
+lp_iv_ar,geo_threats_sd2 / SEK,iv,8,-1.1927,0.3072
+lp_iv_ar,geo_threats_sd2 / SEK,iv,9,-1.3192,0.2934
+lp_iv_ar,geo_threats_sd2 / SEK,iv,10,-0.5755,0.6789
+lp_iv_ar,geo_threats_sd2 / SEK,iv,11,-0.2762,0.847
+lp_iv_ar,geo_threats_sd2 / SEK,iv,12,-0.3091,0.8181
+lp_iv_ar,geo_threats_sd2 / SEK,iv,13,-0.539,0.6723
+lp_iv_ar,geo_threats_sd2 / SEK,iv,14,-0.2664,0.8221
+lp_iv_ar,geo_threats_sd2 / SEK,iv,15,-0.2477,0.8495
+lp_iv_ar,geo_threats_sd2 / SEK,iv,16,-0.5322,0.7291
+lp_iv_ar,geo_threats_sd2 / SEK,iv,17,0.0341,0.9822
+lp_iv_ar,geo_threats_sd2 / SEK,iv,18,-0.3669,0.8004
+lp_iv_ar,geo_threats_sd2 / SEK,iv,19,-0.9031,0.4988
+lp_iv_ar,geo_threats_sd2 / SEK,iv,20,-1.3126,0.3195
+lp_iv_ar,geo_threats_sd2 / SEK,iv,21,-1.9416,0.1729
+lp_iv_ar,geo_threats_sd2 / SEK,iv,22,-0.9642,0.4716
+lp_iv_ar,geo_threats_sd2 / SEK,iv,23,-0.7366,0.6081
+lp_iv_ar,geo_threats_sd2 / SEK,iv,24,-0.8806,0.5469
+lp_iv_ar,geo_threats_sd2_onset / NOK - SEK,iv,0,0.1762,0.7933
+lp_iv_ar,geo_threats_sd2_onset / NOK - SEK,iv,1,0.1917,0.8255
+lp_iv_ar,geo_threats_sd2_onset / NOK - SEK,iv,2,0.4719,0.6245
+lp_iv_ar,geo_threats_sd2_onset / NOK - SEK,iv,3,0.9642,0.2995
+lp_iv_ar,geo_threats_sd2_onset / NOK - SEK,iv,4,0.4949,0.5222
+lp_iv_ar,geo_threats_sd2_onset / NOK - SEK,iv,5,0.0777,0.9382
+lp_iv_ar,geo_threats_sd2_onset / NOK - SEK,iv,6,0.1687,0.8831
+lp_iv_ar,geo_threats_sd2_onset / NOK - SEK,iv,7,0.6139,0.6581
+lp_iv_ar,geo_threats_sd2_onset / NOK - SEK,iv,8,-0.0813,0.9585
+lp_iv_ar,geo_threats_sd2_onset / NOK - SEK,iv,9,0.489,0.7694
+lp_iv_ar,geo_threats_sd2_onset / NOK - SEK,iv,10,-0.3082,0.865
+lp_iv_ar,geo_threats_sd2_onset / NOK - SEK,iv,11,-1.1559,0.5001
+lp_iv_ar,geo_threats_sd2_onset / NOK - SEK,iv,12,-0.9908,0.5538
+lp_iv_ar,geo_threats_sd2_onset / NOK - SEK,iv,13,-1.8091,0.3347
+lp_iv_ar,geo_threats_sd2_onset / NOK - SEK,iv,14,-1.568,0.4108
+lp_iv_ar,geo_threats_sd2_onset / NOK - SEK,iv,15,-1.1401,0.552
+lp_iv_ar,geo_threats_sd2_onset / NOK - SEK,iv,16,-1.0183,0.5738
+lp_iv_ar,geo_threats_sd2_onset / NOK - SEK,iv,17,-0.7984,0.631
+lp_iv_ar,geo_threats_sd2_onset / NOK - SEK,iv,18,-0.3417,0.8284
+lp_iv_ar,geo_threats_sd2_onset / NOK - SEK,iv,19,-0.0013,0.9993
+lp_iv_ar,geo_threats_sd2_onset / NOK - SEK,iv,20,0.2408,0.8708
+lp_iv_ar,geo_threats_sd2_onset / NOK - SEK,iv,21,0.0661,0.958
+lp_iv_ar,geo_threats_sd2_onset / NOK - SEK,iv,22,-0.6466,0.6104
+lp_iv_ar,geo_threats_sd2_onset / NOK - SEK,iv,23,-0.325,0.8056
+lp_iv_ar,geo_threats_sd2_onset / NOK - SEK,iv,24,-0.1957,0.8869
+lp_iv_ar,geo_threats_sd2_onset / NOK,iv,0,0.7153,0.1302
+lp_iv_ar,geo_threats_sd2_onset / NOK,iv,1,0.6727,0.2528
+lp_iv_ar,geo_threats_sd2_onset / NOK,iv,2,0.723,0.3482
+lp_iv_ar,geo_threats_sd2_onset / NOK,iv,3,0.948,0.2882
+lp_iv_ar,geo_threats_sd2_onset / NOK,iv,4,0.0449,0.9667
+lp_iv_ar,geo_threats_sd2_onset / NOK,iv,5,-0.0029,0.9981
+lp_iv_ar,geo_threats_sd2_onset / NOK,iv,6,0.4141,0.7562
+lp_iv_ar,geo_threats_sd2_onset / NOK,iv,7,0.2683,0.8644
+lp_iv_ar,geo_threats_sd2_onset / NOK,iv,8,-0.509,0.7778
+lp_iv_ar,geo_threats_sd2_onset / NOK,iv,9,-0.3273,0.8615
+lp_iv_ar,geo_threats_sd2_onset / NOK,iv,10,-0.3907,0.8374
+lp_iv_ar,geo_threats_sd2_onset / NOK,iv,11,-0.6448,0.7342
+lp_iv_ar,geo_threats_sd2_onset / NOK,iv,12,-1.0858,0.5845
+lp_iv_ar,geo_threats_sd2_onset / NOK,iv,13,-1.8053,0.4003
+lp_iv_ar,geo_threats_sd2_onset / NOK,iv,14,-1.0375,0.6399
+lp_iv_ar,geo_threats_sd2_onset / NOK,iv,15,-0.2519,0.927
+lp_iv_ar,geo_threats_sd2_onset / NOK,iv,16,-0.2184,0.9299
+lp_iv_ar,geo_threats_sd2_onset / NOK,iv,17,0.2687,0.9056
+lp_iv_ar,geo_threats_sd2_onset / NOK,iv,18,0.5901,0.773
+lp_iv_ar,geo_threats_sd2_onset / NOK,iv,19,0.3309,0.8724
+lp_iv_ar,geo_threats_sd2_onset / NOK,iv,20,0.154,0.9414
+lp_iv_ar,geo_threats_sd2_onset / NOK,iv,21,-0.2,0.9075
+lp_iv_ar,geo_threats_sd2_onset / NOK,iv,22,-0.6625,0.6519
+lp_iv_ar,geo_threats_sd2_onset / NOK,iv,23,-0.5794,0.6639
+lp_iv_ar,geo_threats_sd2_onset / NOK,iv,24,-0.3588,0.7996
+lp_iv_ar,geo_threats_sd2_onset / SEK,iv,0,0.4662,0.3766
+lp_iv_ar,geo_threats_sd2_onset / SEK,iv,1,0.3219,0.6453
+lp_iv_ar,geo_threats_sd2_onset / SEK,iv,2,-0.0055,0.9944
+lp_iv_ar,geo_threats_sd2_onset / SEK,iv,3,-0.1985,0.8338
+lp_iv_ar,geo_threats_sd2_onset / SEK,iv,4,-0.5218,0.5919
+lp_iv_ar,geo_threats_sd2_onset / SEK,iv,5,-0.1246,0.8959
+lp_iv_ar,geo_threats_sd2_onset / SEK,iv,6,0.222,0.8406
+lp_iv_ar,geo_threats_sd2_onset / SEK,iv,7,-0.4254,0.7396
+lp_iv_ar,geo_threats_sd2_onset / SEK,iv,8,-0.5322,0.6769
+lp_iv_ar,geo_threats_sd2_onset / SEK,iv,9,-0.8385,0.5003
+lp_iv_ar,geo_threats_sd2_onset / SEK,iv,10,-0.1147,0.93
+lp_iv_ar,geo_threats_sd2_onset / SEK,iv,11,0.5286,0.7015
+lp_iv_ar,geo_threats_sd2_onset / SEK,iv,12,-0.039,0.9764
+lp_iv_ar,geo_threats_sd2_onset / SEK,iv,13,-0.0988,0.9414
+lp_iv_ar,geo_threats_sd2_onset / SEK,iv,14,0.5406,0.6923
+lp_iv_ar,geo_threats_sd2_onset / SEK,iv,15,0.4863,0.7606
+lp_iv_ar,geo_threats_sd2_onset / SEK,iv,16,0.2553,0.8749
+lp_iv_ar,geo_threats_sd2_onset / SEK,iv,17,0.5005,0.754
+lp_iv_ar,geo_threats_sd2_onset / SEK,iv,18,0.4206,0.7899
+lp_iv_ar,geo_threats_sd2_onset / SEK,iv,19,-0.2012,0.8967
+lp_iv_ar,geo_threats_sd2_onset / SEK,iv,20,-0.5836,0.7186
+lp_iv_ar,geo_threats_sd2_onset / SEK,iv,21,-0.636,0.6959
+lp_iv_ar,geo_threats_sd2_onset / SEK,iv,22,-0.3575,0.8003
+lp_iv_ar,geo_threats_sd2_onset / SEK,iv,23,-0.5874,0.6635
+lp_iv_ar,geo_threats_sd2_onset / SEK,iv,24,-0.4117,0.7724
+lp_iv_ar,geo_broad_sd2 / NOK - SEK,iv,0,-0.0267,0.9895
+lp_iv_ar,geo_broad_sd2 / NOK - SEK,iv,1,1.8784,0.5732
+lp_iv_ar,geo_broad_sd2 / NOK - SEK,iv,2,3.5086,0.3685
+lp_iv_ar,geo_broad_sd2 / NOK - SEK,iv,3,5.5826,0.2409
+lp_iv_ar,geo_broad_sd2 / NOK - SEK,iv,4,6.3564,0.1063
+lp_iv_ar,geo_broad_sd2 / NOK - SEK,iv,5,1.9446,0.4948
+lp_iv_ar,geo_broad_sd2 / NOK - SEK,iv,6,1.9564,0.562
+lp_iv_ar,geo_broad_sd2 / NOK - SEK,iv,7,0.5336,0.9053
+lp_iv_ar,geo_broad_sd2 / NOK - SEK,iv,8,-1.1152,0.8273
+lp_iv_ar,geo_broad_sd2 / NOK - SEK,iv,9,-0.5653,0.919
+lp_iv_ar,geo_broad_sd2 / NOK - SEK,iv,10,-0.1162,0.9874
+lp_iv_ar,geo_broad_sd2 / NOK - SEK,iv,11,1.3124,0.8695
+lp_iv_ar,geo_broad_sd2 / NOK - SEK,iv,12,0.4734,0.9447
+lp_iv_ar,geo_broad_sd2 / NOK - SEK,iv,13,0.3485,0.9537
+lp_iv_ar,geo_broad_sd2 / NOK - SEK,iv,14,-0.4666,0.9328
+lp_iv_ar,geo_broad_sd2 / NOK - SEK,iv,15,0.0779,0.9906
+lp_iv_ar,geo_broad_sd2 / NOK - SEK,iv,16,-0.9267,0.8863
+lp_iv_ar,geo_broad_sd2 / NOK - SEK,iv,17,-0.1483,0.977
+lp_iv_ar,geo_broad_sd2 / NOK - SEK,iv,18,1.6766,0.7396
+lp_iv_ar,geo_broad_sd2 / NOK - SEK,iv,19,1.1904,0.8002
+lp_iv_ar,geo_broad_sd2 / NOK - SEK,iv,20,0.7376,0.855
+lp_iv_ar,geo_broad_sd2 / NOK - SEK,iv,21,3.9515,0.1933
+lp_iv_ar,geo_broad_sd2 / NOK - SEK,iv,22,3.7429,0.1772
+lp_iv_ar,geo_broad_sd2 / NOK - SEK,iv,23,2.9015,0.4078
+lp_iv_ar,geo_broad_sd2 / NOK - SEK,iv,24,1.8453,0.5101
+lp_iv_ar,geo_broad_sd2 / NOK,iv,0,2.0612,0.1364
+lp_iv_ar,geo_broad_sd2 / NOK,iv,1,3.7051,0.1124
+lp_iv_ar,geo_broad_sd2 / NOK,iv,2,4.33,0.0976
+lp_iv_ar,geo_broad_sd2 / NOK,iv,3,6.9904,0.0504
+lp_iv_ar,geo_broad_sd2 / NOK,iv,4,6.2608,0.062
+lp_iv_ar,geo_broad_sd2 / NOK,iv,5,2.2913,0.4593
+lp_iv_ar,geo_broad_sd2 / NOK,iv,6,1.466,0.6751
+lp_iv_ar,geo_broad_sd2 / NOK,iv,7,-0.6934,0.8515
+lp_iv_ar,geo_broad_sd2 / NOK,iv,8,-2.5158,0.5767
+lp_iv_ar,geo_broad_sd2 / NOK,iv,9,-3.088,0.611
+lp_iv_ar,geo_broad_sd2 / NOK,iv,10,-2.5476,0.7185
+lp_iv_ar,geo_broad_sd2 / NOK,iv,11,-1.3898,0.8527
+lp_iv_ar,geo_broad_sd2 / NOK,iv,12,-3.143,0.6382
+lp_iv_ar,geo_broad_sd2 / NOK,iv,13,-3.9645,0.5279
+lp_iv_ar,geo_broad_sd2 / NOK,iv,14,-5.5195,0.2973
+lp_iv_ar,geo_broad_sd2 / NOK,iv,15,-6.7654,0.2736
+lp_iv_ar,geo_broad_sd2 / NOK,iv,16,-8.1213,0.1753
+lp_iv_ar,geo_broad_sd2 / NOK,iv,17,-7.2861,0.1467
+lp_iv_ar,geo_broad_sd2 / NOK,iv,18,-6.0431,0.2349
+lp_iv_ar,geo_broad_sd2 / NOK,iv,19,-7.3961,0.1559
+lp_iv_ar,geo_broad_sd2 / NOK,iv,20,-9.262,0.0568
+lp_iv_ar,geo_broad_sd2 / NOK,iv,21,-4.8928,0.1926
+lp_iv_ar,geo_broad_sd2 / NOK,iv,22,-1.909,0.6071
+lp_iv_ar,geo_broad_sd2 / NOK,iv,23,-1.1177,0.7901
+lp_iv_ar,geo_broad_sd2 / NOK,iv,24,-2.6744,0.4825
+lp_iv_ar,geo_broad_sd2 / SEK,iv,0,2.207,0.0127
+lp_iv_ar,geo_broad_sd2 / SEK,iv,1,1.6341,0.2495
+lp_iv_ar,geo_broad_sd2 / SEK,iv,2,0.422,0.8044
+lp_iv_ar,geo_broad_sd2 / SEK,iv,3,0.6015,0.7557
+lp_iv_ar,geo_broad_sd2 / SEK,iv,4,-0.8557,0.6812
+lp_iv_ar,geo_broad_sd2 / SEK,iv,5,0.3491,0.7968
+lp_iv_ar,geo_broad_sd2 / SEK,iv,6,-0.2161,0.887
+lp_iv_ar,geo_broad_sd2 / SEK,iv,7,-0.8511,0.6667
+lp_iv_ar,geo_broad_sd2 / SEK,iv,8,-1.1534,0.5601
+lp_iv_ar,geo_broad_sd2 / SEK,iv,9,-2.1338,0.3621
+lp_iv_ar,geo_broad_sd2 / SEK,iv,10,-2.1005,0.3281
+lp_iv_ar,geo_broad_sd2 / SEK,iv,11,-2.2752,0.3518
+lp_iv_ar,geo_broad_sd2 / SEK,iv,12,-2.9747,0.2556
+lp_iv_ar,geo_broad_sd2 / SEK,iv,13,-3.9324,0.1091
+lp_iv_ar,geo_broad_sd2 / SEK,iv,14,-3.7743,0.1095
+lp_iv_ar,geo_broad_sd2 / SEK,iv,15,-5.4184,0.0529
+lp_iv_ar,geo_broad_sd2 / SEK,iv,16,-5.9198,0.0703
+lp_iv_ar,geo_broad_sd2 / SEK,iv,17,-5.822,0.0724
+lp_iv_ar,geo_broad_sd2 / SEK,iv,18,-6.1545,0.0755
+lp_iv_ar,geo_broad_sd2 / SEK,iv,19,-6.8069,0.0446
+lp_iv_ar,geo_broad_sd2 / SEK,iv,20,-8.0356,0.0118
+lp_iv_ar,geo_broad_sd2 / SEK,iv,21,-7.4854,0.0068
+lp_iv_ar,geo_broad_sd2 / SEK,iv,22,-4.6863,0.0829
+lp_iv_ar,geo_broad_sd2 / SEK,iv,23,-3.0245,0.2435
+lp_iv_ar,geo_broad_sd2 / SEK,iv,24,-3.4174,0.2388
+lp_iv_ar,kanzig / NOK - SEK,iv,0,1.6726,0.0088
+lp_iv_ar,kanzig / NOK - SEK,iv,1,2.294,0.0024
+lp_iv_ar,kanzig / NOK - SEK,iv,2,1.8322,0.0547
+lp_iv_ar,kanzig / NOK - SEK,iv,3,0.9247,0.3408
+lp_iv_ar,kanzig / NOK - SEK,iv,4,1.121,0.3045
+lp_iv_ar,kanzig / NOK - SEK,iv,5,0.028,0.9813
+lp_iv_ar,kanzig / NOK - SEK,iv,6,-0.8254,0.526
+lp_iv_ar,kanzig / NOK - SEK,iv,7,-0.197,0.885
+lp_iv_ar,kanzig / NOK - SEK,iv,8,0.4749,0.774
+lp_iv_ar,kanzig / NOK - SEK,iv,9,0.6369,0.6975
+lp_iv_ar,kanzig / NOK - SEK,iv,10,1.0208,0.5313
+lp_iv_ar,kanzig / NOK - SEK,iv,11,1.161,0.4728
+lp_iv_ar,kanzig / NOK - SEK,iv,12,0.0216,0.9903
+lp_iv_ar,kanzig / NOK - SEK,iv,13,-0.9864,0.6143
+lp_iv_ar,kanzig / NOK - SEK,iv,14,-0.6512,0.7549
+lp_iv_ar,kanzig / NOK - SEK,iv,15,0.2448,0.8914
+lp_iv_ar,kanzig / NOK - SEK,iv,16,1.4072,0.4108
+lp_iv_ar,kanzig / NOK - SEK,iv,17,1.652,0.3403
+lp_iv_ar,kanzig / NOK - SEK,iv,18,2.1213,0.1821
+lp_iv_ar,kanzig / NOK - SEK,iv,19,2.867,0.0499
+lp_iv_ar,kanzig / NOK - SEK,iv,20,2.8281,0.0683
+lp_iv_ar,kanzig / NOK - SEK,iv,21,2.6565,0.0553
+lp_iv_ar,kanzig / NOK - SEK,iv,22,2.4249,0.0657
+lp_iv_ar,kanzig / NOK - SEK,iv,23,1.2873,0.3317
+lp_iv_ar,kanzig / NOK - SEK,iv,24,0.6046,0.5702
+lp_iv_ar,kanzig / NOK,iv,0,2.0721,0.0045
+lp_iv_ar,kanzig / NOK,iv,1,3.2753,0.0003
+lp_iv_ar,kanzig / NOK,iv,2,2.8125,0.0139
+lp_iv_ar,kanzig / NOK,iv,3,1.9388,0.0866
+lp_iv_ar,kanzig / NOK,iv,4,1.9611,0.0663
+lp_iv_ar,kanzig / NOK,iv,5,1.323,0.2094
+lp_iv_ar,kanzig / NOK,iv,6,0.7598,0.4836
+lp_iv_ar,kanzig / NOK,iv,7,1.0952,0.3948
+lp_iv_ar,kanzig / NOK,iv,8,1.7032,0.2703
+lp_iv_ar,kanzig / NOK,iv,9,1.6269,0.2955
+lp_iv_ar,kanzig / NOK,iv,10,1.7049,0.2409
+lp_iv_ar,kanzig / NOK,iv,11,1.5595,0.2826
+lp_iv_ar,kanzig / NOK,iv,12,0.5275,0.7422
+lp_iv_ar,kanzig / NOK,iv,13,-0.998,0.5775
+lp_iv_ar,kanzig / NOK,iv,14,-0.174,0.9222
+lp_iv_ar,kanzig / NOK,iv,15,0.4883,0.7582
+lp_iv_ar,kanzig / NOK,iv,16,0.9698,0.4806
+lp_iv_ar,kanzig / NOK,iv,17,0.9557,0.4656
+lp_iv_ar,kanzig / NOK,iv,18,0.6699,0.6052
+lp_iv_ar,kanzig / NOK,iv,19,1.4211,0.261
+lp_iv_ar,kanzig / NOK,iv,20,1.7235,0.1416
+lp_iv_ar,kanzig / NOK,iv,21,1.433,0.213
+lp_iv_ar,kanzig / NOK,iv,22,1.0897,0.3537
+lp_iv_ar,kanzig / NOK,iv,23,0.7401,0.5041
+lp_iv_ar,kanzig / NOK,iv,24,-0.1345,0.9177
+lp_iv_ar,kanzig / SEK,iv,0,0.3041,0.3515
+lp_iv_ar,kanzig / SEK,iv,1,0.7303,0.1844
+lp_iv_ar,kanzig / SEK,iv,2,0.7704,0.35
+lp_iv_ar,kanzig / SEK,iv,3,0.8793,0.3775
+lp_iv_ar,kanzig / SEK,iv,4,0.8583,0.4377
+lp_iv_ar,kanzig / SEK,iv,5,1.4063,0.257
+lp_iv_ar,kanzig / SEK,iv,6,1.64,0.1623
+lp_iv_ar,kanzig / SEK,iv,7,1.3397,0.2076
+lp_iv_ar,kanzig / SEK,iv,8,1.2085,0.3178
+lp_iv_ar,kanzig / SEK,iv,9,0.9729,0.4497
+lp_iv_ar,kanzig / SEK,iv,10,0.771,0.5193
+lp_iv_ar,kanzig / SEK,iv,11,0.6055,0.6223
+lp_iv_ar,kanzig / SEK,iv,12,0.7899,0.5254
+lp_iv_ar,kanzig / SEK,iv,13,0.4011,0.755
+lp_iv_ar,kanzig / SEK,iv,14,0.8751,0.532
+lp_iv_ar,kanzig / SEK,iv,15,0.4728,0.734
+lp_iv_ar,kanzig / SEK,iv,16,-0.1889,0.8887
+lp_iv_ar,kanzig / SEK,iv,17,-0.4346,0.7549
+lp_iv_ar,kanzig / SEK,iv,18,-1.0397,0.4678
+lp_iv_ar,kanzig / SEK,iv,19,-1.0033,0.5153
+lp_iv_ar,kanzig / SEK,iv,20,-0.741,0.6491
+lp_iv_ar,kanzig / SEK,iv,21,-0.8555,0.5752
+lp_iv_ar,kanzig / SEK,iv,22,-0.8967,0.567
+lp_iv_ar,kanzig / SEK,iv,23,-0.1815,0.9095
+lp_iv_ar,kanzig / SEK,iv,24,-0.3745,0.8223

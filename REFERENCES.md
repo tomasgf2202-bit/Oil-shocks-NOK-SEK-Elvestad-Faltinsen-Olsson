@@ -1,0 +1,89 @@
+# References
+
+The 83 works cited in the thesis (V40, December 2026), generated from its bibliography. Links are DOIs or
+URLs from the bibliography or, where it has none, from our reading notes; entries without one have no link yet. The papers themselves are not in this
+repository (copyright); use the links or your library.
+
+- Ahmed (2020). Commodity Currencies and Causality: Some High-Frequency Evidence. *Economics Letters*. https://doi.org/10.1016/j.econlet.2020.109016
+- Akram (2020). Oil Price Drivers, Geopolitical Uncertainty and Oil Exporters' Currencies. *Energy Economics*. https://doi.org/10.1016/j.eneco.2020.104801
+- Akram (2025). Climate Risk, Petroleum Resources and the Norwegian Real Exchange Rate. *Norges Bank*. https://www.norges-bank.no/contentassets/6d2ee762036b4b628a037e3e26605b45/staff-memo-7-2025-climate-risk-akram.pdf?v=06062025150046
+- Allegret et al. (2015). Oil Currencies in the Face of Oil Shocks: What Can Be Learned from Time-Varying Specifications? *CEPII*. https://cepii.fr/PDF_PUB/wp/2015/wp2015-18.pdf
+- Ansari (2017). OPEC, Saudi Arabia, and the Shale Revolution: Insights from Equilibrium Modelling and Oil Politics. *Energy Policy*.
+- Antolín-Díaz and Rubio-Ramírez (2018). Narrative Sign Restrictions for SVARs. *American Economic Review*. https://doi.org/10.1257/aer.20161852
+- Arias, Rubio-Ramírez and Waggoner (2018). Inference Based on Structural Vector Autoregressions Identified With Sign and Zero Restrictions: Theory and Applications. *Econometrica*. https://doi.org/10.3982/ECTA14468
+- Baek (2025). Analyzing Asymmetry in Exchange Rates of Arctic Nations in Response to Oil Price Shocks. *The World Economy*. https://doi.org/10.1111/twec.13678
+- Bank for International Settlements (2026). Effective exchange rates. *BIS Data Portal, topic overview. https://data.bis.org/topics/EER*.
+- Basher, Haug and Sadorsky (2016). The impact of oil shocks on exchange rates: A Markov-switching approach. *Energy Economics*. https://doi.org/10.1016/j.eneco.2015.12.004
+- Baumeister and Hamilton (2015). Sign Restrictions, Structural Vector Autoregressions, and Useful Prior Information. *Econometrica*. https://doi.org/10.3982/ECTA12356
+- Baumeister and Hamilton (2019). Structural Interpretation of Vector Autoregressions with Incomplete Identification: Revisiting the Role of Oil Supply and Demand Shocks. *American Economic Review*. https://doi.org/10.1257/aer.20151569
+- Baumeister and Peersman (2013). The Role of Time-Varying Price Elasticities in Accounting for Volatility Changes in the Crude Oil Market. *Journal of Applied Econometrics*. https://doi.org/10.1002/jae.2283
+- Bańbura, Giannone and Reichlin (2010). Large Bayesian Vector Auto Regressions. *Journal of Applied Econometrics*. https://doi.org/10.1002/jae.1137
+- Bekaert, Engstrom and Xu (2022). The Time Variation in Risk Appetite and Uncertainty. *Management Science*. https://doi.org/10.1287/mnsc.2021.4068
+- Bekaert, Engstrom and Xu (2026). Financial Proxies to Risk Aversion and Economic Uncertainty. *Daily and monthly indices, version of 5 October 2026. https://www.nancyxu.net/risk-aversion-index*.
+- Benedictow and Hammersland (2022). Why Has the Norwegian Krone Exchange Rate Been Persistently Weak? A Fully Simultaneous VAR Approach. *Statistics Norway*. https://www.ssb.no/en/nasjonalregnskap-og-konjunkturer/konjunkturer/artikler/why-has-the-norwegian-krone-exchange-rate-been-persistently-weak-a-fully-simultaneous-var-approach
+- Bernanke, Gertler and Watson (1997). Systematic Monetary Policy and the Effects of Oil Price Shocks. *Brookings Papers on Economic Activity*.
+- Bjørnland, Brubakk and Maffei-Faccioli (2024). Piecing the Puzzle: Real Exchange Rates and Long-Run Fundamentals. *Norges Bank*. https://www.norges-bank.no/en/news-events/publications/Working-Papers/2024/wp-212024/
+- Bjørnland and Thorsrud (2019). Commodity Prices and Fiscal Policy Design: Procyclical Despite a Rule. *Journal of Applied Econometrics*.
+- Bodenstein, Erceg and Guerrieri (2011). Oil Shocks and External Adjustment. *Journal of International Economics*. https://doi.org/10.1016/j.jinteco.2010.10.006
+- Caldara and Iacoviello (2022). Measuring Geopolitical Risk. *American Economic Review*. https://doi.org/10.1257/aer.20191823
+- Chen et al. (2016). Oil Price Shocks and U.S. Dollar Exchange Rates. *Energy*. https://doi.org/10.1016/j.energy.2016.07.012
+- Chen and Rogoff (2003). Commodity Currencies. *Journal of International Economics*. https://doi.org/10.1016/S0022-1996(02)00072-7
+- Corden and Neary (1982). Booming Sector and De-Industrialisation in a Small Open Economy. *Economic Journal*.
+- Czarnota (2026). Effekterna av oljeprischocker p\aa svensk ekonomi. *Sveriges Riksbank*. In Swedish. https://www.riksbank.se/globalassets/media/rapporter/staff-memo/svenska/2026/effekterna-av-oljeprischocker-pa-svensk-ekonomi.pdf. Accessed 3 December 2026
+- de Lange et al. (2023). Term Premia in Norwegian Interest Rate Swaps. *Journal of Risk and Financial Management*. https://doi.org/10.3390/jrfm16030188
+- Dickey and Fuller (1979). Distribution of the Estimators for Autoregressive Time Series with a Unit Root. *Journal of the American Statistical Association*. https://doi.org/10.1080/01621459.1979.10482531
+- Engel and West (2005). Exchange Rates and Fundamentals. *Journal of Political Economy*. https://doi.org/10.1086/429137
+- Engle and Granger (1987). Co-Integration and Error Correction: Representation, Estimation, and Testing. *Econometrica*. https://doi.org/10.2307/1913236
+- Ferrari Minesso et al. (2026). How US Financial Markets React to Geopolitical Shocks Hitting Oil Supply. *Economic Bulletin, Issue 4/2026*. https://www.ecb.europa.eu/press/economic-bulletin/focus/2026/html/ecb.ebbox202604_02~7d79ce3c90.en.html
+- Ferraro, Rogoff and Rossi (2015). Can Oil Prices Forecast Exchange Rates? An Empirical Analysis of the Relationship between Commodity Prices and Exchange Rates. *Journal of International Money and Finance*. https://doi.org/10.1016/j.jimonfin.2015.03.001
+- Fry and Pagan (2011). Sign Restrictions in Structural Vector Autoregressions: A Critical Review. *Journal of Economic Literature*. https://doi.org/10.1257/jel.49.4.938
+- Gaye (2021). Den norske kronen og hva som p\aavirket kronekursen i tidsperioden 2005–2020. https://hdl.handle.net/11250/2777108
+- Giacomini and Kitagawa (2021). Robust Bayesian Inference for Set-Identified Models. *Econometrica*. https://doi.org/10.3982/ECTA16773
+- Giannone, Lenza and Primiceri (2015). Prior Selection for Vector Autoregressions. *Review of Economics and Statistics*. https://doi.org/10.1162/REST_a_00483
+- Goulet Coulombe (2024). The macroeconomy as a random forest. *Journal of Applied Econometrics*. https://doi.org/10.1002/jae.3030
+- Habib, Bützer and Stracca (2016). Global Exchange Rate Configurations: Do Oil Shocks Matter? *IMF Economic Review*. https://doi.org/10.1057/imfer.2016.9
+- Hamilton (2021). Measuring Global Economic Activity. *Journal of Applied Econometrics*. https://doi.org/10.1002/jae.2740
+- Huber and Rossini (2022). Inference in Bayesian additive vector autoregressive tree models. *The Annals of Applied Statistics*. https://doi.org/10.1214/21-AOAS1488
+- Iacoviello and Tong (2026). The AI-GPR Index: Measuring Geopolitical Risk using Artificial Intelligence. *Federal Reserve Board and University of Wisconsin*. Version of 9 November 2026. https://www.matteoiacoviello.com/research_files/AI_GPR_PAPER.pdf. Accessed 28 November 2026
+- Iacoviello and Tong (2026). The AI-GPR Index: Measuring Geopolitical Risk using Artificial Intelligence. *Presentation slides, September 2026. https://www.matteoiacoviello.com/research_files/AI_GPR_SLIDES.pdf*.
+- Iacoviello and Tong (2026). The AI-GPR Index. *Daily data file ai_gpr_data_daily.csv, data through 30 September 2026, licensed CC BY. https://www.matteoiacoviello.com/ai_gpr.html*.
+- Johansen (1991). Estimation and Hypothesis Testing of Cointegration Vectors in Gaussian Vector Autoregressive Models. *Econometrica*. https://doi.org/10.2307/2938278
+- Jordà (2005). Estimation and Inference of Impulse Responses by Local Projections. *American Economic Review*. https://doi.org/10.1257/0002828053828518
+- Kapfhammer, Larsen and Thorsrud (2020). Climate Risk and Commodity Currencies. *Norges Bank*. https://norges-bank.no/en/news-events/news-publications/Papers/Working-Papers/2020/182020
+- Kilian (2009). Not All Oil Price Shocks Are Alike: Disentangling Demand and Supply Shocks in the Crude Oil Market. *American Economic Review*. https://doi.org/10.1257/aer.99.3.1053
+- Kilian (2019). Measuring Global Real Economic Activity: Do Recent Critiques Hold Up to Scrutiny? *Economics Letters*. https://doi.org/10.1016/j.econlet.2019.03.001
+- Kilian and Murphy (2012). Why Agnostic Sign Restrictions Are Not Enough: Understanding the Dynamics of Oil Market VAR Models. *Journal of the European Economic Association*. https://doi.org/10.1111/j.1542-4774.2012.01080.x
+- Kolasa, Laséen and Lindé (2025). Unconventional Monetary Policies in Small Open Economies. *Sveriges Riksbank*. https://www.riksbank.se/globalassets/media/rapporter/working-papers/2025/no.-450-unconventional-monetary-policies-in-small-open-economies.pdf. Accessed 3 December 2026
+- Krugman (1983). Oil Shocks and Exchange Rate Dynamics. *Exchange Rates and International Macroeconomics*.
+- Kwiatkowski et al. (1992). Testing the Null Hypothesis of Stationarity against the Alternative of a Unit Root. *Journal of Econometrics*. https://doi.org/10.1016/0304-4076(92)90104-Y
+- Känzig (2021). The Macroeconomic Effects of Oil Supply News: Evidence from OPEC Announcements. *American Economic Review*. https://doi.org/10.1257/aer.20190964
+- Känzig (2025). Oil Supply News Shocks: Data Vintages. *Data repository, vintage 2025M12 (files oilSupplyNewsShocks_2025M12.xlsx and VARdata.xlsx), licensed CC BY 4.0. https://github.com/dkaenzig/oilsupplynews*.
+- Langeland (2023). Norges Bank's Sales of Norwegian Kroner (NOK) in the FX Market. *Norges Bank, article and opinion piece. https://www.norges-bank.no/en/news-events/news/Articles-and-opinion-pieces/2023-05-23-sales-of-nok/*.
+- Lenza and Primiceri (2022). How to Estimate a Vector Autoregression after March 2020. *Journal of Applied Econometrics*. https://doi.org/10.1002/jae.2895
+- Litterman (1986). Forecasting with Bayesian Vector Autoregressions: Five Years of Experience. *Journal of Business & Economic Statistics*. https://doi.org/10.1080/07350015.1986.10509491
+- Mertens and Ravn (2013). The Dynamic Effects of Personal and Corporate Income Tax Changes in the United States. *American Economic Review*. https://doi.org/10.1257/aer.103.4.1212
+- Ministry of Finance (2001). New Guidelines for Norwegian Economic Policy. *Press release 26/2001, 29 March 2001. https://www.regjeringen.no/en/historical-archive/Stoltenbergs-1st-Government/ministry-of-finance/Nyheter-og-pressemeldinger/2001/new_guidelines_for_norwegian_economic/id244630/*.
+- Ministry of Finance (2022). The Norwegian Fiscal Policy Framework. *Government.no, last updated 7 October 2022. https://www.regjeringen.no/en/topics/the-economy/economic-policy/economic-policy/id418083/*.
+- Montiel Olea and Pflueger (2013). A Robust Test for Weak Instruments. *Journal of Business & Economic Statistics*.
+- Montiel Olea and Plagborg-Møller (2021). Local Projection Inference Is Simpler and More Robust Than You Think. *Econometrica*. https://doi.org/10.3982/ECTA18756
+- Norges Bank Investment Management (2026). About the Fund. *https://www.nbim.no/en/about-us/about-the-fund/*.
+- Norwegian Petroleum (2026). Norwegian Petroleum. *Website of the Ministry of Energy and the Norwegian Offshore Directorate. https://www.norskpetroleum.no/en*.
+- Peersman and Van Robays (2012). Cross-Country Differences in the Effects of Oil Shocks. *Energy Economics*. https://doi.org/10.1016/j.eneco.2011.11.010
+- Ranaldo and Söderlind (2010). Safe Haven Currencies. *Review of Finance*.
+- Ready, Roussanov and Ward (2017). Commodity Trade and the Carry Trade: A Tale of Two Countries. *Journal of Finance*. https://doi.org/10.1111/jofi.12546
+- Risstad et al. (2023). On the Exchange Rate Dynamics of the Norwegian Krone. *Journal of Risk and Financial Management*. https://doi.org/10.3390/jrfm16070308
+- Said and Dickey (1984). Testing for Unit Roots in Autoregressive-Moving Average Models of Unknown Order. *Biometrika*. https://doi.org/10.1093/biomet/71.3.599
+- Sims, Stock and Watson (1990). Inference in Linear Time Series Models with Some Unit Roots. *Econometrica*. https://doi.org/10.2307/2938337
+- Sims and Uhlig (1991). Understanding Unit Rooters: A Helicopter Tour. *Econometrica*. https://doi.org/10.2307/2938280
+- Statistics Sweden (2026). Export till våra 30 största handelspartner. *https://www.scb.se/hitta-statistik/statistik-efter-amne/naringsverksamhet-och-utrikeshandel/utrikeshandel/utrikeshandel-med-varor/pong/tabell-och-diagram/export-till-vara-30-storsta-handelspartner/*.
+- Stock and Watson (2018). Identification and Estimation of Dynamic Causal Effects in Macroeconomics Using External Instruments. *Economic Journal*. https://doi.org/10.1111/ecoj.12593
+- Sveriges Riksbank (2015). Negative Repo Rate Is Introduced. *Historical timeline. https://www.riksbank.se/en-gb/about-the-riksbank/history/historical-timeline/2000-2018/negative-repo-rate-is-introduced/*.
+- Sveriges Riksbank (2019). Repo Rate Raised to Zero Per Cent. *Press release, 19 December 2019. https://www.riksbank.se/en-gb/press-and-published/notices-and-press-releases/press-releases/2019/repo-rate-raised-to-zero-per-cent/*.
+- Sveriges Riksbank (2026). History of the Inflation Target. *https://www.riksbank.se/en-gb/monetary-policy/the-inflation-target/history-of-the-inflation-target/*.
+- ter Ellen and Martinsen (2016). Oil Price Shocks and the Norwegian Effective Exchange Rate: An SVAR Approach. *Norges Bank*. https://norges-bank.brage.unit.no/norges-bank-xmlui/handle/11250/2506532
+- U.S. Bureau of Labor Statistics (2026). 2025 Federal Government Shutdown Impact on the Consumer Price Index. *Web page, last modified 16 September 2026. https://www.bls.gov/cpi/additional-resources/2025-federal-government-shutdown-impact-cpi-faq.htm*.
+- U.S. Energy Information Administration (2026). Hormuz closure and related production outages are key drivers in EIA's latest forecast. *Press release, 7 April 2026. https://www.eia.gov/pressroom/releases/press586.php*.
+- Verduzco-Bustos and Zanetti (2026). The Effects of Geopolitical Oil Price Shocks. *World Bank Group and University of Oxford*. https://users.ox.ac.uk/~wadh4073/research_files/GeoPol_OilPrices_GV_FZ.pdf
+- Wang and Woźniak (2026). bsvarSIGNs: Bayesian SVARs with Sign, Zero, and Narrative Restrictions. R package version 3.0, https://CRAN.R-project.org/package=bsvarSIGNs https://doi.org/10.32614/CRAN.package.bsvarSIGNs
+- Zha (1999). Block Recursion and Structural Vector Autoregressions. *Journal of Econometrics*. https://doi.org/10.1016/S0304-4076(98)00045-1
+- Zhou (2020). Refining the Workhorse Oil Market Model. *Journal of Applied Econometrics*. https://doi.org/10.1002/jae.2743

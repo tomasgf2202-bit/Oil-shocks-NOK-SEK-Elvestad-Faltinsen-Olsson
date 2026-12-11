@@ -1,0 +1,65 @@
+prior,quantity,before_median,before_p05,before_p95,after_median,after_p05,after_p95,change_median,change_p05,change_p95,P(change>0)
+common (baseline prior),share w geopolitical,0.0046,0.0,0.033,0.0255,0.0011,0.0866,0.0181,-0.0155,0.08,0.813
+common (baseline prior),share w global_risk,0.0547,0.0114,0.1251,0.0388,0.0035,0.1077,-0.0153,-0.094,0.0645,0.372
+common (baseline prior),share w supply,0.2534,0.0138,0.7542,0.5184,0.1685,0.8763,0.2222,-0.3595,0.7412,0.7522
+common (baseline prior),share w aggregate_demand,0.422,0.0861,0.8698,0.2022,0.0111,0.6682,-0.1818,-0.73,0.3621,0.27
+common (baseline prior),share w oil_specific_demand,0.0903,0.0006,0.65,0.0732,0.0006,0.546,-0.0066,-0.5528,0.4314,0.4708
+common (baseline prior),per 1% Brent h0 supply,0.0307,-0.0116,0.1129,0.0211,-0.0004,0.0456,-0.0104,-0.0929,0.0404,0.3434
+common (baseline prior),per 1% Brent h0 aggregate_demand,0.019,-0.0218,0.0539,0.0055,-0.0716,0.037,-0.0157,-0.1004,0.0425,0.3026
+common (baseline prior),per 1% Brent h0 oil_specific_demand,0.0139,-0.2031,0.1068,0.0263,-0.0432,0.2032,0.0195,-0.1422,0.4095,0.6534
+common (baseline prior),oil beta h0,0.0215,0.0037,0.0388,0.0203,0.0063,0.0345,-0.0012,-0.0237,0.0216,0.4636
+common (baseline prior),mix part h0 (responses before),,,,,,,0.0015,-0.0473,0.0569,0.5572
+common (baseline prior),response part h0 (shares after),,,,,,,-0.0065,-0.0649,0.0466,0.3716
+common (baseline prior),mix part h0 (responses after),,,,,,,0.0017,-0.0385,0.051,0.5796
+common (baseline prior),response part h0 (shares before),,,,,,,-0.0069,-0.0558,0.0371,0.3528
+common (baseline prior),oil-shock beta change h0,,,,,,,-0.0044,-0.0251,0.0162,0.3548
+common (baseline prior),per 1% Brent h12 supply,0.1671,0.0219,0.8386,0.0048,-0.1028,0.1105,-0.1711,-0.8393,0.0208,0.0748
+common (baseline prior),per 1% Brent h12 aggregate_demand,-0.0202,-0.2003,0.0726,0.0174,-0.0911,0.1346,0.0437,-0.1091,0.2755,0.6874
+common (baseline prior),per 1% Brent h12 oil_specific_demand,-0.0317,-1.3682,0.1217,0.0419,-0.114,0.5602,0.1078,-0.1894,2.0752,0.764
+common (baseline prior),oil beta h12,0.0367,-0.0303,0.113,0.0079,-0.0532,0.0735,-0.0286,-0.1249,0.0655,0.3036
+common (baseline prior),mix part h12 (responses before),,,,,,,0.0312,-0.1997,0.409,0.677
+common (baseline prior),response part h12 (shares after),,,,,,,-0.0571,-0.4409,0.1769,0.2862
+common (baseline prior),mix part h12 (responses after),,,,,,,-0.0026,-0.1498,0.0711,0.4452
+common (baseline prior),response part h12 (shares before),,,,,,,-0.0151,-0.1312,0.1455,0.41
+common (baseline prior),oil-shock beta change h12,,,,,,,-0.0223,-0.1112,0.0658,0.3336
+common (baseline prior),supply 1 s.d. h0,0.1186,-0.0263,0.2544,0.1157,-0.0019,0.2346,-0.0035,-0.1763,0.18,0.4876
+common (baseline prior),supply 1 s.d. h3,0.5404,0.2268,0.864,0.169,-0.1643,0.5163,-0.3756,-0.8396,0.1019,0.0912
+common (baseline prior),supply 1 s.d. h6,0.6753,0.2718,1.1399,0.124,-0.3336,0.5978,-0.5558,-1.1981,0.0793,0.073
+common (baseline prior),supply 1 s.d. h12,0.5937,0.0841,1.245,0.0266,-0.4785,0.5724,-0.5796,-1.3848,0.1647,0.1002
+common (baseline prior),geopolitical 1 s.d. h12,-0.5173,-1.0671,-0.118,-0.4251,-1.0602,0.0268,0.0885,-0.6575,0.8004,0.5866
+common (baseline prior),supply per 10% Brent h0,0.3066,-0.116,1.1289,0.2109,-0.0037,0.4559,-0.1042,-0.9292,0.404,0.3434
+common (baseline prior),supply per 10% Brent h12,1.6706,0.2195,8.3861,0.048,-1.028,1.1052,-1.7111,-8.3928,0.2077,0.0748
+common (baseline prior),run info before,0.1,,,0.1,,,0.5911,,,1.0
+common (baseline prior),run info after,0.1,,,0.1,,,0.2395,,,1.0
+own (reselected),share w geopolitical,0.0044,0.0,0.0322,0.0257,0.001,0.0883,0.0184,-0.016,0.0802,0.8158
+own (reselected),share w global_risk,0.0523,0.0109,0.1245,0.0397,0.0038,0.1037,-0.0121,-0.0931,0.0642,0.392
+own (reselected),share w supply,0.2452,0.0141,0.7385,0.5178,0.1579,0.8795,0.2394,-0.3579,0.7366,0.7526
+own (reselected),share w aggregate_demand,0.4395,0.0906,0.8738,0.2042,0.0089,0.6572,-0.1987,-0.7338,0.3348,0.2576
+own (reselected),share w oil_specific_demand,0.0912,0.0005,0.644,0.0753,0.0005,0.5529,-0.0059,-0.5388,0.4467,0.4668
+own (reselected),per 1% Brent h0 supply,0.0303,-0.0143,0.1049,0.0327,0.0038,0.0644,0.0017,-0.0781,0.0594,0.5252
+own (reselected),per 1% Brent h0 aggregate_demand,0.0197,-0.0194,0.0563,0.0094,-0.1171,0.0519,-0.0119,-0.1384,0.0502,0.369
+own (reselected),per 1% Brent h0 oil_specific_demand,0.0126,-0.2255,0.1104,0.0503,-0.0232,0.4265,0.0476,-0.1274,0.7074,0.79
+own (reselected),oil beta h0,0.0211,0.0033,0.0386,0.034,0.0156,0.0524,0.013,-0.0129,0.0385,0.8026
+own (reselected),mix part h0 (responses before),,,,,,,0.0011,-0.0501,0.0534,0.542
+own (reselected),response part h0 (shares after),,,,,,,0.0047,-0.0502,0.0605,0.5772
+own (reselected),mix part h0 (responses after),,,,,,,0.0028,-0.0643,0.0721,0.5822
+own (reselected),response part h0 (shares before),,,,,,,0.003,-0.069,0.0757,0.5478
+own (reselected),oil-shock beta change h0,,,,,,,0.0064,-0.0175,0.03,0.6852
+own (reselected),per 1% Brent h12 supply,0.1686,0.0191,0.8174,0.0076,-0.1052,0.1147,-0.1691,-0.8153,0.0292,0.0848
+own (reselected),per 1% Brent h12 aggregate_demand,-0.0166,-0.1923,0.0788,0.0278,-0.0837,0.165,0.0501,-0.1003,0.2847,0.7122
+own (reselected),per 1% Brent h12 oil_specific_demand,-0.026,-1.4173,0.125,0.0554,-0.1198,0.598,0.1123,-0.201,2.3852,0.7748
+own (reselected),oil beta h12,0.0387,-0.0303,0.1147,0.0121,-0.0489,0.0793,-0.0259,-0.1243,0.0701,0.3234
+own (reselected),mix part h12 (responses before),,,,,,,0.0319,-0.2008,0.4135,0.6814
+own (reselected),response part h12 (shares after),,,,,,,-0.0506,-0.4523,0.1931,0.3112
+own (reselected),mix part h12 (responses after),,,,,,,-0.0039,-0.1658,0.0753,0.4236
+own (reselected),response part h12 (shares before),,,,,,,-0.0085,-0.1316,0.1652,0.45
+own (reselected),oil-shock beta change h12,,,,,,,-0.019,-0.1104,0.0741,0.373
+own (reselected),supply 1 s.d. h0,0.1105,-0.0355,0.2459,0.1774,0.0193,0.3354,0.0683,-0.1457,0.289,0.6992
+own (reselected),supply 1 s.d. h3,0.5158,0.2028,0.8354,0.2603,-0.1219,0.635,-0.2499,-0.7526,0.2355,0.207
+own (reselected),supply 1 s.d. h6,0.6495,0.2422,1.1256,0.1884,-0.3234,0.6998,-0.4635,-1.1709,0.2005,0.1228
+own (reselected),supply 1 s.d. h12,0.5904,0.0819,1.2315,0.0416,-0.4864,0.6134,-0.5559,-1.4224,0.2046,0.1148
+own (reselected),geopolitical 1 s.d. h12,-0.5036,-1.0552,-0.119,-0.5255,-1.2351,-0.0464,-0.0199,-0.8131,0.7104,0.4828
+own (reselected),supply per 10% Brent h0,0.303,-0.143,1.049,0.3274,0.0383,0.6435,0.0171,-0.781,0.5944,0.5252
+own (reselected),supply per 10% Brent h12,1.6861,0.1914,8.1744,0.0758,-1.0521,1.1471,-1.6908,-8.1525,0.2922,0.0848
+own (reselected),run info before,0.1,,,0.1,,,0.6047,,,0.5
+own (reselected),run info after,0.1,,,0.2,,,0.2925,,,0.5

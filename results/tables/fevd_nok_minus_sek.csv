@@ -1,0 +1,321 @@
+version,variable,h,component,median,mean,p05,p16,p84,p95
+baseline,NOK - SEK,0,geopolitical,0.116,0.255,0.001,0.01,0.507,0.98
+baseline,NOK - SEK,0,global_risk,0.41,0.605,0.007,0.055,1.167,1.852
+baseline,NOK - SEK,0,supply,1.873,2.082,0.362,0.82,3.345,4.45
+baseline,NOK - SEK,0,aggregate_demand,0.167,0.353,0.001,0.015,0.708,1.368
+baseline,NOK - SEK,0,oil_specific_demand,0.288,0.515,0.002,0.026,1.055,1.773
+baseline,NOK - SEK,0,three oil shocks,2.77,2.95,0.968,1.579,4.355,5.469
+baseline,NOK - SEK,0,five global shocks,3.645,3.81,1.506,2.234,5.379,6.678
+baseline,NOK - SEK,0,country-block shocks,96.355,96.19,93.322,94.621,97.766,98.494
+baseline,NOK - SEK,3,geopolitical,1.458,2.043,0.199,0.44,3.725,5.877
+baseline,NOK - SEK,3,global_risk,0.509,0.861,0.06,0.148,1.596,2.867
+baseline,NOK - SEK,3,supply,5.332,5.814,1.324,2.572,9.092,11.768
+baseline,NOK - SEK,3,aggregate_demand,0.651,1.202,0.057,0.154,2.347,4.114
+baseline,NOK - SEK,3,oil_specific_demand,0.512,0.891,0.043,0.117,1.698,3.012
+baseline,NOK - SEK,3,three oil shocks,7.448,7.906,2.731,4.264,11.585,14.549
+baseline,NOK - SEK,3,five global shocks,10.422,10.81,4.658,6.711,14.922,18.208
+baseline,NOK - SEK,3,country-block shocks,89.578,89.19,81.792,85.078,93.289,95.342
+baseline,NOK - SEK,6,geopolitical,4.659,5.586,0.515,1.379,9.786,14.108
+baseline,NOK - SEK,6,global_risk,0.732,1.286,0.101,0.219,2.353,4.36
+baseline,NOK - SEK,6,supply,8.893,9.606,2.152,4.276,14.974,19.381
+baseline,NOK - SEK,6,aggregate_demand,1.194,2.135,0.094,0.24,4.218,7.211
+baseline,NOK - SEK,6,oil_specific_demand,0.749,1.286,0.074,0.185,2.421,4.307
+baseline,NOK - SEK,6,three oil shocks,12.419,13.027,4.549,7.108,18.958,23.692
+baseline,NOK - SEK,6,five global shocks,19.472,19.899,9.156,12.773,26.942,32.151
+baseline,NOK - SEK,6,country-block shocks,80.528,80.101,67.849,73.058,87.227,90.844
+baseline,NOK - SEK,12,geopolitical,9.459,10.698,0.975,3.106,18.242,24.72
+baseline,NOK - SEK,12,global_risk,1.483,2.572,0.195,0.415,4.864,8.514
+baseline,NOK - SEK,12,supply,17.352,18.14,4.433,8.771,27.505,34.562
+baseline,NOK - SEK,12,aggregate_demand,1.75,3.171,0.148,0.374,6.23,10.653
+baseline,NOK - SEK,12,oil_specific_demand,1.209,2.234,0.136,0.327,4.182,7.817
+baseline,NOK - SEK,12,three oil shocks,22.993,23.545,8.486,13.628,33.44,40.508
+baseline,NOK - SEK,12,five global shocks,36.843,36.816,18.199,25.313,48.246,54.963
+baseline,NOK - SEK,12,country-block shocks,63.157,63.184,45.037,51.754,74.687,81.801
+baseline,NOK - SEK,24,geopolitical,11.189,12.853,1.32,3.656,22.237,30.567
+baseline,NOK - SEK,24,global_risk,3.073,5.001,0.288,0.73,9.622,16.07
+baseline,NOK - SEK,24,supply,28.821,29.115,8.055,15.439,42.458,51.367
+baseline,NOK - SEK,24,aggregate_demand,2.385,4.28,0.208,0.552,8.291,14.494
+baseline,NOK - SEK,24,oil_specific_demand,2.025,3.926,0.205,0.512,7.599,14.379
+baseline,NOK - SEK,24,three oil shocks,37.629,37.321,14.967,23.624,50.691,59.113
+baseline,NOK - SEK,24,five global shocks,56.596,55.175,30.458,41.453,68.485,74.799
+baseline,NOK - SEK,24,country-block shocks,43.404,44.825,25.201,31.515,58.547,69.542
+baseline,NEER NO,0,geopolitical,0.119,0.262,0.001,0.01,0.525,0.992
+baseline,NEER NO,0,global_risk,3.412,3.597,1.213,1.969,5.221,6.587
+baseline,NEER NO,0,supply,2.398,2.672,0.36,0.934,4.394,5.9
+baseline,NEER NO,0,aggregate_demand,0.955,1.346,0.014,0.12,2.63,4.031
+baseline,NEER NO,0,oil_specific_demand,0.409,0.856,0.004,0.036,1.781,3.143
+baseline,NEER NO,0,three oil shocks,4.721,4.874,2.345,3.192,6.585,7.851
+baseline,NEER NO,0,five global shocks,8.602,8.734,5.009,6.37,11.105,12.881
+baseline,NEER NO,0,country-block shocks,91.398,91.266,87.119,88.895,93.63,94.991
+baseline,NEER NO,3,geopolitical,1.113,1.686,0.104,0.26,3.184,5.214
+baseline,NEER NO,3,global_risk,5.907,6.341,1.621,2.969,9.712,12.676
+baseline,NEER NO,3,supply,5.709,6.283,0.969,2.445,10.175,13.457
+baseline,NEER NO,3,aggregate_demand,2.492,3.24,0.115,0.456,6.088,8.922
+baseline,NEER NO,3,oil_specific_demand,0.549,1.186,0.059,0.141,2.208,4.686
+baseline,NEER NO,3,three oil shocks,10.357,10.709,4.809,6.802,14.645,17.595
+baseline,NEER NO,3,five global shocks,18.517,18.736,10.386,13.219,24.129,28.179
+baseline,NEER NO,3,country-block shocks,81.483,81.264,71.821,75.871,86.781,89.614
+baseline,NEER NO,6,geopolitical,3.868,4.85,0.359,1.074,8.725,12.696
+baseline,NEER NO,6,global_risk,7.03,7.739,1.532,3.107,12.412,16.492
+baseline,NEER NO,6,supply,8.854,9.594,1.722,3.976,15.269,19.794
+baseline,NEER NO,6,aggregate_demand,2.508,3.615,0.184,0.536,6.918,10.59
+baseline,NEER NO,6,oil_specific_demand,0.802,1.498,0.099,0.23,2.719,5.332
+baseline,NEER NO,6,three oil shocks,14.225,14.707,6.143,8.906,20.461,24.965
+baseline,NEER NO,6,five global shocks,27.058,27.296,14.422,18.911,35.546,41.105
+baseline,NEER NO,6,country-block shocks,72.942,72.704,58.895,64.454,81.089,85.578
+baseline,NEER NO,12,geopolitical,7.839,9.15,0.604,2.257,16.105,22.485
+baseline,NEER NO,12,global_risk,8.707,9.835,1.459,3.318,16.221,22.115
+baseline,NEER NO,12,supply,15.167,15.972,3.43,7.156,24.689,31.484
+baseline,NEER NO,12,aggregate_demand,2.33,3.583,0.322,0.738,6.632,11.064
+baseline,NEER NO,12,oil_specific_demand,1.478,2.437,0.166,0.427,4.574,7.816
+baseline,NEER NO,12,three oil shocks,21.519,21.992,8.23,12.757,31.082,37.639
+baseline,NEER NO,12,five global shocks,41.364,40.976,20.972,28.744,53.023,60.051
+baseline,NEER NO,12,country-block shocks,58.636,59.024,39.949,46.977,71.256,79.028
+baseline,NEER NO,24,geopolitical,8.267,10.256,0.824,2.335,18.382,26.445
+baseline,NEER NO,24,global_risk,10.194,11.969,1.405,3.388,20.563,28.84
+baseline,NEER NO,24,supply,25.17,25.864,5.812,12.497,38.99,48.288
+baseline,NEER NO,24,aggregate_demand,2.749,4.098,0.436,0.955,7.232,12.628
+baseline,NEER NO,24,oil_specific_demand,2.754,4.648,0.225,0.653,8.978,15.53
+baseline,NEER NO,24,three oil shocks,34.646,34.61,13.008,20.904,48.097,56.174
+baseline,NEER NO,24,five global shocks,58.529,56.835,30.092,41.98,71.145,77.329
+baseline,NEER NO,24,country-block shocks,41.471,43.165,22.671,28.855,58.02,69.908
+baseline,NEER SE,0,geopolitical,0.255,0.449,0.003,0.025,0.887,1.545
+baseline,NEER SE,0,global_risk,1.86,2.051,0.384,0.851,3.253,4.366
+baseline,NEER SE,0,supply,0.119,0.266,0.001,0.011,0.527,1.029
+baseline,NEER SE,0,aggregate_demand,1.14,1.339,0.122,0.402,2.263,3.226
+baseline,NEER SE,0,oil_specific_demand,0.125,0.263,0.001,0.012,0.53,0.987
+baseline,NEER SE,0,three oil shocks,1.676,1.868,0.45,0.825,2.913,3.905
+baseline,NEER SE,0,five global shocks,4.172,4.367,1.824,2.643,6.091,7.556
+baseline,NEER SE,0,country-block shocks,95.828,95.633,92.444,93.909,97.357,98.176
+baseline,NEER SE,3,geopolitical,0.503,0.829,0.067,0.155,1.505,2.687
+baseline,NEER SE,3,global_risk,5.237,5.704,1.161,2.407,8.969,11.925
+baseline,NEER SE,3,supply,0.497,0.939,0.031,0.09,1.804,3.363
+baseline,NEER SE,3,aggregate_demand,6.085,6.465,1.911,3.282,9.62,12.34
+baseline,NEER SE,3,oil_specific_demand,0.468,0.875,0.027,0.084,1.755,3.062
+baseline,NEER SE,3,three oil shocks,7.907,8.279,3.262,4.837,11.744,14.632
+baseline,NEER SE,3,five global shocks,14.484,14.812,7.738,10.186,19.45,22.867
+baseline,NEER SE,3,country-block shocks,85.516,85.188,77.133,80.55,89.814,92.262
+baseline,NEER SE,6,geopolitical,0.778,1.422,0.093,0.207,2.673,4.87
+baseline,NEER SE,6,global_risk,6.827,7.686,1.164,2.78,12.522,17.119
+baseline,NEER SE,6,supply,0.833,1.553,0.06,0.171,2.977,5.516
+baseline,NEER SE,6,aggregate_demand,8.05,8.554,2.265,4.152,12.956,16.605
+baseline,NEER SE,6,oil_specific_demand,0.646,1.208,0.042,0.122,2.417,4.183
+baseline,NEER SE,6,three oil shocks,10.754,11.315,4.364,6.5,16.187,19.937
+baseline,NEER SE,6,five global shocks,19.977,20.423,10.527,14.032,26.866,31.688
+baseline,NEER SE,6,country-block shocks,80.023,79.577,68.312,73.134,85.968,89.473
+baseline,NEER SE,12,geopolitical,1.397,2.601,0.138,0.333,4.943,9.228
+baseline,NEER SE,12,global_risk,7.796,9.43,1.182,2.633,16.308,23.134
+baseline,NEER SE,12,supply,1.598,2.857,0.134,0.37,5.459,9.882
+baseline,NEER SE,12,aggregate_demand,7.918,8.751,1.842,3.646,13.883,18.419
+baseline,NEER SE,12,oil_specific_demand,0.926,1.559,0.076,0.214,2.954,5.236
+baseline,NEER SE,12,three oil shocks,12.372,13.168,4.804,7.212,19.131,24.422
+baseline,NEER SE,12,five global shocks,24.571,25.199,12.441,16.828,33.56,40.166
+baseline,NEER SE,12,country-block shocks,75.429,74.801,59.834,66.44,83.172,87.559
+baseline,NEER SE,24,geopolitical,2.495,4.361,0.247,0.611,8.162,15.156
+baseline,NEER SE,24,global_risk,8.408,10.999,1.297,2.772,19.827,29.041
+baseline,NEER SE,24,supply,3.087,5.077,0.368,0.87,9.427,16.567
+baseline,NEER SE,24,aggregate_demand,6.583,7.817,1.862,3.159,12.617,17.731
+baseline,NEER SE,24,oil_specific_demand,1.52,2.218,0.142,0.393,4.069,6.695
+baseline,NEER SE,24,three oil shocks,13.779,15.112,5.777,8.385,21.923,28.902
+baseline,NEER SE,24,five global shocks,29.317,30.472,14.714,19.729,41.122,50.196
+baseline,NEER SE,24,country-block shocks,70.683,69.528,49.804,58.878,80.271,85.286
+baseline,real Brent,0,geopolitical,0.198,0.445,0.002,0.018,0.884,1.715
+baseline,real Brent,0,global_risk,4.52,4.806,1.479,2.49,7.131,9.116
+baseline,real Brent,0,supply,41.929,44.194,9.658,17.888,72.092,85.565
+baseline,real Brent,0,aggregate_demand,29.737,33.882,3.667,9.544,60.679,77.185
+baseline,real Brent,0,oil_specific_demand,7.957,16.673,0.049,0.565,37.512,61.297
+baseline,real Brent,0,three oil shocks,95.035,94.749,90.378,92.347,97.123,98.243
+baseline,real Brent,0,five global shocks,100.0,100.0,100.0,100.0,100.0,100.0
+baseline,real Brent,0,country-block shocks,0.0,0.0,0.0,0.0,0.0,0.0
+baseline,real Brent,3,geopolitical,2.677,3.156,0.532,1.056,5.243,7.483
+baseline,real Brent,3,global_risk,7.034,7.407,2.332,3.859,10.92,13.917
+baseline,real Brent,3,supply,34.854,37.645,6.618,13.705,63.428,77.225
+baseline,real Brent,3,aggregate_demand,34.413,37.398,6.379,13.322,63.235,77.328
+baseline,real Brent,3,oil_specific_demand,6.202,14.394,0.1,0.403,32.736,54.879
+baseline,real Brent,3,three oil shocks,89.797,89.437,82.297,85.438,93.461,95.457
+baseline,real Brent,3,five global shocks,100.0,100.0,100.0,100.0,100.0,100.0
+baseline,real Brent,3,country-block shocks,0.0,0.0,0.0,0.0,0.0,0.0
+baseline,real Brent,6,geopolitical,6.119,6.813,1.147,2.581,11.061,14.925
+baseline,real Brent,6,global_risk,7.402,8.039,1.943,3.638,12.428,16.273
+baseline,real Brent,6,supply,31.738,34.571,5.594,11.957,58.551,72.638
+baseline,real Brent,6,aggregate_demand,34.291,37.051,6.651,13.789,61.724,75.22
+baseline,real Brent,6,oil_specific_demand,5.742,13.525,0.112,0.42,30.757,51.969
+baseline,real Brent,6,three oil shocks,85.62,85.148,75.011,79.264,90.883,93.846
+baseline,real Brent,6,five global shocks,100.0,100.0,100.0,100.0,100.0,100.0
+baseline,real Brent,6,country-block shocks,0.0,0.0,0.0,0.0,0.0,0.0
+baseline,real Brent,12,geopolitical,11.819,12.813,2.222,5.133,20.546,26.885
+baseline,real Brent,12,global_risk,7.468,8.726,1.648,3.132,14.363,19.681
+baseline,real Brent,12,supply,29.699,32.312,5.041,11.277,54.577,68.145
+baseline,real Brent,12,aggregate_demand,31.342,33.986,5.696,12.402,56.695,70.231
+baseline,real Brent,12,oil_specific_demand,4.97,12.162,0.134,0.454,27.473,47.271
+baseline,real Brent,12,three oil shocks,79.194,78.46,62.872,69.477,87.24,91.791
+baseline,real Brent,12,five global shocks,100.0,100.0,100.0,100.0,100.0,100.0
+baseline,real Brent,12,country-block shocks,0.0,0.0,0.0,0.0,0.0,0.0
+baseline,real Brent,24,geopolitical,16.694,18.031,2.886,7.187,29.012,37.881
+baseline,real Brent,24,global_risk,7.715,9.825,1.536,2.871,17.132,24.823
+baseline,real Brent,24,supply,29.503,31.874,5.48,12.046,52.505,66.387
+baseline,real Brent,24,aggregate_demand,26.559,29.544,4.416,9.766,50.094,64.505
+baseline,real Brent,24,oil_specific_demand,4.315,10.726,0.185,0.58,23.852,42.058
+baseline,real Brent,24,three oil shocks,73.145,72.144,51.035,59.803,84.356,90.432
+baseline,real Brent,24,five global shocks,100.0,100.0,100.0,100.0,100.0,100.0
+baseline,real Brent,24,country-block shocks,0.0,0.0,0.0,0.0,0.0,0.0
+march2026_dummy,NOK - SEK,0,geopolitical,0.101,0.214,0.001,0.009,0.427,0.789
+march2026_dummy,NOK - SEK,0,global_risk,0.521,0.715,0.01,0.081,1.334,2.156
+march2026_dummy,NOK - SEK,0,supply,1.294,1.453,0.158,0.474,2.428,3.348
+march2026_dummy,NOK - SEK,0,aggregate_demand,0.171,0.359,0.002,0.016,0.719,1.357
+march2026_dummy,NOK - SEK,0,oil_specific_demand,0.31,0.548,0.003,0.03,1.105,1.898
+march2026_dummy,NOK - SEK,0,three oil shocks,2.223,2.36,0.705,1.226,3.473,4.47
+march2026_dummy,NOK - SEK,0,five global shocks,3.143,3.288,1.256,1.915,4.676,5.863
+march2026_dummy,NOK - SEK,0,country-block shocks,96.857,96.712,94.137,95.324,98.085,98.744
+march2026_dummy,NOK - SEK,3,geopolitical,2.14,2.707,0.256,0.641,4.733,7.199
+march2026_dummy,NOK - SEK,3,global_risk,0.62,1.058,0.069,0.175,1.984,3.542
+march2026_dummy,NOK - SEK,3,supply,3.507,3.864,0.772,1.567,6.124,8.207
+march2026_dummy,NOK - SEK,3,aggregate_demand,0.586,1.009,0.057,0.149,1.894,3.421
+march2026_dummy,NOK - SEK,3,oil_specific_demand,0.484,0.884,0.04,0.106,1.717,3.036
+march2026_dummy,NOK - SEK,3,three oil shocks,5.449,5.757,1.961,3.097,8.403,10.606
+march2026_dummy,NOK - SEK,3,five global shocks,9.075,9.523,4.11,5.805,13.213,16.469
+march2026_dummy,NOK - SEK,3,country-block shocks,90.925,90.477,83.531,86.787,94.195,95.89
+march2026_dummy,NOK - SEK,6,geopolitical,6.613,7.39,0.959,2.535,12.266,16.625
+march2026_dummy,NOK - SEK,6,global_risk,0.892,1.574,0.117,0.261,2.955,5.319
+march2026_dummy,NOK - SEK,6,supply,5.714,6.269,1.307,2.601,9.864,13.064
+march2026_dummy,NOK - SEK,6,aggregate_demand,1.026,1.769,0.094,0.238,3.389,5.942
+march2026_dummy,NOK - SEK,6,oil_specific_demand,0.671,1.176,0.068,0.177,2.258,3.846
+march2026_dummy,NOK - SEK,6,three oil shocks,8.793,9.214,3.321,5.101,13.297,16.583
+march2026_dummy,NOK - SEK,6,five global shocks,17.595,18.178,8.188,11.446,24.961,30.149
+march2026_dummy,NOK - SEK,6,country-block shocks,82.405,81.822,69.851,75.039,88.554,91.812
+march2026_dummy,NOK - SEK,12,geopolitical,13.829,14.835,2.775,6.327,23.239,30.212
+march2026_dummy,NOK - SEK,12,global_risk,2.184,3.579,0.258,0.581,6.741,11.313
+march2026_dummy,NOK - SEK,12,supply,11.086,11.845,2.661,5.394,18.324,23.276
+march2026_dummy,NOK - SEK,12,aggregate_demand,1.506,2.612,0.142,0.355,5.057,8.851
+march2026_dummy,NOK - SEK,12,oil_specific_demand,1.073,1.869,0.131,0.318,3.519,6.138
+march2026_dummy,NOK - SEK,12,three oil shocks,15.871,16.325,6.18,9.493,23.074,28.089
+march2026_dummy,NOK - SEK,12,five global shocks,34.796,34.739,16.634,23.395,45.937,52.778
+march2026_dummy,NOK - SEK,12,country-block shocks,65.204,65.261,47.222,54.063,76.605,83.366
+march2026_dummy,NOK - SEK,24,geopolitical,18.413,19.412,4.015,8.839,29.911,38.795
+march2026_dummy,NOK - SEK,24,global_risk,5.515,7.666,0.518,1.404,14.24,22.446
+march2026_dummy,NOK - SEK,24,supply,18.954,19.692,4.806,9.707,29.854,36.555
+march2026_dummy,NOK - SEK,24,aggregate_demand,2.058,3.6,0.202,0.516,6.957,12.064
+march2026_dummy,NOK - SEK,24,oil_specific_demand,1.829,3.299,0.215,0.513,6.288,11.454
+march2026_dummy,NOK - SEK,24,three oil shocks,26.436,26.591,10.823,16.301,36.557,42.983
+march2026_dummy,NOK - SEK,24,five global shocks,55.251,53.669,29.081,39.633,67.069,73.334
+march2026_dummy,NOK - SEK,24,country-block shocks,44.749,46.331,26.666,32.931,60.367,70.919
+march2026_dummy,NEER NO,0,geopolitical,0.134,0.289,0.001,0.013,0.585,1.085
+march2026_dummy,NEER NO,0,global_risk,3.645,3.825,1.373,2.159,5.492,6.838
+march2026_dummy,NEER NO,0,supply,1.803,2.104,0.142,0.544,3.693,4.978
+march2026_dummy,NEER NO,0,aggregate_demand,1.123,1.513,0.02,0.186,2.881,4.289
+march2026_dummy,NEER NO,0,oil_specific_demand,0.428,0.912,0.004,0.037,1.922,3.398
+march2026_dummy,NEER NO,0,three oil shocks,4.401,4.529,2.187,2.962,6.048,7.355
+march2026_dummy,NEER NO,0,five global shocks,8.503,8.644,4.995,6.3,10.946,12.773
+march2026_dummy,NEER NO,0,country-block shocks,91.497,91.356,87.227,89.054,93.7,95.005
+march2026_dummy,NEER NO,3,geopolitical,1.431,1.989,0.128,0.32,3.726,5.768
+march2026_dummy,NEER NO,3,global_risk,6.52,7.003,1.949,3.443,10.57,13.42
+march2026_dummy,NEER NO,3,supply,3.817,4.359,0.374,1.251,7.431,10.164
+march2026_dummy,NEER NO,3,aggregate_demand,2.885,3.587,0.171,0.685,6.548,9.323
+march2026_dummy,NEER NO,3,oil_specific_demand,0.52,1.232,0.049,0.121,2.408,4.975
+march2026_dummy,NEER NO,3,three oil shocks,8.873,9.179,4.075,5.884,12.478,15.336
+march2026_dummy,NEER NO,3,five global shocks,17.769,18.171,10.223,12.928,23.485,27.434
+march2026_dummy,NEER NO,3,country-block shocks,82.231,81.829,72.566,76.515,87.072,89.777
+march2026_dummy,NEER NO,6,geopolitical,4.885,5.766,0.533,1.529,10.001,13.995
+march2026_dummy,NEER NO,6,global_risk,8.108,8.87,1.96,3.894,13.959,18.247
+march2026_dummy,NEER NO,6,supply,5.692,6.301,0.792,2.097,10.488,13.963
+march2026_dummy,NEER NO,6,aggregate_demand,2.997,4.003,0.223,0.676,7.502,11.075
+march2026_dummy,NEER NO,6,oil_specific_demand,0.727,1.445,0.082,0.191,2.648,5.222
+march2026_dummy,NEER NO,6,three oil shocks,11.355,11.748,4.921,7.253,16.217,20.117
+march2026_dummy,NEER NO,6,five global shocks,25.936,26.384,14.01,18.288,34.593,39.809
+march2026_dummy,NEER NO,6,country-block shocks,74.064,73.616,60.191,65.407,81.712,85.99
+march2026_dummy,NEER NO,12,geopolitical,10.355,11.502,1.284,3.862,19.243,25.836
+march2026_dummy,NEER NO,12,global_risk,10.973,12.049,2.06,4.617,19.405,26.306
+march2026_dummy,NEER NO,12,supply,9.285,10.063,1.715,4.023,16.045,20.903
+march2026_dummy,NEER NO,12,aggregate_demand,2.497,3.835,0.367,0.786,7.123,11.686
+march2026_dummy,NEER NO,12,oil_specific_demand,1.287,2.052,0.15,0.396,3.703,6.518
+march2026_dummy,NEER NO,12,three oil shocks,15.525,15.95,6.238,9.505,22.327,27.478
+march2026_dummy,NEER NO,12,five global shocks,39.5,39.501,19.966,27.259,51.748,58.275
+march2026_dummy,NEER NO,12,country-block shocks,60.5,60.499,41.725,48.252,72.741,80.034
+march2026_dummy,NEER NO,24,geopolitical,12.934,14.488,1.524,4.652,24.236,32.501
+march2026_dummy,NEER NO,24,global_risk,14.738,16.188,2.387,5.966,26.326,35.394
+march2026_dummy,NEER NO,24,supply,15.777,16.655,3.325,7.109,26.154,33.413
+march2026_dummy,NEER NO,24,aggregate_demand,2.659,3.943,0.448,0.935,6.85,11.991
+march2026_dummy,NEER NO,24,oil_specific_demand,2.359,3.806,0.219,0.597,7.232,11.92
+march2026_dummy,NEER NO,24,three oil shocks,23.923,24.404,9.261,14.655,34.198,40.963
+march2026_dummy,NEER NO,24,five global shocks,56.605,55.08,28.426,39.702,69.887,76.111
+march2026_dummy,NEER NO,24,country-block shocks,43.395,44.92,23.889,30.113,60.298,71.574
+march2026_dummy,NEER SE,0,geopolitical,0.18,0.351,0.002,0.017,0.706,1.248
+march2026_dummy,NEER SE,0,global_risk,1.813,2.002,0.353,0.783,3.218,4.328
+march2026_dummy,NEER SE,0,supply,0.122,0.259,0.001,0.011,0.523,0.96
+march2026_dummy,NEER SE,0,aggregate_demand,1.134,1.306,0.104,0.38,2.23,3.063
+march2026_dummy,NEER SE,0,oil_specific_demand,0.108,0.238,0.001,0.01,0.48,0.912
+march2026_dummy,NEER SE,0,three oil shocks,1.628,1.802,0.412,0.79,2.824,3.73
+march2026_dummy,NEER SE,0,five global shocks,3.973,4.155,1.667,2.472,5.858,7.229
+march2026_dummy,NEER SE,0,country-block shocks,96.027,95.845,92.771,94.142,97.528,98.333
+march2026_dummy,NEER SE,3,geopolitical,0.536,0.917,0.068,0.158,1.687,3.078
+march2026_dummy,NEER SE,3,global_risk,4.853,5.31,0.977,2.056,8.52,11.246
+march2026_dummy,NEER SE,3,supply,0.437,0.844,0.028,0.086,1.639,2.999
+march2026_dummy,NEER SE,3,aggregate_demand,6.027,6.42,1.977,3.345,9.54,12.143
+march2026_dummy,NEER SE,3,oil_specific_demand,0.439,0.827,0.023,0.07,1.661,2.86
+march2026_dummy,NEER SE,3,three oil shocks,7.784,8.091,3.113,4.751,11.448,14.031
+march2026_dummy,NEER SE,3,five global shocks,13.916,14.318,7.467,9.802,18.829,22.198
+march2026_dummy,NEER SE,3,country-block shocks,86.084,85.682,77.802,81.171,90.198,92.533
+march2026_dummy,NEER SE,6,geopolitical,0.875,1.612,0.099,0.212,3.112,5.613
+march2026_dummy,NEER SE,6,global_risk,6.181,7.036,0.971,2.27,11.846,15.989
+march2026_dummy,NEER SE,6,supply,0.701,1.309,0.053,0.143,2.528,4.633
+march2026_dummy,NEER SE,6,aggregate_demand,7.974,8.543,2.369,4.242,12.974,16.574
+march2026_dummy,NEER SE,6,oil_specific_demand,0.619,1.135,0.035,0.101,2.243,3.972
+march2026_dummy,NEER SE,6,three oil shocks,10.5,10.987,4.194,6.323,15.715,19.325
+march2026_dummy,NEER SE,6,five global shocks,19.13,19.635,10.05,13.32,26.022,30.632
+march2026_dummy,NEER SE,6,country-block shocks,80.87,80.365,69.368,73.978,86.68,89.95
+march2026_dummy,NEER SE,12,geopolitical,1.572,2.917,0.149,0.366,5.748,10.186
+march2026_dummy,NEER SE,12,global_risk,6.803,8.574,0.997,2.166,15.281,22.233
+march2026_dummy,NEER SE,12,supply,1.244,2.22,0.106,0.287,4.268,7.614
+march2026_dummy,NEER SE,12,aggregate_demand,7.947,8.828,1.957,3.753,13.911,18.472
+march2026_dummy,NEER SE,12,oil_specific_demand,0.835,1.436,0.063,0.178,2.731,4.907
+march2026_dummy,NEER SE,12,three oil shocks,11.768,12.483,4.455,6.843,18.316,22.895
+march2026_dummy,NEER SE,12,five global shocks,23.222,23.975,11.861,15.711,32.333,38.541
+march2026_dummy,NEER SE,12,country-block shocks,76.778,76.025,61.459,67.667,84.289,88.139
+march2026_dummy,NEER SE,24,geopolitical,2.913,4.875,0.27,0.678,9.234,16.17
+march2026_dummy,NEER SE,24,global_risk,7.488,10.327,1.167,2.347,19.125,28.95
+march2026_dummy,NEER SE,24,supply,2.268,3.755,0.237,0.605,7.028,12.482
+march2026_dummy,NEER SE,24,aggregate_demand,6.674,7.938,1.896,3.302,12.868,18.001
+march2026_dummy,NEER SE,24,oil_specific_demand,1.328,1.97,0.121,0.326,3.656,6.078
+march2026_dummy,NEER SE,24,three oil shocks,12.606,13.662,5.284,7.551,20.001,25.691
+march2026_dummy,NEER SE,24,five global shocks,27.702,28.864,13.649,18.403,39.48,48.482
+march2026_dummy,NEER SE,24,country-block shocks,72.298,71.136,51.518,60.52,81.597,86.351
+march2026_dummy,real Brent,0,geopolitical,0.174,0.365,0.002,0.016,0.735,1.375
+march2026_dummy,real Brent,0,global_risk,6.073,6.325,2.356,3.704,8.937,11.057
+march2026_dummy,real Brent,0,supply,30.179,34.422,2.568,8.399,63.347,79.358
+march2026_dummy,real Brent,0,aggregate_demand,37.236,40.316,5.682,13.052,69.46,84.377
+march2026_dummy,real Brent,0,oil_specific_demand,9.496,18.573,0.073,0.731,41.517,67.097
+march2026_dummy,real Brent,0,three oil shocks,93.575,93.311,88.514,90.615,96.002,97.377
+march2026_dummy,real Brent,0,five global shocks,100.0,100.0,100.0,100.0,100.0,100.0
+march2026_dummy,real Brent,0,country-block shocks,0.0,0.0,0.0,0.0,0.0,0.0
+march2026_dummy,real Brent,3,geopolitical,3.867,4.338,0.794,1.683,6.952,9.39
+march2026_dummy,real Brent,3,global_risk,9.038,9.443,3.679,5.501,13.31,16.504
+march2026_dummy,real Brent,3,supply,24.363,28.823,1.542,5.745,54.302,70.33
+march2026_dummy,real Brent,3,aggregate_demand,40.044,41.967,8.476,16.477,68.663,80.804
+march2026_dummy,real Brent,3,oil_specific_demand,6.858,15.429,0.093,0.415,35.248,58.491
+march2026_dummy,real Brent,3,three oil shocks,86.47,86.22,78.312,81.776,90.678,93.034
+march2026_dummy,real Brent,3,five global shocks,100.0,100.0,100.0,100.0,100.0,100.0
+march2026_dummy,real Brent,3,country-block shocks,0.0,0.0,0.0,0.0,0.0,0.0
+march2026_dummy,real Brent,6,geopolitical,7.947,8.604,1.899,3.87,13.425,17.372
+march2026_dummy,real Brent,6,global_risk,9.47,10.105,3.123,5.186,15.041,19.103
+march2026_dummy,real Brent,6,supply,21.941,26.275,1.156,4.924,49.641,65.167
+march2026_dummy,real Brent,6,aggregate_demand,39.25,40.765,8.753,16.569,65.902,77.581
+march2026_dummy,real Brent,6,oil_specific_demand,6.152,14.25,0.102,0.413,32.786,54.432
+march2026_dummy,real Brent,6,three oil shocks,81.726,81.291,70.471,75.133,87.395,90.637
+march2026_dummy,real Brent,6,five global shocks,100.0,100.0,100.0,100.0,100.0,100.0
+march2026_dummy,real Brent,6,country-block shocks,0.0,0.0,0.0,0.0,0.0,0.0
+march2026_dummy,real Brent,12,geopolitical,14.401,15.35,3.753,7.256,23.517,30.164
+march2026_dummy,real Brent,12,global_risk,9.736,10.866,2.502,4.509,17.234,23.172
+march2026_dummy,real Brent,12,supply,20.117,24.202,1.151,4.695,45.391,60.149
+march2026_dummy,real Brent,12,aggregate_demand,35.213,36.939,7.467,14.48,59.95,72.311
+march2026_dummy,real Brent,12,oil_specific_demand,5.271,12.643,0.117,0.411,28.721,48.498
+march2026_dummy,real Brent,12,three oil shocks,74.362,73.784,57.519,64.563,83.018,87.706
+march2026_dummy,real Brent,12,five global shocks,100.0,100.0,100.0,100.0,100.0,100.0
+march2026_dummy,real Brent,12,country-block shocks,0.0,0.0,0.0,0.0,0.0,0.0
+march2026_dummy,real Brent,24,geopolitical,20.438,21.353,5.111,10.023,32.353,41.207
+march2026_dummy,real Brent,24,global_risk,10.166,12.206,2.19,4.098,20.562,29.008
+march2026_dummy,real Brent,24,supply,19.705,23.365,1.577,5.483,42.535,56.345
+march2026_dummy,real Brent,24,aggregate_demand,29.615,31.999,5.694,11.595,53.191,66.091
+march2026_dummy,real Brent,24,oil_specific_demand,4.426,11.076,0.162,0.52,24.72,42.989
+march2026_dummy,real Brent,24,three oil shocks,66.986,66.441,45.014,54.16,78.941,85.284
+march2026_dummy,real Brent,24,five global shocks,100.0,100.0,100.0,100.0,100.0,100.0
+march2026_dummy,real Brent,24,country-block shocks,0.0,0.0,0.0,0.0,0.0,0.0

@@ -1,0 +1,19 @@
+,value
+spec,gas
+desc,baseline + real European gas price last (unrestricted shock)
+group,extra
+T,303
+p,6
+soc_mu,
+dio_phi,1
+log_ml,-8895.220178278933
+lambda_g,0.1
+lambda_d,0.1
+draws_tried,5833
+explosive_share,0.14280816046631237
+accepted,5000
+km_rejected_reduced_form,0
+sign_h_rejected_reduced_form,0
+LB12_p_NO,0.021238263846163334
+LB12_p_SE,0.06479824942130973
+kanzig_corr_median,0.36979328119905164

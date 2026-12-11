@@ -1,0 +1,33 @@
+prior,quantity,before_median,before_p05,before_p95,after_median,after_p05,after_p95,change_median,change_p05,change_p95,P(change>0)
+"common, explosive draws kept",share w geopolitical,0.0043,0.0,0.0335,0.0272,0.001,0.0878,0.0197,-0.0163,0.0817,0.8106
+"common, explosive draws kept",share w global_risk,0.0548,0.0121,0.1223,0.039,0.004,0.1079,-0.0136,-0.0912,0.065,0.3784
+"common, explosive draws kept",share w supply,0.252,0.0129,0.7393,0.5096,0.1557,0.8792,0.2228,-0.3515,0.7296,0.744
+"common, explosive draws kept",share w aggregate_demand,0.4328,0.0928,0.872,0.2058,0.0096,0.6561,-0.1952,-0.7251,0.3385,0.2694
+"common, explosive draws kept",share w oil_specific_demand,0.0896,0.0007,0.6485,0.0752,0.0006,0.574,-0.0072,-0.5252,0.4569,0.4638
+"common, explosive draws kept",per 1% Brent h0 supply,0.032,-0.0104,0.1106,0.021,-0.0006,0.0465,-0.0115,-0.0922,0.0396,0.339
+"common, explosive draws kept",per 1% Brent h0 aggregate_demand,0.0186,-0.0216,0.0529,0.0051,-0.0771,0.0362,-0.0154,-0.1071,0.0405,0.3048
+"common, explosive draws kept",per 1% Brent h0 oil_specific_demand,0.0135,-0.2094,0.1084,0.026,-0.0399,0.2082,0.0192,-0.1292,0.4427,0.647
+"common, explosive draws kept",oil beta h0,0.0214,0.0032,0.0393,0.0201,0.0062,0.0343,-0.0014,-0.0241,0.0218,0.4596
+"common, explosive draws kept",mix part h0 (responses before),,,,,,,0.0017,-0.0443,0.0538,0.5656
+"common, explosive draws kept",response part h0 (shares after),,,,,,,-0.0069,-0.0617,0.044,0.3632
+"common, explosive draws kept",mix part h0 (responses after),,,,,,,0.0016,-0.0371,0.0543,0.5736
+"common, explosive draws kept",response part h0 (shares before),,,,,,,-0.0074,-0.0637,0.0358,0.3482
+"common, explosive draws kept",oil-shock beta change h0,,,,,,,-0.0047,-0.0256,0.0162,0.3532
+"common, explosive draws kept",per 1% Brent h12 supply,0.1892,0.0232,0.879,0.0032,-0.0994,0.1088,-0.1957,-0.868,0.0167,0.0686
+"common, explosive draws kept",per 1% Brent h12 aggregate_demand,-0.0144,-0.2022,0.0881,0.0168,-0.0919,0.1444,0.0367,-0.1226,0.2799,0.6518
+"common, explosive draws kept",per 1% Brent h12 oil_specific_demand,-0.0336,-1.4611,0.1223,0.0401,-0.1165,0.4909,0.1072,-0.199,2.1623,0.7468
+"common, explosive draws kept",oil beta h12,0.0431,-0.0275,0.1265,0.0072,-0.0514,0.0739,-0.0363,-0.1388,0.0627,0.2586
+"common, explosive draws kept",mix part h12 (responses before),,,,,,,0.0341,-0.2168,0.4416,0.6712
+"common, explosive draws kept",response part h12 (shares after),,,,,,,-0.0664,-0.4796,0.1873,0.2654
+"common, explosive draws kept",mix part h12 (responses after),,,,,,,-0.0021,-0.1347,0.0732,0.4452
+"common, explosive draws kept",response part h12 (shares before),,,,,,,-0.0245,-0.1475,0.1307,0.355
+"common, explosive draws kept",oil-shock beta change h12,,,,,,,-0.0314,-0.1235,0.0659,0.2842
+"common, explosive draws kept",supply 1 s.d. h0,0.1175,-0.0246,0.2622,0.1149,-0.0028,0.2325,-0.0068,-0.1917,0.1832,0.4806
+"common, explosive draws kept",supply 1 s.d. h3,0.5515,0.2312,0.8858,0.1693,-0.1644,0.5036,-0.3804,-0.8615,0.0895,0.0908
+"common, explosive draws kept",supply 1 s.d. h6,0.6975,0.2708,1.2006,0.1223,-0.3275,0.6012,-0.5886,-1.2338,0.0677,0.0682
+"common, explosive draws kept",supply 1 s.d. h12,0.6586,0.1068,1.4019,0.0177,-0.4815,0.58,-0.6531,-1.5411,0.1375,0.0896
+"common, explosive draws kept",geopolitical 1 s.d. h12,-0.5161,-1.1255,-0.1067,-0.4134,-1.0421,0.0489,0.1238,-0.6545,0.8773,0.6078
+"common, explosive draws kept",supply per 10% Brent h0,0.3203,-0.1045,1.1057,0.2101,-0.0058,0.4648,-0.1151,-0.9223,0.3957,0.339
+"common, explosive draws kept",supply per 10% Brent h12,1.8925,0.2319,8.7904,0.0317,-0.9941,1.0882,-1.9572,-8.6805,0.1674,0.0686
+"common, explosive draws kept",run info before,0.1,,,0.1,,,0.0,,,1.0
+"common, explosive draws kept",run info after,0.1,,,0.1,,,0.0,,,1.0

@@ -1,0 +1,28 @@
+# The raw files that scripts/00_download_data.py downloads (their terms do not let us pass them on)
+data/raw/fred/CPIAUCSL.csv
+data/raw/fred/DCOILBRENTEU.csv
+data/raw/fred/EXNOUS.csv
+data/raw/fred/EXSDUS.csv
+data/raw/fred/EXUSEU.csv
+data/raw/fred/IGREA.csv
+data/raw/fred/IR3TIB01NOM156N.csv
+data/raw/fred/IR3TIB01SEM156N.csv
+data/raw/fred/MCOILBRENTEU.csv
+data/raw/fred/NBAUBIS.csv
+data/raw/fred/NBCABIS.csv
+data/raw/fred/PNGASEUUSDM.csv
+data/raw/fred/RNNOBIS.csv
+data/raw/fred/RNSEBIS.csv
+data/raw/fred/VIXCLS.csv
+data/raw/other/bex_indices_20261005.xlsx
+data/raw/other/cpb_wtm_2026m08.xlsx
+data/raw/other/gpr_monthly.xls
+# Written by a run, or restricted
+data/processed/
+data/restricted/*
+!data/restricted/README.md
+output/
+dist/
+.env
+.venv/
+__pycache__/

@@ -1,0 +1,33 @@
+period,component,median,p16,p84
+2001-10 to 2013-12,actual change in NOK - SEK,-14.989,,
+2001-10 to 2013-12,deterministic and initial conditions,-17.344,-22.231,-12.923
+2001-10 to 2013-12,geopolitical,0.323,-1.21,2.896
+2001-10 to 2013-12,global_risk,0.792,-1.474,3.302
+2001-10 to 2013-12,supply,6.205,2.072,11.553
+2001-10 to 2013-12,aggregate_demand,0.229,-2.277,2.73
+2001-10 to 2013-12,oil_specific_demand,0.574,-0.634,3.105
+2001-10 to 2013-12,country shocks,-7.113,-10.755,-3.769
+2013-12 to 2026-06,actual change in NOK - SEK,-7.254,,
+2013-12 to 2026-06,deterministic and initial conditions,3.622,0.359,7.653
+2013-12 to 2026-06,geopolitical,-4.014,-8.248,-1.064
+2013-12 to 2026-06,global_risk,-1.128,-4.106,1.356
+2013-12 to 2026-06,supply,-8.874,-16.061,-2.45
+2013-12 to 2026-06,aggregate_demand,-0.808,-4.02,0.857
+2013-12 to 2026-06,oil_specific_demand,-1.55,-6.349,0.226
+2013-12 to 2026-06,country shocks,8.206,3.415,13.389
+2013-12 to 2016-12,actual change in NOK - SEK,0.366,,
+2013-12 to 2016-12,deterministic and initial conditions,-0.435,-2.156,0.947
+2013-12 to 2016-12,geopolitical,0.207,-1.991,2.253
+2013-12 to 2016-12,global_risk,-0.091,-3.043,2.592
+2013-12 to 2016-12,supply,-11.286,-16.32,-6.94
+2013-12 to 2016-12,aggregate_demand,-0.193,-2.638,2.025
+2013-12 to 2016-12,oil_specific_demand,0.148,-1.6,1.656
+2013-12 to 2016-12,country shocks,12.822,8.685,17.71
+2016-12 to 2026-06,actual change in NOK - SEK,-7.62,,
+2016-12 to 2026-06,deterministic and initial conditions,4.189,0.948,8.204
+2016-12 to 2026-06,geopolitical,-4.552,-7.403,-1.777
+2016-12 to 2026-06,global_risk,-0.774,-3.914,1.594
+2016-12 to 2026-06,supply,2.48,-4.029,8.671
+2016-12 to 2026-06,aggregate_demand,-0.903,-4.48,1.926
+2016-12 to 2026-06,oil_specific_demand,-1.96,-6.819,0.826
+2016-12 to 2026-06,country shocks,-4.736,-8.995,-0.435

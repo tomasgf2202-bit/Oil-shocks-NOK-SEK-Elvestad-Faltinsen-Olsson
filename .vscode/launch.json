@@ -1,0 +1,53 @@
+{
+    // Run and Debug configurations for the submission package (open the folder "submission" in VS Code).
+    // Every run writes only to output/, except "Run all, update results/".
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Run all (about 40 min)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/run_all.py",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "env": {"MPLBACKEND": "Agg"}
+        },
+        {
+            "name": "Run all with validation",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/run_all.py",
+            "args": ["--validation"],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "env": {"MPLBACKEND": "Agg"}
+        },
+        {
+            "name": "Compare output with results",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/compare_results.py",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Current script",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${file}",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "env": {"MPLBACKEND": "Agg"}
+        },
+        {
+            "name": "Run all, update results/ (replaces the stored results)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/run_all.py",
+            "args": ["--to-results"],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "env": {"MPLBACKEND": "Agg"}
+        }
+    ]
+}

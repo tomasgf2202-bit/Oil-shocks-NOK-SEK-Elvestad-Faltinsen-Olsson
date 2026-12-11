@@ -1,0 +1,4 @@
+spec,T,lam,phi,expl,from_global,from_country,global_root_med,global_root_p95,global_root_max,country_root_med,lead_var
+baseline,303,"(0.1, 0.1)",1,0.128,0.046,0.084,0.98,0.9995,1.0258,0.9845,"{'rbrent': 0.67, 'gpr_ai': 0.17, 'lvix': 0.16}"
+baseline_march2026_dummy,303,"(0.1, 0.1)",1,0.313,0.25,0.081,0.9937,1.0094,1.0285,0.9848,"{'rbrent': 0.59, 'lvix': 0.21, 'gpr_ai': 0.19, 'oil_prod': 0.01}"
+sample_to_2026m02,299,"(0.1, 0.1)",1,0.35,0.282,0.097,0.9948,1.0093,1.0273,0.9854,"{'rbrent': 0.62, 'lvix': 0.2, 'gpr_ai': 0.18, 'oil_prod': 0.0}"

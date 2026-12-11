@@ -1,0 +1,10 @@
+check,value,pass,note
+1 loose prior: max |posterior mean - OLS|,8.75e-11,True,
+2 true A inside 90% band (share of coefficients),0.92,True,"lambda g=0.2, d=0.3"
+3a share of reduced-form draws with an accepted rotation,1.00,True,
+"3b geopolitical (Cholesky) impact: truth inside 90% band, all 6 variables",1.00,True,
+4 sign-identified impacts: truth inside the identified set (share),1.00,True,
+"4b IRF coverage h=0..24, by shock (90% band)","geopolitical=0.91, supply=0.93, aggregate_demand=0.99, oil_specific_demand=0.96",True,
+"3c T=20000: |estimated - true| geopolitical impact, max",0.014,True,
+"5 FEVD shares sum to 1, max error",2.2e-16,True,
+"6 historical decomposition adds back to data, max error",8.9e-15,True,

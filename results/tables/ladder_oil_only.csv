@@ -1,0 +1,6 @@
+model,h,diff_median,diff_p05,diff_p95,P(diff>0)
+"M0 Brent innovation (per +10% Brent), baseline prior",0,0.4054,0.2399,0.5647,1.0
+"M0 Brent innovation (per +10% Brent), baseline prior",3,0.406,0.0557,0.7704,0.9726
+"M0 Brent innovation (per +10% Brent), baseline prior",6,0.3016,-0.102,0.7408,0.8946
+"M0 Brent innovation (per +10% Brent), baseline prior",12,0.336,-0.0948,0.8138,0.9
+"M0 Brent innovation (per +10% Brent), baseline prior",24,0.1745,-0.2847,0.719,0.7344

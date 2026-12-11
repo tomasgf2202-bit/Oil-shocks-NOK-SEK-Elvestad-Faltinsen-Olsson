@@ -1,0 +1,25 @@
+geo_identification,h,geo_per10_median,supply_per10_median,gap_median,P(gap<0)
+proxy geo_threats_sd2 vs sign-identified supply,3,0.631,0.8558,-0.2178,0.745
+proxy geo_threats_sd2 vs sign-identified supply,12,1.1097,1.5196,-0.3702,0.7494
+proxy geo_threats_sd2 vs sign-identified supply,24,1.0039,1.5743,-0.5043,0.8176
+proxy geo_threats_sd2 vs Kanzig proxy,3,0.631,-0.2471,0.8808,0.0014
+proxy geo_threats_sd2 vs Kanzig proxy,12,1.1097,-0.2765,1.38,0.0008
+proxy geo_threats_sd2 vs Kanzig proxy,24,1.0039,-0.1345,1.1374,0.0046
+proxy geo_threats_sd2_onset vs sign-identified supply,3,0.1316,0.8558,-0.7266,0.9968
+proxy geo_threats_sd2_onset vs sign-identified supply,12,0.2419,1.5196,-1.2456,0.999
+proxy geo_threats_sd2_onset vs sign-identified supply,24,0.2604,1.5743,-1.2653,0.9978
+proxy geo_threats_sd2_onset vs Kanzig proxy,3,0.1316,-0.2471,0.3594,0.0328
+proxy geo_threats_sd2_onset vs Kanzig proxy,12,0.2419,-0.2765,0.4971,0.0478
+proxy geo_threats_sd2_onset vs Kanzig proxy,24,0.2604,-0.1345,0.3843,0.098
+proxy geo_all_sd2 vs sign-identified supply,3,0.4369,0.8558,-0.4068,0.9342
+proxy geo_all_sd2 vs sign-identified supply,12,0.7858,1.5196,-0.6905,0.9372
+proxy geo_all_sd2 vs sign-identified supply,24,0.7028,1.5743,-0.7978,0.9646
+proxy geo_all_sd2 vs Kanzig proxy,3,0.4369,-0.2471,0.6772,0.002
+proxy geo_all_sd2 vs Kanzig proxy,12,0.7858,-0.2765,1.0402,0.0018
+proxy geo_all_sd2 vs Kanzig proxy,24,0.7028,-0.1345,0.8316,0.014
+proxy geo_broad_sd2 vs sign-identified supply,3,0.4258,0.8558,-0.4342,0.8922
+proxy geo_broad_sd2 vs sign-identified supply,12,0.7124,1.5196,-0.788,0.9218
+proxy geo_broad_sd2 vs sign-identified supply,24,0.5302,1.5743,-0.9877,0.9668
+proxy geo_broad_sd2 vs Kanzig proxy,3,0.4258,-0.2471,0.673,0.009
+proxy geo_broad_sd2 vs Kanzig proxy,12,0.7124,-0.2765,0.9817,0.0146
+proxy geo_broad_sd2 vs Kanzig proxy,24,0.5302,-0.1345,0.6653,0.0738

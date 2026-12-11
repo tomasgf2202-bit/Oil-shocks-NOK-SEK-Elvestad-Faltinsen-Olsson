@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code or its results, please cite the thesis as below."
+title: "The Oil Price Paradox: Why the Cause Matters for the Norwegian Krone. Oil-shock types and the Norwegian and Swedish kroner: code and data"
+type: software
+authors:
+  - family-names: Elvestad
+    given-names: Morgan Kristiansen
+    affiliation: Norwegian University of Science and Technology (NTNU)
+  - family-names: Faltinsen
+    given-names: Tomas Gjedrem
+    affiliation: Norwegian University of Science and Technology (NTNU)
+  - family-names: Olsson
+    given-names: Hans Bertil
+    affiliation: Norwegian University of Science and Technology (NTNU)
+date-released: 2026-12-09
+license: MIT
+preferred-citation:
+  type: thesis
+  title: "The Oil Price Paradox: Why the Cause Matters for the Norwegian Krone. Oil-shock types and the Norwegian and Swedish kroner"
+  authors:
+    - family-names: Elvestad
+      given-names: Morgan Kristiansen
+    - family-names: Faltinsen
+      given-names: Tomas Gjedrem
+    - family-names: Olsson
+      given-names: Hans Bertil
+  institution:
+    name: "Norwegian University of Science and Technology (NTNU), Department of Industrial Economics and Technology Management"
+  year: 2026
+  month: 12
+  notes: "Project thesis, TIØ4550 Specialization Project"

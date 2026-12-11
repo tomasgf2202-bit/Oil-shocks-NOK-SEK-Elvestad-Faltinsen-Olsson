@@ -1,0 +1,46 @@
+version,period,component,median,p16,p84,P(>0)
+march2026_dummy,2001-10 to 2013-12,actual change in NOK - SEK,-14.989,,,
+march2026_dummy,2001-10 to 2013-12,deterministic and initial conditions,-20.222,-27.244,-14.687,0.001
+march2026_dummy,2001-10 to 2013-12,geopolitical,1.956,-0.673,5.652,0.741
+march2026_dummy,2001-10 to 2013-12,global_risk,0.964,-1.368,3.75,0.659
+march2026_dummy,2001-10 to 2013-12,supply,6.211,1.667,12.715,0.925
+march2026_dummy,2001-10 to 2013-12,aggregate_demand,0.531,-1.723,3.121,0.598
+march2026_dummy,2001-10 to 2013-12,oil_specific_demand,0.851,-0.465,3.876,0.73
+march2026_dummy,2001-10 to 2013-12,country shocks,-7.015,-10.275,-3.59,0.03
+march2026_dummy,2001-10 to 2013-12,other global shocks,3.004,-0.776,7.864,0.785
+march2026_dummy,2013-12 to 2026-06,actual change in NOK - SEK,-7.254,,,
+march2026_dummy,2013-12 to 2026-06,deterministic and initial conditions,6.872,1.329,12.02,0.882
+march2026_dummy,2013-12 to 2026-06,geopolitical,-6.352,-11.665,-1.978,0.059
+march2026_dummy,2013-12 to 2026-06,global_risk,-1.884,-5.697,0.82,0.26
+march2026_dummy,2013-12 to 2026-06,supply,-7.882,-14.856,-2.293,0.088
+march2026_dummy,2013-12 to 2026-06,aggregate_demand,-0.942,-3.954,0.831,0.298
+march2026_dummy,2013-12 to 2026-06,oil_specific_demand,-1.168,-5.864,0.494,0.262
+march2026_dummy,2013-12 to 2026-06,country shocks,7.665,2.833,12.628,0.929
+march2026_dummy,2013-12 to 2026-06,other global shocks,-5.594,-12.037,-0.633,0.125
+march2026_dummy,2013-12 to 2016-12,actual change in NOK - SEK,0.366,,,
+march2026_dummy,2013-12 to 2016-12,deterministic and initial conditions,-1.661,-4.218,0.13,0.18
+march2026_dummy,2013-12 to 2016-12,geopolitical,-1.125,-3.608,0.84,0.287
+march2026_dummy,2013-12 to 2016-12,global_risk,0.593,-2.192,3.251,0.592
+march2026_dummy,2013-12 to 2016-12,supply,-8.473,-12.464,-4.862,0.011
+march2026_dummy,2013-12 to 2016-12,aggregate_demand,-0.608,-3.119,1.368,0.376
+march2026_dummy,2013-12 to 2016-12,oil_specific_demand,-0.042,-1.772,1.22,0.488
+march2026_dummy,2013-12 to 2016-12,country shocks,12.785,8.661,17.346,0.992
+march2026_dummy,2013-12 to 2016-12,other global shocks,-0.344,-4.449,3.262,0.464
+march2026_dummy,2016-12 to 2026-06,actual change in NOK - SEK,-7.62,,,
+march2026_dummy,2016-12 to 2026-06,deterministic and initial conditions,8.587,3.621,13.262,0.95
+march2026_dummy,2016-12 to 2026-06,geopolitical,-5.049,-8.943,-2.346,0.051
+march2026_dummy,2016-12 to 2026-06,global_risk,-2.27,-6.437,0.116,0.173
+march2026_dummy,2016-12 to 2026-06,supply,0.555,-5.563,5.903,0.532
+march2026_dummy,2016-12 to 2026-06,aggregate_demand,-0.523,-4.0,2.603,0.436
+march2026_dummy,2016-12 to 2026-06,oil_specific_demand,-1.317,-5.358,0.859,0.287
+march2026_dummy,2016-12 to 2026-06,country shocks,-5.326,-9.677,-1.006,0.113
+march2026_dummy,2016-12 to 2026-06,other global shocks,-5.302,-11.736,0.543,0.175
+march2026_dummy,2025-12 to 2026-06,actual change in NOK - SEK,7.833,,,
+march2026_dummy,2025-12 to 2026-06,deterministic and initial conditions,4.864,2.571,7.229,0.981
+march2026_dummy,2025-12 to 2026-06,geopolitical,0.289,-0.45,1.079,0.64
+march2026_dummy,2025-12 to 2026-06,global_risk,-0.17,-0.643,0.247,0.351
+march2026_dummy,2025-12 to 2026-06,supply,-0.05,-0.805,0.686,0.472
+march2026_dummy,2025-12 to 2026-06,aggregate_demand,-0.311,-0.803,0.102,0.236
+march2026_dummy,2025-12 to 2026-06,oil_specific_demand,0.14,-0.191,0.504,0.662
+march2026_dummy,2025-12 to 2026-06,country shocks,2.99,0.714,5.303,0.909
+march2026_dummy,2025-12 to 2026-06,other global shocks,-0.322,-1.113,0.317,0.322

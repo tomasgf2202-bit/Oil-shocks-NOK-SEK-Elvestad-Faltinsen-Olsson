@@ -1,0 +1,16 @@
+sample,table,shock,brent_impact_median,share
+full sample,baseline,geopolitical,0.2549,0.0012
+full sample,baseline,global_risk,-1.6715,0.0535
+full sample,baseline,supply,5.0891,0.4959
+full sample,baseline,aggregate_demand,4.2996,0.354
+full sample,baseline,oil_specific_demand,2.2324,0.0954
+before 2015,pre2015,geopolitical,-0.3961,0.0035
+before 2015,pre2015,global_risk,-1.6861,0.0629
+before 2015,pre2015,supply,3.642,0.2937
+before 2015,pre2015,aggregate_demand,4.8929,0.5301
+before 2015,pre2015,oil_specific_demand,2.2271,0.1098
+after 2015,post2015,geopolitical,1.2393,0.0301
+after 2015,post2015,global_risk,-1.5375,0.0463
+after 2015,post2015,supply,5.5294,0.5987
+after 2015,post2015,aggregate_demand,3.4862,0.238
+after 2015,post2015,oil_specific_demand,2.1071,0.0869

@@ -1,0 +1,2 @@
+prior,T,lambda_g,lambda_d,dio_phi,own_lag_prior_mean,log_ml,draws_tried,accepted,explosive_share
+baseline,303,0.2,0.2,1,rbrent 1; neer_no 1; neer_se 1; swap2y_diff 0.9; cpi_diff 1; act_diff_ip 1,-3708.8005,6029,5000,0.1707

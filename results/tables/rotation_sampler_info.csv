@@ -1,0 +1,4 @@
+version,desc,accepted,M_rotations,p_mean,p_median,p_p05,p_p95,p_zero_share,cv_p,ESS,nonexplosive_draws,plausibility_GK,draws_tried
+baseline,"baseline, no March 2026 dummy",5000,1000.0,0.1956,0.195,0.154,0.24,0.0,0.1341,4911.707,5000.0,1.0,
+march2026_dummy,"baseline, impulse dummy for 2026-03",5000,1000.0,0.2396,0.239,0.193,0.289,0.0,0.1214,4927.4032,5000.0,1.0,
+baseline: direct,,5000,,,,,,,,,,,29486.0

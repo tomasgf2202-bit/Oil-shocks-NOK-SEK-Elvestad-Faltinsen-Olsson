@@ -1,0 +1,7 @@
+check,value,pass
+our IRF code = statsmodels orthogonalised IRFs (max gap),8.9e-15,True
+supply disruption: production falls on impact,-1.54,True
+"supply disruption: small price rise (peak, vs other shocks' peaks)","1.05 vs 5.46, 8.71",True
+aggregate demand: price rise delayed (peak month) and persistent (h=12 > 0),"peak h=18, h12=5.08",True
+oil-specific demand: largest impact and persistent (h=12 > 0),"impact 6.92, h12=6.78",True
+aggregate demand raises real activity (h=0..6 mean),10.50,True
